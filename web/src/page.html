@@ -11,7 +11,8 @@ footer{position:fixed;left:0;right:0;bottom:0;padding:0 12px max(10px,env(safe-a
 #lands button small{display:block;font-size:12px;color:var(--dim);margin-top:1px}button[aria-pressed=true]{border-color:var(--gold);background:#2a2314}button:hover{border-color:#77715f}button:focus-visible,canvas:focus-visible{outline:2px solid var(--gold);outline-offset:2px}button[hidden]{display:none}
 #lang{flex:none;min-width:76px;background:#141722cc}.side{position:fixed;left:0;top:0;font-size:12px;font-weight:600;color:#d9cba6;pointer-events:none;text-shadow:0 0 6px #05070f,0 0 3px #05070f;transition:opacity .4s}.side.on{color:#fff}
 @media(max-width:560px){button{font-size:13px;padding:4px 4px}#lands button small{font-size:11px}#sub{font-size:12px}#say{font-size:15px}footer{gap:6px;padding-left:8px;padding-right:8px}.row{gap:5px}}
-</style></head><body><canvas id="v" tabindex="0" aria-label="The ceiling with its stars above, the globe in its stand below"></canvas>
+#still{position:fixed;left:0;top:0;width:100%;height:calc(100% - 84px);object-fit:contain}.flat canvas,.flat footer .row,.flat #lap,.flat #side svg,.flat .side{display:none}.flat a{color:var(--gold);pointer-events:auto}
+</style></head><body><img id="still" src="data:image/jpeg;base64,@@STILL@@" alt="" hidden><canvas id="v" tabindex="0" aria-label="The ceiling with its stars above, the globe in its stand below"></canvas>
 <header><div><h1>@@TITLE@@</h1><p id="sub"></p></div><button id="lang"></button></header>
 <div class="side"></div><div class="side"></div><div class="side"></div><div class="side"></div>
 <footer><p id="say" role="status" aria-live="polite"></p><div class="row" id="lands"><button></button><button></button><button></button><button></button></div><div class="row"><button id="watch"></button><button id="family"></button><button id="both"></button><button id="inside"></button><button id="apart"></button></div><p id="note"></p></footer>

@@ -5,7 +5,10 @@ const b64=s=>Uint8Array.from(atob(s),c=>c.charCodeAt(0)),Sv=new Int16Array(b64(D
 let L=TEXT.en;
 // Room, in millimetres: x towards side 3 (right), y towards side 0 (far), z up; the middle of the ball is 0,0,0. B = the bar, towards its +X end, T = up x bar
 const B=V(DI,DI,0),T=V(-DI,DI,0),U=V(0,0,1);
-const R=new THREE.WebGLRenderer({canvas:$('v'),antialias:true});R.autoClear=false;R.toneMapping=THREE.ACESFilmicToneMapping;R.toneMappingExposure=.95;R.shadowMap.enabled=true;R.setClearColor(0x05070f,1);
+// No 3D on this device: one still picture and a sentence, nothing else
+const still=()=>{document.body.className='flat';$('still').hidden=false;const w=()=>{document.documentElement.lang=L===TEXT.ja?'ja':'en';$('sub').textContent=L.sub;$('note').textContent=L.note;$('still').alt=L.still;$('lang').textContent=L.lang;const a=document.createElement('a');a.href='https://github.com/harukaappscreate/retro-skyscreen-1601';a.textContent=L.nogll;$('say').replaceChildren(L.nogl+' ',a)};$('lang').onclick=()=>{L=L===TEXT.en?TEXT.ja:TEXT.en;w()};w()};
+let R;try{R=new THREE.WebGLRenderer({canvas:$('v'),antialias:true})}catch(e){still();throw e}
+R.autoClear=false;R.toneMapping=THREE.ACESFilmicToneMapping;R.toneMappingExposure=.95;R.shadowMap.enabled=true;R.setClearColor(0x05070f,1);
 
 // ================ the ceiling. Each star hole throws one picture of the 25 LEDs. Where it lands and how large it gets is calculated from the places of the holes and LEDs
 const sky=new THREE.Scene(),flat=new THREE.OrthographicCamera(0,1,0,1,-1,1),SP=2.75;
