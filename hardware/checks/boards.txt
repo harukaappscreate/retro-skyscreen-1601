@@ -1,0 +1,26 @@
+---- skin
+OK  outline: largest difference to data/skin.dxf 0.0000 mm 377.0 x 188.5 mm
+OK  star holes in the board 1601 , the same places and sizes as data/stars.drl: 1601
+OK  16 areas of copper, 8 on each side, each in one piece []
+    cm2 {'P0_SKIN': 53.7, 'M0_SKIN': 53.5, 'M2_SKIN': 53.6, 'P3_SKIN': 53.6, 'M1_SKIN': 53.6, 'P1_SKIN': 53.6, 'P2_SKIN': 53.6, 'M3_SKIN': 53.6}
+OK  every star hole is in its own touch area []
+OK  light can only come through the stars and at the edges of the petals: other places without copper 0.000 mm2
+OK  coverlay open on both sides of all 1601 holes
+OK  smallest hole 0.25 mm, largest 1.0
+OK  least material between two holes 0.300 mm
+OK  tongue at +X end fits the socket J1: contact, line, line [(-1.25, 'GNDP', 'GND'), (-0.75, 'P3', 'E_P3'), (-0.25, 'P0', 'E_P0'), (0.25, 'P1', 'E_P1'), (0.75, 'P2', 'E_P2'), (1.25, 'GNDP', 'GND')]
+OK  tongue at -X end fits the socket J2: contact, line, line [(-1.25, 'GNDM', 'GND'), (-0.75, 'M3', 'E_M3'), (-0.25, 'M0', 'E_M0'), (0.25, 'M1', 'E_M1'), (0.75, 'M2', 'E_M2'), (1.25, 'GNDM', 'GND')]
+---- lamp
+OK  outline: largest difference to data/lamp.dxf 0.0000 mm 150.00 x 39.79 mm
+OK  100 LEDs in their places (off by 0.0000 mm), turned as planned, plus on 5 V, minus on its own wire: 100
+OK  data/connections.csv: 590 pins are on the net they should have (two ends of a resistor or capacitor may be exchanged) [] []
+OK  no hole and no part in the three places that are bent 0 []
+OK  no hole in the gold fingers 0
+    widths of the wires {0.65: 40, 0.15: 3183, 0.6: 12, 0.2: 16, 0.8: 19, 0.25: 156, 0.4: 4, 0.12: 2076, 0.5: 12, 0.7: 4, 0.3: 9}
+OK  thinnest wire 0.12
+OK  bar put into the stand, four faces, both ways round: 5 V, D-, D+, GND meet the right spring pins in 8 of 8 []
+---- stand
+OK  outline: largest difference to data/stand.dxf 0.0000 mm 259.2 x 139.2 mm
+OK  holes for breaking 150
+OK  9 pieces are in the sheet, whole []
+ALL OK

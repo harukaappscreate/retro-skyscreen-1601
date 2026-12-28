@@ -1,0 +1,74 @@
+(footprint "Fingers_+X"
+  (version 20221018)
+  (generator pcbnew)
+  (layer "F.Cu")
+  (descr "Gold fingers of one face, bare. The spring pins of the stand press on them")
+  (attr exclude_from_pos_files exclude_from_bom)
+  (fp_text reference "REF**"
+    (at 0 -1.2)
+    (layer "F.Fab")
+    (effects
+      (font
+        (size 1 1)
+        (thickness 0.15)))
+    (tstamp b4bf4f94-b862-4df8-bede-7e2d3b5354a9))
+  (fp_text value "Fingers_+X"
+    (at 0 1.2)
+    (layer "F.Fab")
+    (effects
+      (font
+        (size 1 1)
+        (thickness 0.15)))
+    (tstamp 8ea95310-5fc1-4ba4-9363-fce559058a90))
+  (pad "1" smd rect
+    (at 0 -3.45)
+    (size 4 1.2)
+    (layers "F.Cu" "F.Mask")
+    (tstamp b6e4f126-c4cf-4efe-bdc2-6a4f64a070a2))
+  (pad "2" smd rect
+    (at 0 -1.27)
+    (size 4 1.5)
+    (layers "F.Cu" "F.Mask")
+    (tstamp 4d601040-cb1c-4759-9868-67f4d402025a))
+  (pad "3" smd rect
+    (at 0 1.27)
+    (size 4 1.5)
+    (layers "F.Cu" "F.Mask")
+    (tstamp 2968adfb-d5b8-4e1d-8460-327eba1b3f96))
+  (pad "4" smd rect
+    (at 0 3.45)
+    (size 4 1.2)
+    (layers "F.Cu" "F.Mask")
+    (tstamp 67e42675-44bc-4cb0-af2c-f789f6167e59))
+  (fp_line
+    (start -2.1 -4.2)
+    (end 2.1 -4.2)
+    (stroke
+      (width 0.05)
+      (type solid))
+    (layer "F.CrtYd")
+    (tstamp 1acdd38f-4b0f-44cb-8741-cdfdcdedb68e))
+  (fp_line
+    (start 2.1 -4.2)
+    (end 2.1 4.2)
+    (stroke
+      (width 0.05)
+      (type solid))
+    (layer "F.CrtYd")
+    (tstamp 4089a928-85d3-4306-84d8-1bb2cca8cac1))
+  (fp_line
+    (start 2.1 4.2)
+    (end -2.1 4.2)
+    (stroke
+      (width 0.05)
+      (type solid))
+    (layer "F.CrtYd")
+    (tstamp 2c94af8b-efb7-47ea-8b5b-33aa9eb812ef))
+  (fp_line
+    (start -2.1 4.2)
+    (end -2.1 -4.2)
+    (stroke
+      (width 0.05)
+      (type solid))
+    (layer "F.CrtYd")
+    (tstamp d7da8520-4bc0-42dc-b195-769577dcd072)))

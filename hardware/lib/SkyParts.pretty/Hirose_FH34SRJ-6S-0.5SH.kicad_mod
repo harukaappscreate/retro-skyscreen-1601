@@ -1,0 +1,134 @@
+(footprint "Hirose_FH34SRJ-6S-0.5SH"
+  (version 20221018)
+  (generator pcbnew)
+  (layer "F.Cu")
+  (descr "Hirose FH34SRJ-6S-0.5SH(50), 6 contacts, 0.5 mm, 1.0 mm high, flip lock at the back. The cable enters at the bottom of this drawing")
+  (attr smd)
+  (fp_text reference "REF**"
+    (at 0 -1.2)
+    (layer "F.Fab")
+    (effects
+      (font
+        (size 1 1)
+        (thickness 0.15)))
+    (tstamp 109de34e-0933-4e4b-8bee-75c67fcd0367))
+  (fp_text value "Hirose_FH34SRJ-6S-0.5SH"
+    (at 0 1.2)
+    (layer "F.Fab")
+    (effects
+      (font
+        (size 1 1)
+        (thickness 0.15)))
+    (tstamp bcf7cfc0-38ec-433f-8f9a-14001aa8fec5))
+  (pad "1" smd rect
+    (at -1.25 -1.25)
+    (size 0.3 0.8)
+    (layers "F.Cu" "F.Paste" "F.Mask")
+    (tstamp 95be7e2d-2bff-4ec8-b558-adcefd491cb9))
+  (pad "2" smd rect
+    (at -0.75 -1.25)
+    (size 0.3 0.8)
+    (layers "F.Cu" "F.Paste" "F.Mask")
+    (tstamp 26233571-94bf-4374-b333-c864a4c13d98))
+  (pad "3" smd rect
+    (at -0.25 -1.25)
+    (size 0.3 0.8)
+    (layers "F.Cu" "F.Paste" "F.Mask")
+    (tstamp 3d7b9aae-ec67-436a-8e21-d05c00f199be))
+  (pad "4" smd rect
+    (at 0.25 -1.25)
+    (size 0.3 0.8)
+    (layers "F.Cu" "F.Paste" "F.Mask")
+    (tstamp c04ade04-dd4e-4899-8484-cd6f5708ff7f))
+  (pad "5" smd rect
+    (at 0.75 -1.25)
+    (size 0.3 0.8)
+    (layers "F.Cu" "F.Paste" "F.Mask")
+    (tstamp 8239f1bd-9b8d-400d-987d-87d86a1388a1))
+  (pad "6" smd rect
+    (at 1.25 -1.25)
+    (size 0.3 0.8)
+    (layers "F.Cu" "F.Paste" "F.Mask")
+    (tstamp 2fcde8d8-0c3b-48ec-a8e0-5fd9d34aab84))
+  (pad "" smd rect
+    (at -2.25 1.25)
+    (size 0.4 0.8)
+    (layers "F.Cu" "F.Paste" "F.Mask")
+    (tstamp 097bab28-26d1-4e0a-89ae-ef26fa4e0e5a))
+  (pad "" smd rect
+    (at 2.25 1.25)
+    (size 0.4 0.8)
+    (layers "F.Cu" "F.Paste" "F.Mask")
+    (tstamp fabc2de1-344e-4bea-82ff-24cd806049d9))
+  (fp_line
+    (start -2.5 -1.3)
+    (end 2.5 -1.3)
+    (stroke
+      (width 0.1)
+      (type solid))
+    (layer "F.Fab")
+    (tstamp 004c939f-7b42-45a6-beb4-204799bb15dc))
+  (fp_line
+    (start 2.5 -1.3)
+    (end 2.5 1.65)
+    (stroke
+      (width 0.1)
+      (type solid))
+    (layer "F.Fab")
+    (tstamp 91d0d5e3-373e-46ac-84d6-cfe5e99055cd))
+  (fp_line
+    (start 2.5 1.65)
+    (end -2.5 1.65)
+    (stroke
+      (width 0.1)
+      (type solid))
+    (layer "F.Fab")
+    (tstamp a3562d74-d366-4be4-9079-1c62b74b84c0))
+  (fp_line
+    (start -2.5 1.65)
+    (end -2.5 -1.3)
+    (stroke
+      (width 0.1)
+      (type solid))
+    (layer "F.Fab")
+    (tstamp 899847f7-8e94-4e11-8762-6e1b14fae7af))
+  (fp_line
+    (start -2.5 -1.9)
+    (end 2.5 -1.9)
+    (stroke
+      (width 0.1)
+      (type solid))
+    (layer "F.Fab")
+    (tstamp 853ee5f8-ec3b-43de-85a1-440f9f21c433))
+  (fp_line
+    (start -2.75 -2.4)
+    (end 2.75 -2.4)
+    (stroke
+      (width 0.05)
+      (type solid))
+    (layer "F.CrtYd")
+    (tstamp 363ff88f-0229-440f-b959-4dd27cae069e))
+  (fp_line
+    (start 2.75 -2.4)
+    (end 2.75 1.95)
+    (stroke
+      (width 0.05)
+      (type solid))
+    (layer "F.CrtYd")
+    (tstamp ad175283-4e80-4762-a857-e739d663cf84))
+  (fp_line
+    (start 2.75 1.95)
+    (end -2.75 1.95)
+    (stroke
+      (width 0.05)
+      (type solid))
+    (layer "F.CrtYd")
+    (tstamp 727e101d-f49e-4add-a749-7a7e1a704840))
+  (fp_line
+    (start -2.75 1.95)
+    (end -2.75 -2.4)
+    (stroke
+      (width 0.05)
+      (type solid))
+    (layer "F.CrtYd")
+    (tstamp 80ad673b-d480-473d-b594-0cfc59c3db82)))

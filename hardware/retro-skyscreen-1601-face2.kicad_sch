@@ -1,0 +1,4242 @@
+(kicad_sch
+  (version 20230121)
+  (generator eeschema)
+  (uuid "d51f9dac-149c-4447-9192-520e1d34da32")
+  (paper "A3")
+  (title_block
+    (title "RETRO SKYSCREEN 1601 - Face Spain")
+    (date "2026-12-28")
+    (rev "0.1")
+    (company "haruka_apps")
+    (comment 1 "Not built, not tested")
+    (comment 2 "License: MIT (c) 2026 haruka_apps"))
+  (lib_symbols
+    (symbol "SkyParts:LP5036"
+      (in_bom yes)
+      (on_board yes)
+      (property "Reference" "U"
+        (at -6.35 49.53 0)
+        (effects
+          (font
+            (size 1.27 1.27))))
+      (property "Value" "LP5036"
+        (at 6.35 49.53 0)
+        (effects
+          (font
+            (size 1.27 1.27))))
+      (property "Footprint" "SkyParts:VQFN-46-1EP_5x6mm_P0.4mm_EP2.8x3.8mm"
+        (at 0 1.27 0)
+        (effects
+          (font
+            (size 1.27 1.27)) hide))
+      (property "Datasheet" "http://www.ti.com/lit/ds/symlink/lp5036.pdf"
+        (at 0 1.27 0)
+        (effects
+          (font
+            (size 1.27 1.27)) hide))
+      (property "ki_keywords" "PWM LED driver I2C"
+        (at 0 0 0)
+        (effects
+          (font
+            (size 1.27 1.27)) hide))
+      (property "ki_description" "36-Channel 12-Bit PWM Ultra-low Quiescent Current I2C RGB LED Driver"
+        (at 0 0 0)
+        (effects
+          (font
+            (size 1.27 1.27)) hide))
+      (property "ki_fp_filters" "VQFN?46?1EP?5x6mm?P0.4mm?EP2.8x3.8mm*"
+        (at 0 0 0)
+        (effects
+          (font
+            (size 1.27 1.27)) hide))
+      (symbol "LP5036_0_1"
+        (rectangle
+          (start -10.16 48.26)
+          (end 10.16 -45.72)
+          (stroke
+            (width 0.254)
+            (type default))
+          (fill
+            (type background))))
+      (symbol "LP5036_1_1"
+        (pin power_out line
+          (at 12.7 45.72 180)
+          (length 2.54)
+          (name "OUT0"
+            (effects
+              (font
+                (size 1.27 1.27))))
+          (number "1"
+            (effects
+              (font
+                (size 1.27 1.27)))))
+        (pin power_out line
+          (at 12.7 22.86 180)
+          (length 2.54)
+          (name "OUT9"
+            (effects
+              (font
+                (size 1.27 1.27))))
+          (number "10"
+            (effects
+              (font
+                (size 1.27 1.27)))))
+        (pin power_out line
+          (at 12.7 20.32 180)
+          (length 2.54)
+          (name "OUT10"
+            (effects
+              (font
+                (size 1.27 1.27))))
+          (number "11"
+            (effects
+              (font
+                (size 1.27 1.27)))))
+        (pin power_out line
+          (at 12.7 17.78 180)
+          (length 2.54)
+          (name "OUT11"
+            (effects
+              (font
+                (size 1.27 1.27))))
+          (number "12"
+            (effects
+              (font
+                (size 1.27 1.27)))))
+        (pin power_out line
+          (at 12.7 15.24 180)
+          (length 2.54)
+          (name "OUT12"
+            (effects
+              (font
+                (size 1.27 1.27))))
+          (number "13"
+            (effects
+              (font
+                (size 1.27 1.27)))))
+        (pin power_out line
+          (at 12.7 12.7 180)
+          (length 2.54)
+          (name "OUT13"
+            (effects
+              (font
+                (size 1.27 1.27))))
+          (number "14"
+            (effects
+              (font
+                (size 1.27 1.27)))))
+        (pin power_out line
+          (at 12.7 10.16 180)
+          (length 2.54)
+          (name "OUT14"
+            (effects
+              (font
+                (size 1.27 1.27))))
+          (number "15"
+            (effects
+              (font
+                (size 1.27 1.27)))))
+        (pin power_out line
+          (at 12.7 7.62 180)
+          (length 2.54)
+          (name "OUT15"
+            (effects
+              (font
+                (size 1.27 1.27))))
+          (number "16"
+            (effects
+              (font
+                (size 1.27 1.27)))))
+        (pin power_out line
+          (at 12.7 5.08 180)
+          (length 2.54)
+          (name "OUT16"
+            (effects
+              (font
+                (size 1.27 1.27))))
+          (number "17"
+            (effects
+              (font
+                (size 1.27 1.27)))))
+        (pin power_out line
+          (at 12.7 2.54 180)
+          (length 2.54)
+          (name "OUT17"
+            (effects
+              (font
+                (size 1.27 1.27))))
+          (number "18"
+            (effects
+              (font
+                (size 1.27 1.27)))))
+        (pin power_out line
+          (at 12.7 0 180)
+          (length 2.54)
+          (name "OUT18"
+            (effects
+              (font
+                (size 1.27 1.27))))
+          (number "19"
+            (effects
+              (font
+                (size 1.27 1.27)))))
+        (pin power_out line
+          (at 12.7 43.18 180)
+          (length 2.54)
+          (name "OUT1"
+            (effects
+              (font
+                (size 1.27 1.27))))
+          (number "2"
+            (effects
+              (font
+                (size 1.27 1.27)))))
+        (pin power_out line
+          (at 12.7 -2.54 180)
+          (length 2.54)
+          (name "OUT19"
+            (effects
+              (font
+                (size 1.27 1.27))))
+          (number "20"
+            (effects
+              (font
+                (size 1.27 1.27)))))
+        (pin power_out line
+          (at 12.7 -5.08 180)
+          (length 2.54)
+          (name "OUT20"
+            (effects
+              (font
+                (size 1.27 1.27))))
+          (number "21"
+            (effects
+              (font
+                (size 1.27 1.27)))))
+        (pin power_out line
+          (at 12.7 -7.62 180)
+          (length 2.54)
+          (name "OUT21"
+            (effects
+              (font
+                (size 1.27 1.27))))
+          (number "22"
+            (effects
+              (font
+                (size 1.27 1.27)))))
+        (pin power_out line
+          (at 12.7 -10.16 180)
+          (length 2.54)
+          (name "OUT22"
+            (effects
+              (font
+                (size 1.27 1.27))))
+          (number "23"
+            (effects
+              (font
+                (size 1.27 1.27)))))
+        (pin power_out line
+          (at 12.7 -12.7 180)
+          (length 2.54)
+          (name "OUT23"
+            (effects
+              (font
+                (size 1.27 1.27))))
+          (number "24"
+            (effects
+              (font
+                (size 1.27 1.27)))))
+        (pin power_out line
+          (at 12.7 -15.24 180)
+          (length 2.54)
+          (name "OUT24"
+            (effects
+              (font
+                (size 1.27 1.27))))
+          (number "25"
+            (effects
+              (font
+                (size 1.27 1.27)))))
+        (pin power_out line
+          (at 12.7 -17.78 180)
+          (length 2.54)
+          (name "OUT25"
+            (effects
+              (font
+                (size 1.27 1.27))))
+          (number "26"
+            (effects
+              (font
+                (size 1.27 1.27)))))
+        (pin power_out line
+          (at 12.7 -20.32 180)
+          (length 2.54)
+          (name "OUT26"
+            (effects
+              (font
+                (size 1.27 1.27))))
+          (number "27"
+            (effects
+              (font
+                (size 1.27 1.27)))))
+        (pin power_out line
+          (at 12.7 -22.86 180)
+          (length 2.54)
+          (name "OUT27"
+            (effects
+              (font
+                (size 1.27 1.27))))
+          (number "28"
+            (effects
+              (font
+                (size 1.27 1.27)))))
+        (pin power_out line
+          (at 12.7 -25.4 180)
+          (length 2.54)
+          (name "OUT28"
+            (effects
+              (font
+                (size 1.27 1.27))))
+          (number "29"
+            (effects
+              (font
+                (size 1.27 1.27)))))
+        (pin power_out line
+          (at 12.7 40.64 180)
+          (length 2.54)
+          (name "OUT2"
+            (effects
+              (font
+                (size 1.27 1.27))))
+          (number "3"
+            (effects
+              (font
+                (size 1.27 1.27)))))
+        (pin power_out line
+          (at 12.7 -27.94 180)
+          (length 2.54)
+          (name "OUT29"
+            (effects
+              (font
+                (size 1.27 1.27))))
+          (number "30"
+            (effects
+              (font
+                (size 1.27 1.27)))))
+        (pin power_out line
+          (at 12.7 -30.48 180)
+          (length 2.54)
+          (name "OUT30"
+            (effects
+              (font
+                (size 1.27 1.27))))
+          (number "31"
+            (effects
+              (font
+                (size 1.27 1.27)))))
+        (pin power_out line
+          (at 12.7 -33.02 180)
+          (length 2.54)
+          (name "OUT31"
+            (effects
+              (font
+                (size 1.27 1.27))))
+          (number "32"
+            (effects
+              (font
+                (size 1.27 1.27)))))
+        (pin power_out line
+          (at 12.7 -35.56 180)
+          (length 2.54)
+          (name "OUT32"
+            (effects
+              (font
+                (size 1.27 1.27))))
+          (number "33"
+            (effects
+              (font
+                (size 1.27 1.27)))))
+        (pin power_out line
+          (at 12.7 -38.1 180)
+          (length 2.54)
+          (name "OUT33"
+            (effects
+              (font
+                (size 1.27 1.27))))
+          (number "34"
+            (effects
+              (font
+                (size 1.27 1.27)))))
+        (pin power_out line
+          (at 12.7 -40.64 180)
+          (length 2.54)
+          (name "OUT34"
+            (effects
+              (font
+                (size 1.27 1.27))))
+          (number "35"
+            (effects
+              (font
+                (size 1.27 1.27)))))
+        (pin power_out line
+          (at 12.7 -43.18 180)
+          (length 2.54)
+          (name "OUT35"
+            (effects
+              (font
+                (size 1.27 1.27))))
+          (number "36"
+            (effects
+              (font
+                (size 1.27 1.27)))))
+        (pin power_in line
+          (at 0 -48.26 90)
+          (length 2.54)
+          (name "GND"
+            (effects
+              (font
+                (size 1.27 1.27))))
+          (number "37"
+            (effects
+              (font
+                (size 1.27 1.27)))))
+        (pin input line
+          (at -12.7 38.1 0)
+          (length 2.54)
+          (name "ADDR0"
+            (effects
+              (font
+                (size 1.27 1.27))))
+          (number "38"
+            (effects
+              (font
+                (size 1.27 1.27)))))
+        (pin input line
+          (at -12.7 35.56 0)
+          (length 2.54)
+          (name "ADDR1"
+            (effects
+              (font
+                (size 1.27 1.27))))
+          (number "39"
+            (effects
+              (font
+                (size 1.27 1.27)))))
+        (pin power_out line
+          (at 12.7 38.1 180)
+          (length 2.54)
+          (name "OUT3"
+            (effects
+              (font
+                (size 1.27 1.27))))
+          (number "4"
+            (effects
+              (font
+                (size 1.27 1.27)))))
+        (pin power_in line
+          (at 0 50.8 270)
+          (length 2.54)
+          (name "VCC"
+            (effects
+              (font
+                (size 1.27 1.27))))
+          (number "40"
+            (effects
+              (font
+                (size 1.27 1.27)))))
+        (pin bidirectional line
+          (at -12.7 40.64 0)
+          (length 2.54)
+          (name "SDA"
+            (effects
+              (font
+                (size 1.27 1.27))))
+          (number "41"
+            (effects
+              (font
+                (size 1.27 1.27)))))
+        (pin input line
+          (at -12.7 43.18 0)
+          (length 2.54)
+          (name "SCL"
+            (effects
+              (font
+                (size 1.27 1.27))))
+          (number "42"
+            (effects
+              (font
+                (size 1.27 1.27)))))
+        (pin input line
+          (at -12.7 45.72 0)
+          (length 2.54)
+          (name "EN"
+            (effects
+              (font
+                (size 1.27 1.27))))
+          (number "43"
+            (effects
+              (font
+                (size 1.27 1.27)))))
+        (pin passive line
+          (at -12.7 -43.18 0)
+          (length 2.54)
+          (name "IREF"
+            (effects
+              (font
+                (size 1.27 1.27))))
+          (number "44"
+            (effects
+              (font
+                (size 1.27 1.27)))))
+        (pin passive line
+          (at -12.7 -40.64 0)
+          (length 2.54)
+          (name "VCAP"
+            (effects
+              (font
+                (size 1.27 1.27))))
+          (number "45"
+            (effects
+              (font
+                (size 1.27 1.27)))))
+        (pin passive line
+          (at 0 -48.26 90)
+          (length 2.54) hide
+          (name "GND"
+            (effects
+              (font
+                (size 1.27 1.27))))
+          (number "46"
+            (effects
+              (font
+                (size 1.27 1.27)))))
+        (pin passive line
+          (at 0 -48.26 90)
+          (length 2.54) hide
+          (name "GND"
+            (effects
+              (font
+                (size 1.27 1.27))))
+          (number "47"
+            (effects
+              (font
+                (size 1.27 1.27)))))
+        (pin power_out line
+          (at 12.7 35.56 180)
+          (length 2.54)
+          (name "OUT4"
+            (effects
+              (font
+                (size 1.27 1.27))))
+          (number "5"
+            (effects
+              (font
+                (size 1.27 1.27)))))
+        (pin power_out line
+          (at 12.7 33.02 180)
+          (length 2.54)
+          (name "OUT5"
+            (effects
+              (font
+                (size 1.27 1.27))))
+          (number "6"
+            (effects
+              (font
+                (size 1.27 1.27)))))
+        (pin power_out line
+          (at 12.7 30.48 180)
+          (length 2.54)
+          (name "OUT6"
+            (effects
+              (font
+                (size 1.27 1.27))))
+          (number "7"
+            (effects
+              (font
+                (size 1.27 1.27)))))
+        (pin power_out line
+          (at 12.7 27.94 180)
+          (length 2.54)
+          (name "OUT7"
+            (effects
+              (font
+                (size 1.27 1.27))))
+          (number "8"
+            (effects
+              (font
+                (size 1.27 1.27)))))
+        (pin power_out line
+          (at 12.7 25.4 180)
+          (length 2.54)
+          (name "OUT8"
+            (effects
+              (font
+                (size 1.27 1.27))))
+          (number "9"
+            (effects
+              (font
+                (size 1.27 1.27)))))))
+    (symbol "power:GND"
+      (power)
+      (pin_names
+        (offset 0))
+      (in_bom yes)
+      (on_board yes)
+      (property "Reference" "#PWR"
+        (at 0 -6.35 0)
+        (effects
+          (font
+            (size 1.27 1.27)) hide))
+      (property "Value" "GND"
+        (at 0 -3.81 0)
+        (effects
+          (font
+            (size 1.27 1.27))))
+      (property "Footprint" ""
+        (at 0 0 0)
+        (effects
+          (font
+            (size 1.27 1.27)) hide))
+      (property "Datasheet" ""
+        (at 0 0 0)
+        (effects
+          (font
+            (size 1.27 1.27)) hide))
+      (property "ki_keywords" "global power"
+        (at 0 0 0)
+        (effects
+          (font
+            (size 1.27 1.27)) hide))
+      (property "ki_description" "Power symbol creates a global label with name \"GND\" , ground"
+        (at 0 0 0)
+        (effects
+          (font
+            (size 1.27 1.27)) hide))
+      (symbol "GND_0_1"
+        (polyline
+          (pts
+            (xy 0 0)
+            (xy 0 -1.27)
+            (xy 1.27 -1.27)
+            (xy 0 -2.54)
+            (xy -1.27 -1.27)
+            (xy 0 -1.27))
+          (stroke
+            (width 0)
+            (type default))
+          (fill
+            (type none))))
+      (symbol "GND_1_1"
+        (pin power_in line
+          (at 0 0 270)
+          (length 0) hide
+          (name "GND"
+            (effects
+              (font
+                (size 1.27 1.27))))
+          (number "1"
+            (effects
+              (font
+                (size 1.27 1.27)))))))
+    (symbol "SkyParts:C"
+      (pin_numbers hide)
+      (pin_names
+        (offset 0.254))
+      (in_bom yes)
+      (on_board yes)
+      (property "Reference" "C"
+        (at 0.635 2.54 0)
+        (effects
+          (font
+            (size 1.27 1.27))
+          (justify left)))
+      (property "Value" "C"
+        (at 0.635 -2.54 0)
+        (effects
+          (font
+            (size 1.27 1.27))
+          (justify left)))
+      (property "Footprint" ""
+        (at 0.9652 -3.81 0)
+        (effects
+          (font
+            (size 1.27 1.27)) hide))
+      (property "Datasheet" "~"
+        (at 0 0 0)
+        (effects
+          (font
+            (size 1.27 1.27)) hide))
+      (property "ki_keywords" "cap capacitor"
+        (at 0 0 0)
+        (effects
+          (font
+            (size 1.27 1.27)) hide))
+      (property "ki_description" "Unpolarized capacitor"
+        (at 0 0 0)
+        (effects
+          (font
+            (size 1.27 1.27)) hide))
+      (property "ki_fp_filters" "C_*"
+        (at 0 0 0)
+        (effects
+          (font
+            (size 1.27 1.27)) hide))
+      (symbol "C_0_1"
+        (polyline
+          (pts
+            (xy -2.032 -0.762)
+            (xy 2.032 -0.762))
+          (stroke
+            (width 0.508)
+            (type default))
+          (fill
+            (type none)))
+        (polyline
+          (pts
+            (xy -2.032 0.762)
+            (xy 2.032 0.762))
+          (stroke
+            (width 0.508)
+            (type default))
+          (fill
+            (type none))))
+      (symbol "C_1_1"
+        (pin passive line
+          (at 0 3.81 270)
+          (length 2.794)
+          (name "~"
+            (effects
+              (font
+                (size 1.27 1.27))))
+          (number "1"
+            (effects
+              (font
+                (size 1.27 1.27)))))
+        (pin passive line
+          (at 0 -3.81 90)
+          (length 2.794)
+          (name "~"
+            (effects
+              (font
+                (size 1.27 1.27))))
+          (number "2"
+            (effects
+              (font
+                (size 1.27 1.27)))))))
+    (symbol "SkyParts:R"
+      (pin_numbers hide)
+      (pin_names
+        (offset 0))
+      (in_bom yes)
+      (on_board yes)
+      (property "Reference" "R"
+        (at 2.032 0 90)
+        (effects
+          (font
+            (size 1.27 1.27))))
+      (property "Value" "R"
+        (at 0 0 90)
+        (effects
+          (font
+            (size 1.27 1.27))))
+      (property "Footprint" ""
+        (at -1.778 0 90)
+        (effects
+          (font
+            (size 1.27 1.27)) hide))
+      (property "Datasheet" "~"
+        (at 0 0 0)
+        (effects
+          (font
+            (size 1.27 1.27)) hide))
+      (property "ki_keywords" "R res resistor"
+        (at 0 0 0)
+        (effects
+          (font
+            (size 1.27 1.27)) hide))
+      (property "ki_description" "Resistor"
+        (at 0 0 0)
+        (effects
+          (font
+            (size 1.27 1.27)) hide))
+      (property "ki_fp_filters" "R_*"
+        (at 0 0 0)
+        (effects
+          (font
+            (size 1.27 1.27)) hide))
+      (symbol "R_0_1"
+        (rectangle
+          (start -1.016 -2.54)
+          (end 1.016 2.54)
+          (stroke
+            (width 0.254)
+            (type default))
+          (fill
+            (type none))))
+      (symbol "R_1_1"
+        (pin passive line
+          (at 0 3.81 270)
+          (length 1.27)
+          (name "~"
+            (effects
+              (font
+                (size 1.27 1.27))))
+          (number "1"
+            (effects
+              (font
+                (size 1.27 1.27)))))
+        (pin passive line
+          (at 0 -3.81 90)
+          (length 1.27)
+          (name "~"
+            (effects
+              (font
+                (size 1.27 1.27))))
+          (number "2"
+            (effects
+              (font
+                (size 1.27 1.27)))))))
+    (symbol "SkyParts:LED"
+      (pin_numbers hide)
+      (pin_names
+        (offset 1.016) hide)
+      (in_bom yes)
+      (on_board yes)
+      (property "Reference" "D"
+        (at 0 2.54 0)
+        (effects
+          (font
+            (size 1.27 1.27))))
+      (property "Value" "LED"
+        (at 0 -2.54 0)
+        (effects
+          (font
+            (size 1.27 1.27))))
+      (property "Footprint" ""
+        (at 0 0 0)
+        (effects
+          (font
+            (size 1.27 1.27)) hide))
+      (property "Datasheet" "~"
+        (at 0 0 0)
+        (effects
+          (font
+            (size 1.27 1.27)) hide))
+      (property "ki_keywords" "LED diode"
+        (at 0 0 0)
+        (effects
+          (font
+            (size 1.27 1.27)) hide))
+      (property "ki_description" "Light emitting diode"
+        (at 0 0 0)
+        (effects
+          (font
+            (size 1.27 1.27)) hide))
+      (property "ki_fp_filters" "LED* LED_SMD:* LED_THT:*"
+        (at 0 0 0)
+        (effects
+          (font
+            (size 1.27 1.27)) hide))
+      (symbol "LED_0_1"
+        (polyline
+          (pts
+            (xy -1.27 -1.27)
+            (xy -1.27 1.27))
+          (stroke
+            (width 0.254)
+            (type default))
+          (fill
+            (type none)))
+        (polyline
+          (pts
+            (xy -1.27 0)
+            (xy 1.27 0))
+          (stroke
+            (width 0)
+            (type default))
+          (fill
+            (type none)))
+        (polyline
+          (pts
+            (xy 1.27 -1.27)
+            (xy 1.27 1.27)
+            (xy -1.27 0)
+            (xy 1.27 -1.27))
+          (stroke
+            (width 0.254)
+            (type default))
+          (fill
+            (type none)))
+        (polyline
+          (pts
+            (xy -3.048 -0.762)
+            (xy -4.572 -2.286)
+            (xy -3.81 -2.286)
+            (xy -4.572 -2.286)
+            (xy -4.572 -1.524))
+          (stroke
+            (width 0)
+            (type default))
+          (fill
+            (type none)))
+        (polyline
+          (pts
+            (xy -1.778 -0.762)
+            (xy -3.302 -2.286)
+            (xy -2.54 -2.286)
+            (xy -3.302 -2.286)
+            (xy -3.302 -1.524))
+          (stroke
+            (width 0)
+            (type default))
+          (fill
+            (type none))))
+      (symbol "LED_1_1"
+        (pin passive line
+          (at -3.81 0 0)
+          (length 2.54)
+          (name "K"
+            (effects
+              (font
+                (size 1.27 1.27))))
+          (number "1"
+            (effects
+              (font
+                (size 1.27 1.27)))))
+        (pin passive line
+          (at 3.81 0 180)
+          (length 2.54)
+          (name "A"
+            (effects
+              (font
+                (size 1.27 1.27))))
+          (number "2"
+            (effects
+              (font
+                (size 1.27 1.27))))))))
+  (text "Face of Spain: 25 LEDs in a square of 5 x 5, 14.7 mA each (R2), driver at address 0x31. It lights when this face looks up"
+    (at 24.86 35.48 0)
+    (effects
+      (font
+        (size 1.6 1.6) bold)
+      (justify left bottom))
+    (uuid "1df3b16a-ef7c-4c3c-aff2-2af250cb29e2"))
+  (polyline
+    (pts
+      (xy 22.86 30.48)
+      (xy 242.61 30.48)
+      (xy 242.61 269.532)
+      (xy 22.86 269.532)
+      (xy 22.86 30.48))
+    (stroke
+      (width 0.15)
+      (type dash))
+    (uuid "40c04a04-b32c-4697-a9f2-e4ff518c982d"))
+  (symbol
+    (lib_id "SkyParts:LP5036")
+    (at 55.88 105.41 0)
+    (unit 1)
+    (in_bom yes)
+    (on_board yes)
+    (dnp no)
+    (uuid "c89d641a-8f4f-4575-8c82-3b0edf5b3050")
+    (property "Reference" "U2"
+      (at 45.72 55.61 0)
+      (effects
+        (font
+          (size 1.27 1.27))
+        (justify left)))
+    (property "Value" "LP5036RJVR"
+      (at 60.88 154.17 0)
+      (effects
+        (font
+          (size 1.27 1.27))
+        (justify left)))
+    (property "Footprint" "SkyParts:VQFN-46-1EP_5x6mm_P0.4mm_EP2.8x3.8mm"
+      (at 55.88 105.41 0)
+      (effects
+        (font
+          (size 1.27 1.27)) hide))
+    (property "Datasheet" "~"
+      (at 55.88 105.41 0)
+      (effects
+        (font
+          (size 1.27 1.27)) hide))
+    (property "MPN" "LP5036RJVR"
+      (at 55.88 105.41 0)
+      (effects
+        (font
+          (size 1.27 1.27)) hide))
+    (pin "1"
+      (uuid "3b6de1df-bb85-4c5c-a4de-ae9a0b33e8fc"))
+    (pin "10"
+      (uuid "4243ba5d-876f-418a-a4a4-af372d41bfef"))
+    (pin "11"
+      (uuid "71613725-b81f-4fe3-abc9-3841e2294570"))
+    (pin "12"
+      (uuid "94757634-71cc-4ea8-be8e-bdf89160e5b3"))
+    (pin "13"
+      (uuid "1a56af18-c4e0-445d-b709-55b2695147b0"))
+    (pin "14"
+      (uuid "f65cdcb8-8b69-4f84-9a84-56465d78cc7e"))
+    (pin "15"
+      (uuid "cbd6b7b3-db26-4c52-b8d5-37a8196a1ac8"))
+    (pin "16"
+      (uuid "ea2d6196-3e9e-41e7-94fa-4f28b4d85eff"))
+    (pin "17"
+      (uuid "47678dc7-ea6c-4446-b80a-9d4e8aa8d55c"))
+    (pin "18"
+      (uuid "4f344916-e33b-4be3-8790-28b467b195c7"))
+    (pin "19"
+      (uuid "90b15fe9-e28f-4fb5-8314-0731194660ed"))
+    (pin "2"
+      (uuid "e5f3f992-e8cd-4085-8722-48e5a8762dbf"))
+    (pin "20"
+      (uuid "dc44d24c-7380-447f-b4f2-0c80352bf43b"))
+    (pin "21"
+      (uuid "3681a683-bf15-4f84-8259-0aa8e781ff99"))
+    (pin "22"
+      (uuid "ef472e32-8b4b-406c-bc56-ae9f05d0be6c"))
+    (pin "23"
+      (uuid "730bc2a5-d6b2-459f-a7bd-ac41eba62bd9"))
+    (pin "24"
+      (uuid "24cee465-befe-440d-9177-2464133145f7"))
+    (pin "25"
+      (uuid "0c766bcf-b2bd-4763-bcf7-a6bb2449fb01"))
+    (pin "26"
+      (uuid "13a265fd-c30b-479a-b406-79ff6a4cd190"))
+    (pin "27"
+      (uuid "de37e3f4-57fa-4a48-8922-e3baae67a1de"))
+    (pin "28"
+      (uuid "243b3df9-57d1-4072-8152-2e113a6d394f"))
+    (pin "29"
+      (uuid "b6d3afba-0c62-435c-9c0d-053ba6760e35"))
+    (pin "3"
+      (uuid "4103cfd1-106a-40e6-8298-d6d950bdf4b4"))
+    (pin "30"
+      (uuid "049e897a-a3a5-441f-bd12-d2b82c9d0ea4"))
+    (pin "31"
+      (uuid "323d3166-7533-483d-8de3-570c2fcc932c"))
+    (pin "32"
+      (uuid "9370ca20-d847-46a0-bbf0-22c1f8285f12"))
+    (pin "33"
+      (uuid "2c67610b-466a-4f24-b52c-f4dc13d2b805"))
+    (pin "34"
+      (uuid "26f783bf-eab8-46c5-965c-05a04baa69dd"))
+    (pin "35"
+      (uuid "5e34dd24-6cb3-4292-bd43-a61aa47c7ddb"))
+    (pin "36"
+      (uuid "8caf0d80-07eb-43d8-86cd-8d4400c48deb"))
+    (pin "37"
+      (uuid "df9df6f4-e188-41d9-a45c-49af23821fb9"))
+    (pin "38"
+      (uuid "158c8f87-3480-4245-bdf6-7edcedca201c"))
+    (pin "39"
+      (uuid "5a9741d4-f5fe-4bbb-b0eb-8e12df28fa24"))
+    (pin "4"
+      (uuid "b9d6fdcd-5c39-405d-9660-0697481822cc"))
+    (pin "40"
+      (uuid "ea0e7bc9-9dd1-43d1-8d18-578dfc6abcdc"))
+    (pin "41"
+      (uuid "ad961fb0-6b3e-4e0d-b999-5464b38e596c"))
+    (pin "42"
+      (uuid "ad09e220-1f24-49e8-81b9-741acc45771e"))
+    (pin "43"
+      (uuid "e8611ff5-4e6a-429f-b733-37c59528cbb6"))
+    (pin "44"
+      (uuid "fc4088fd-34e5-4907-8294-46d31a1edd52"))
+    (pin "45"
+      (uuid "70ab506a-c46f-4c4b-b0c0-d8c4a25f47c2"))
+    (pin "46"
+      (uuid "9b07e9fd-7350-4b16-99bb-b087dd0cf900"))
+    (pin "47"
+      (uuid "a29495cb-2db8-46c2-8345-91b63185960e"))
+    (pin "5"
+      (uuid "5c596663-1632-4aae-a94a-dee78707494b"))
+    (pin "6"
+      (uuid "5eae723b-c721-4bac-bed3-cdf62b7593fa"))
+    (pin "7"
+      (uuid "2428eacb-ea3e-44bc-98c3-e156801b2009"))
+    (pin "8"
+      (uuid "eca0d436-c158-4ea1-9a6a-93d0b5b24ded"))
+    (pin "9"
+      (uuid "ba99860d-4a95-4a4e-873c-9e159b6e2476"))
+    (instances
+      (project "retro-skyscreen-1601"
+        (path "/b6e4f126-c4cf-4efe-bdc2-6a4f64a070a2/1acdd38f-4b0f-44cb-8741-cdfdcdedb68e"
+          (reference "U2")
+          (unit 1)))))
+  (no_connect
+    (at 68.58 59.69)
+    (uuid "c354813c-494d-43f2-8286-91706768f129"))
+  (wire
+    (pts
+      (xy 68.58 82.55)
+      (xy 71.12 82.55))
+    (stroke
+      (width 0)
+      (type default))
+    (uuid "92d7151b-68ba-4eca-8c14-57582ed5e75b"))
+  (label "ES_K44"
+    (at 71.12 82.55 0)
+    (fields_autoplaced)
+    (effects
+      (font
+        (size 1.27 1.27))
+      (justify left bottom))
+    (uuid "8528a863-e8ac-438e-91cb-a38afa0fc7bb"))
+  (wire
+    (pts
+      (xy 68.58 85.09)
+      (xy 71.12 85.09))
+    (stroke
+      (width 0)
+      (type default))
+    (uuid "e06b36d7-cfa2-41cf-95af-02adf241a5e2"))
+  (label "ES_K20"
+    (at 71.12 85.09 0)
+    (fields_autoplaced)
+    (effects
+      (font
+        (size 1.27 1.27))
+      (justify left bottom))
+    (uuid "8f956690-12c8-4b1e-9784-716b3157d322"))
+  (wire
+    (pts
+      (xy 68.58 87.63)
+      (xy 71.12 87.63))
+    (stroke
+      (width 0)
+      (type default))
+    (uuid "2251898b-114c-441a-ba37-a5f1dea30b50"))
+  (label "ES_K21"
+    (at 71.12 87.63 0)
+    (fields_autoplaced)
+    (effects
+      (font
+        (size 1.27 1.27))
+      (justify left bottom))
+    (uuid "342b722e-7779-48b8-8af7-9a6bfd06b4ae"))
+  (wire
+    (pts
+      (xy 68.58 90.17)
+      (xy 71.12 90.17))
+    (stroke
+      (width 0)
+      (type default))
+    (uuid "2889044f-3110-4e3e-8e76-7dca31d8afb3"))
+  (label "ES_K42"
+    (at 71.12 90.17 0)
+    (fields_autoplaced)
+    (effects
+      (font
+        (size 1.27 1.27))
+      (justify left bottom))
+    (uuid "66acdfcb-97d1-4b32-a108-2ad9868ecb52"))
+  (wire
+    (pts
+      (xy 68.58 92.71)
+      (xy 71.12 92.71))
+    (stroke
+      (width 0)
+      (type default))
+    (uuid "70f55ed2-a54a-44ea-a4e9-46593c50a1b3"))
+  (label "ES_K10"
+    (at 71.12 92.71 0)
+    (fields_autoplaced)
+    (effects
+      (font
+        (size 1.27 1.27))
+      (justify left bottom))
+    (uuid "f0f15ad7-a9cf-4f0f-b1ae-3730146bfc13"))
+  (wire
+    (pts
+      (xy 68.58 95.25)
+      (xy 71.12 95.25))
+    (stroke
+      (width 0)
+      (type default))
+    (uuid "87335376-0e46-4eeb-873e-e1472068592b"))
+  (label "ES_K33"
+    (at 71.12 95.25 0)
+    (fields_autoplaced)
+    (effects
+      (font
+        (size 1.27 1.27))
+      (justify left bottom))
+    (uuid "60e3dd44-fccb-4be8-b351-1f397e2c29e0"))
+  (wire
+    (pts
+      (xy 68.58 97.79)
+      (xy 71.12 97.79))
+    (stroke
+      (width 0)
+      (type default))
+    (uuid "369c86d6-31a7-493d-a810-86e948e7bd79"))
+  (label "ES_K32"
+    (at 71.12 97.79 0)
+    (fields_autoplaced)
+    (effects
+      (font
+        (size 1.27 1.27))
+      (justify left bottom))
+    (uuid "a12f4252-9f59-4511-91f4-bf9226541575"))
+  (wire
+    (pts
+      (xy 68.58 100.33)
+      (xy 71.12 100.33))
+    (stroke
+      (width 0)
+      (type default))
+    (uuid "c55d84d7-89da-4a04-b7af-af54124d87e1"))
+  (label "ES_K00"
+    (at 71.12 100.33 0)
+    (fields_autoplaced)
+    (effects
+      (font
+        (size 1.27 1.27))
+      (justify left bottom))
+    (uuid "e579ab31-9adf-4a5d-963b-8a0ee483f8dd"))
+  (wire
+    (pts
+      (xy 68.58 102.87)
+      (xy 71.12 102.87))
+    (stroke
+      (width 0)
+      (type default))
+    (uuid "ee64a5cf-09ea-40ee-8490-6fe01c88aee4"))
+  (label "ES_K11"
+    (at 71.12 102.87 0)
+    (fields_autoplaced)
+    (effects
+      (font
+        (size 1.27 1.27))
+      (justify left bottom))
+    (uuid "c873b5b0-58e3-4bab-9ac7-8db01a40d2ac"))
+  (wire
+    (pts
+      (xy 68.58 105.41)
+      (xy 71.12 105.41))
+    (stroke
+      (width 0)
+      (type default))
+    (uuid "f2253f17-77b5-4019-b46f-d9a408f4d4e3"))
+  (label "ES_K22"
+    (at 71.12 105.41 0)
+    (fields_autoplaced)
+    (effects
+      (font
+        (size 1.27 1.27))
+      (justify left bottom))
+    (uuid "e5843c51-3e23-4b8d-8736-05aacfd10684"))
+  (no_connect
+    (at 68.58 62.23)
+    (uuid "1cf4ce2b-a77a-4772-bd47-b2ebc0243589"))
+  (wire
+    (pts
+      (xy 68.58 107.95)
+      (xy 71.12 107.95))
+    (stroke
+      (width 0)
+      (type default))
+    (uuid "28b65309-9152-427c-bd68-e04b9a59d240"))
+  (label "ES_K01"
+    (at 71.12 107.95 0)
+    (fields_autoplaced)
+    (effects
+      (font
+        (size 1.27 1.27))
+      (justify left bottom))
+    (uuid "86cbeb8a-f354-475f-8fb8-25cb83128b41"))
+  (wire
+    (pts
+      (xy 68.58 110.49)
+      (xy 71.12 110.49))
+    (stroke
+      (width 0)
+      (type default))
+    (uuid "60ba8532-5d3a-4d0c-ace9-807f90664ca4"))
+  (label "ES_K43"
+    (at 71.12 110.49 0)
+    (fields_autoplaced)
+    (effects
+      (font
+        (size 1.27 1.27))
+      (justify left bottom))
+    (uuid "476a1aa9-5206-465c-8a0f-fc5e4a9b0b16"))
+  (wire
+    (pts
+      (xy 68.58 113.03)
+      (xy 71.12 113.03))
+    (stroke
+      (width 0)
+      (type default))
+    (uuid "40e42e74-9029-44ca-b75b-3d94e12f5ecb"))
+  (label "ES_K23"
+    (at 71.12 113.03 0)
+    (fields_autoplaced)
+    (effects
+      (font
+        (size 1.27 1.27))
+      (justify left bottom))
+    (uuid "f267a07a-96c9-4869-a092-3137832802ca"))
+  (wire
+    (pts
+      (xy 68.58 115.57)
+      (xy 71.12 115.57))
+    (stroke
+      (width 0)
+      (type default))
+    (uuid "886a7ca6-0dc9-4e9e-b215-105cd1d2280e"))
+  (label "ES_K02"
+    (at 71.12 115.57 0)
+    (fields_autoplaced)
+    (effects
+      (font
+        (size 1.27 1.27))
+      (justify left bottom))
+    (uuid "fa04a284-c90f-46ae-a687-4cc246e5dd87"))
+  (wire
+    (pts
+      (xy 68.58 118.11)
+      (xy 71.12 118.11))
+    (stroke
+      (width 0)
+      (type default))
+    (uuid "41b1dccb-851b-4cfd-adad-2fcd75928f0c"))
+  (label "ES_K12"
+    (at 71.12 118.11 0)
+    (fields_autoplaced)
+    (effects
+      (font
+        (size 1.27 1.27))
+      (justify left bottom))
+    (uuid "7129e064-d7e0-4e55-9496-14d13fe4bbf3"))
+  (wire
+    (pts
+      (xy 68.58 120.65)
+      (xy 71.12 120.65))
+    (stroke
+      (width 0)
+      (type default))
+    (uuid "c0a69f99-fd09-4d6f-b367-dfd77e117694"))
+  (label "ES_K13"
+    (at 71.12 120.65 0)
+    (fields_autoplaced)
+    (effects
+      (font
+        (size 1.27 1.27))
+      (justify left bottom))
+    (uuid "a8b2623a-1567-4793-aac7-8f5d2762a974"))
+  (wire
+    (pts
+      (xy 68.58 123.19)
+      (xy 71.12 123.19))
+    (stroke
+      (width 0)
+      (type default))
+    (uuid "22e68552-b107-476f-bb18-1ad2c26ed041"))
+  (label "ES_K03"
+    (at 71.12 123.19 0)
+    (fields_autoplaced)
+    (effects
+      (font
+        (size 1.27 1.27))
+      (justify left bottom))
+    (uuid "701f3e6a-35f0-4275-8e44-34beead90594"))
+  (wire
+    (pts
+      (xy 68.58 125.73)
+      (xy 71.12 125.73))
+    (stroke
+      (width 0)
+      (type default))
+    (uuid "e58adefe-fcd5-4eeb-9ce2-f42a7532bc2f"))
+  (label "ES_K34"
+    (at 71.12 125.73 0)
+    (fields_autoplaced)
+    (effects
+      (font
+        (size 1.27 1.27))
+      (justify left bottom))
+    (uuid "dc3cbdb8-e310-425b-8078-2c5dedaca123"))
+  (wire
+    (pts
+      (xy 68.58 128.27)
+      (xy 71.12 128.27))
+    (stroke
+      (width 0)
+      (type default))
+    (uuid "cd391b43-e32b-4c3d-89cf-0ca6d537c2dd"))
+  (label "ES_K04"
+    (at 71.12 128.27 0)
+    (fields_autoplaced)
+    (effects
+      (font
+        (size 1.27 1.27))
+      (justify left bottom))
+    (uuid "a9b04523-933c-4c54-bd50-3090b8aff456"))
+  (wire
+    (pts
+      (xy 68.58 130.81)
+      (xy 71.12 130.81))
+    (stroke
+      (width 0)
+      (type default))
+    (uuid "7f6abb95-677e-45ae-888f-e60e414e8051"))
+  (label "ES_K14"
+    (at 71.12 130.81 0)
+    (fields_autoplaced)
+    (effects
+      (font
+        (size 1.27 1.27))
+      (justify left bottom))
+    (uuid "95c67545-0928-4f07-93b5-d5467f05e362"))
+  (no_connect
+    (at 68.58 64.77)
+    (uuid "8614793c-da3e-447c-a40f-c49bbf6acbde"))
+  (wire
+    (pts
+      (xy 68.58 133.35)
+      (xy 71.12 133.35))
+    (stroke
+      (width 0)
+      (type default))
+    (uuid "832346a6-0621-4daa-a74c-d939398dec9a"))
+  (label "ES_K24"
+    (at 71.12 133.35 0)
+    (fields_autoplaced)
+    (effects
+      (font
+        (size 1.27 1.27))
+      (justify left bottom))
+    (uuid "c613acad-9399-4671-8a16-d9e0cfc39794"))
+  (no_connect
+    (at 68.58 135.89)
+    (uuid "c5cfcbda-7e4f-48bf-90fe-005ca06365be"))
+  (no_connect
+    (at 68.58 138.43)
+    (uuid "44e1adad-939c-472a-b872-ea8ffd31f676"))
+  (no_connect
+    (at 68.58 140.97)
+    (uuid "651d035d-5d07-47a7-ac48-4c13e5e7966f"))
+  (no_connect
+    (at 68.58 143.51)
+    (uuid "97ee782f-f0e1-4576-b3f7-5bea79c860f1"))
+  (no_connect
+    (at 68.58 146.05)
+    (uuid "1d428142-a964-4f17-8518-51a7a97d4705"))
+  (no_connect
+    (at 68.58 148.59)
+    (uuid "691b9d4c-c621-47ff-aea7-a65b9e4772bb"))
+  (wire
+    (pts
+      (xy 55.88 153.67)
+      (xy 55.88 156.21))
+    (stroke
+      (width 0)
+      (type default))
+    (uuid "9616b9ed-b527-4788-8bce-9c8be8939f56"))
+  (symbol
+    (lib_id "power:GND")
+    (at 55.88 156.21 0)
+    (unit 1)
+    (in_bom no)
+    (on_board no)
+    (dnp no)
+    (uuid "1d085c87-d819-4aad-9095-345e67134cf3")
+    (property "Reference" "#PWR_FACE2_01"
+      (at 55.88 162.21 0)
+      (effects
+        (font
+          (size 1.27 1.27)) hide))
+    (property "Value" "GND"
+      (at 55.88 160.01 0)
+      (effects
+        (font
+          (size 1 1)) hide))
+    (property "Footprint" ""
+      (at 55.88 156.21 0)
+      (effects
+        (font
+          (size 1.27 1.27)) hide))
+    (property "Datasheet" ""
+      (at 55.88 156.21 0)
+      (effects
+        (font
+          (size 1.27 1.27)) hide))
+    (pin "1"
+      (uuid "85733686-db4d-4b6a-98f4-3509e2637858"))
+    (instances
+      (project "retro-skyscreen-1601"
+        (path "/b6e4f126-c4cf-4efe-bdc2-6a4f64a070a2/1acdd38f-4b0f-44cb-8741-cdfdcdedb68e"
+          (reference "#PWR_FACE2_01")
+          (unit 1)))))
+  (wire
+    (pts
+      (xy 43.18 67.31)
+      (xy 40.64 67.31))
+    (stroke
+      (width 0)
+      (type default))
+    (uuid "cd0afc3c-7ef5-4b3c-b3c0-a9c7047342c2"))
+  (global_label "3V3"
+    (shape bidirectional)
+    (at 40.64 67.31 180)
+    (fields_autoplaced)
+    (effects
+      (font
+        (size 1.27 1.27))
+      (justify right))
+    (uuid "8a69288a-a3ec-4fb4-b265-68824a80afd5")
+    (property "Intersheetrefs" "${INTERSHEET_REFS}"
+      (at 40.64 67.31 0)
+      (effects
+        (font
+          (size 1.27 1.27))
+        (justify right) hide)))
+  (wire
+    (pts
+      (xy 43.18 69.85)
+      (xy 40.64 69.85))
+    (stroke
+      (width 0)
+      (type default))
+    (uuid "b371e2e7-5ee6-4409-a483-808a4eb73331"))
+  (symbol
+    (lib_id "power:GND")
+    (at 40.64 69.85 270)
+    (unit 1)
+    (in_bom no)
+    (on_board no)
+    (dnp no)
+    (uuid "4c2d459b-997b-4cc9-8471-7497be92b689")
+    (property "Reference" "#PWR_FACE2_02"
+      (at 40.64 75.85 0)
+      (effects
+        (font
+          (size 1.27 1.27)) hide))
+    (property "Value" "GND"
+      (at 40.64 73.65 0)
+      (effects
+        (font
+          (size 1 1)) hide))
+    (property "Footprint" ""
+      (at 40.64 69.85 0)
+      (effects
+        (font
+          (size 1.27 1.27)) hide))
+    (property "Datasheet" ""
+      (at 40.64 69.85 0)
+      (effects
+        (font
+          (size 1.27 1.27)) hide))
+    (pin "1"
+      (uuid "286cab90-b17e-4b60-a1d3-f3d6de4abac8"))
+    (instances
+      (project "retro-skyscreen-1601"
+        (path "/b6e4f126-c4cf-4efe-bdc2-6a4f64a070a2/1acdd38f-4b0f-44cb-8741-cdfdcdedb68e"
+          (reference "#PWR_FACE2_02")
+          (unit 1)))))
+  (no_connect
+    (at 68.58 67.31)
+    (uuid "a40851f1-0f65-4565-93e8-1a2d4096c26b"))
+  (wire
+    (pts
+      (xy 55.88 54.61)
+      (xy 55.88 52.07))
+    (stroke
+      (width 0)
+      (type default))
+    (uuid "4a3ce65f-072d-4642-8468-71a389d01878"))
+  (global_label "3V3"
+    (shape bidirectional)
+    (at 55.88 52.07 90)
+    (fields_autoplaced)
+    (effects
+      (font
+        (size 1.27 1.27))
+      (justify left))
+    (uuid "1ba1b15a-dc91-451c-9e87-7f3f2333c34f")
+    (property "Intersheetrefs" "${INTERSHEET_REFS}"
+      (at 55.88 52.07 0)
+      (effects
+        (font
+          (size 1.27 1.27))
+        (justify left) hide)))
+  (wire
+    (pts
+      (xy 43.18 64.77)
+      (xy 40.64 64.77))
+    (stroke
+      (width 0)
+      (type default))
+    (uuid "771dc407-37e1-4a26-ab3d-005907279e76"))
+  (global_label "SDA"
+    (shape bidirectional)
+    (at 40.64 64.77 180)
+    (fields_autoplaced)
+    (effects
+      (font
+        (size 1.27 1.27))
+      (justify right))
+    (uuid "95894841-4db4-43bb-a69f-cc22f2d82db2")
+    (property "Intersheetrefs" "${INTERSHEET_REFS}"
+      (at 40.64 64.77 0)
+      (effects
+        (font
+          (size 1.27 1.27))
+        (justify right) hide)))
+  (wire
+    (pts
+      (xy 43.18 62.23)
+      (xy 40.64 62.23))
+    (stroke
+      (width 0)
+      (type default))
+    (uuid "576c3248-6324-4743-a655-6b8ce2f044e8"))
+  (global_label "SCL"
+    (shape bidirectional)
+    (at 40.64 62.23 180)
+    (fields_autoplaced)
+    (effects
+      (font
+        (size 1.27 1.27))
+      (justify right))
+    (uuid "00299f2e-ecfd-4a38-af10-187f9e3c738c")
+    (property "Intersheetrefs" "${INTERSHEET_REFS}"
+      (at 40.64 62.23 0)
+      (effects
+        (font
+          (size 1.27 1.27))
+        (justify right) hide)))
+  (wire
+    (pts
+      (xy 43.18 59.69)
+      (xy 40.64 59.69))
+    (stroke
+      (width 0)
+      (type default))
+    (uuid "0dfdf33f-ea9b-4ef8-b50d-27506b7fcdd9"))
+  (global_label "LED_EN"
+    (shape bidirectional)
+    (at 40.64 59.69 180)
+    (fields_autoplaced)
+    (effects
+      (font
+        (size 1.27 1.27))
+      (justify right))
+    (uuid "38821e1b-fc6e-43b9-9551-cfab4f2fe8f8")
+    (property "Intersheetrefs" "${INTERSHEET_REFS}"
+      (at 40.64 59.69 0)
+      (effects
+        (font
+          (size 1.27 1.27))
+        (justify right) hide)))
+  (wire
+    (pts
+      (xy 43.18 148.59)
+      (xy 40.64 148.59))
+    (stroke
+      (width 0)
+      (type default))
+    (uuid "3a9d08bf-1b61-41cb-820c-cd1a05b9dde6"))
+  (label "IREF2"
+    (at 40.64 148.59 180)
+    (fields_autoplaced)
+    (effects
+      (font
+        (size 1.27 1.27))
+      (justify right bottom))
+    (uuid "b2448ba0-ecd0-4160-9efb-4f48b3674699"))
+  (wire
+    (pts
+      (xy 43.18 146.05)
+      (xy 40.64 146.05))
+    (stroke
+      (width 0)
+      (type default))
+    (uuid "ef714ff8-831b-4dd4-b3db-d7bcdb46b93c"))
+  (label "VCAP2"
+    (at 40.64 146.05 180)
+    (fields_autoplaced)
+    (effects
+      (font
+        (size 1.27 1.27))
+      (justify right bottom))
+    (uuid "ebee1cff-5aeb-45e4-8723-30142bb37046"))
+  (no_connect
+    (at 68.58 69.85)
+    (uuid "9c3dcde9-1eab-4927-9118-019a9de095d9"))
+  (wire
+    (pts
+      (xy 68.58 72.39)
+      (xy 71.12 72.39))
+    (stroke
+      (width 0)
+      (type default))
+    (uuid "952b2395-124e-49bb-8a74-98e0edbbc795"))
+  (label "ES_K41"
+    (at 71.12 72.39 0)
+    (fields_autoplaced)
+    (effects
+      (font
+        (size 1.27 1.27))
+      (justify left bottom))
+    (uuid "3162d1cb-6596-4248-946a-2014010e4a0c"))
+  (wire
+    (pts
+      (xy 68.58 74.93)
+      (xy 71.12 74.93))
+    (stroke
+      (width 0)
+      (type default))
+    (uuid "d2207f69-b0ad-4d4d-9fea-b376ddc98b81"))
+  (label "ES_K40"
+    (at 71.12 74.93 0)
+    (fields_autoplaced)
+    (effects
+      (font
+        (size 1.27 1.27))
+      (justify left bottom))
+    (uuid "3a60c6ac-b6da-4707-8eb7-7657104d62a6"))
+  (wire
+    (pts
+      (xy 68.58 77.47)
+      (xy 71.12 77.47))
+    (stroke
+      (width 0)
+      (type default))
+    (uuid "d63fdd23-b339-47f2-a1e4-9134b2e88f1e"))
+  (label "ES_K30"
+    (at 71.12 77.47 0)
+    (fields_autoplaced)
+    (effects
+      (font
+        (size 1.27 1.27))
+      (justify left bottom))
+    (uuid "aaa6005c-da2b-40d6-8ec8-7ac737457f44"))
+  (wire
+    (pts
+      (xy 68.58 80.01)
+      (xy 71.12 80.01))
+    (stroke
+      (width 0)
+      (type default))
+    (uuid "0daf618f-2b36-4c2e-a7a4-f02fba78d012"))
+  (label "ES_K31"
+    (at 71.12 80.01 0)
+    (fields_autoplaced)
+    (effects
+      (font
+        (size 1.27 1.27))
+      (justify left bottom))
+    (uuid "e359d279-e069-4a7b-996a-5dfd8ac48819"))
+  (symbol
+    (lib_id "SkyParts:C")
+    (at 95.25 58.42 0)
+    (unit 1)
+    (in_bom yes)
+    (on_board yes)
+    (dnp no)
+    (uuid "7109d7a4-c55f-4659-8e7a-9158cb907894")
+    (property "Reference" "C2"
+      (at 98.552 53.34 0)
+      (effects
+        (font
+          (size 1.27 1.27))
+        (justify left)))
+    (property "Value" "1u"
+      (at 98.552 64.77 0)
+      (effects
+        (font
+          (size 1.27 1.27))
+        (justify left)))
+    (property "Footprint" "SkyParts:C_0402_1005Metric"
+      (at 95.25 58.42 0)
+      (effects
+        (font
+          (size 1.27 1.27)) hide))
+    (property "Datasheet" "~"
+      (at 95.25 58.42 0)
+      (effects
+        (font
+          (size 1.27 1.27)) hide))
+    (property "MPN" "CL05A105KA5NQNC"
+      (at 95.25 58.42 0)
+      (effects
+        (font
+          (size 1.27 1.27)) hide))
+    (pin "1"
+      (uuid "cb7488ad-8645-43da-a79f-088c003e17d1"))
+    (pin "2"
+      (uuid "cb80e6a8-f3aa-4231-b48e-5216fe914fff"))
+    (instances
+      (project "retro-skyscreen-1601"
+        (path "/b6e4f126-c4cf-4efe-bdc2-6a4f64a070a2/1acdd38f-4b0f-44cb-8741-cdfdcdedb68e"
+          (reference "C2")
+          (unit 1)))))
+  (wire
+    (pts
+      (xy 95.25 54.61)
+      (xy 95.25 52.07))
+    (stroke
+      (width 0)
+      (type default))
+    (uuid "0b2bb922-90e8-424e-ac61-09dc6d940a3c"))
+  (label "VCAP2"
+    (at 95.25 52.07 90)
+    (fields_autoplaced)
+    (effects
+      (font
+        (size 1.27 1.27))
+      (justify left bottom))
+    (uuid "72142fab-1971-4157-8c68-eca5fa996628"))
+  (wire
+    (pts
+      (xy 95.25 62.23)
+      (xy 95.25 64.77))
+    (stroke
+      (width 0)
+      (type default))
+    (uuid "450310f2-4a30-4970-bcce-9c34bb6e98ef"))
+  (symbol
+    (lib_id "power:GND")
+    (at 95.25 64.77 0)
+    (unit 1)
+    (in_bom no)
+    (on_board no)
+    (dnp no)
+    (uuid "40addced-d951-402f-8fe7-254b9531775f")
+    (property "Reference" "#PWR_FACE2_03"
+      (at 95.25 70.77 0)
+      (effects
+        (font
+          (size 1.27 1.27)) hide))
+    (property "Value" "GND"
+      (at 95.25 68.57 0)
+      (effects
+        (font
+          (size 1 1)) hide))
+    (property "Footprint" ""
+      (at 95.25 64.77 0)
+      (effects
+        (font
+          (size 1.27 1.27)) hide))
+    (property "Datasheet" ""
+      (at 95.25 64.77 0)
+      (effects
+        (font
+          (size 1.27 1.27)) hide))
+    (pin "1"
+      (uuid "5571d9ac-bd63-4820-8437-d8582ad300f8"))
+    (instances
+      (project "retro-skyscreen-1601"
+        (path "/b6e4f126-c4cf-4efe-bdc2-6a4f64a070a2/1acdd38f-4b0f-44cb-8741-cdfdcdedb68e"
+          (reference "#PWR_FACE2_03")
+          (unit 1)))))
+  (symbol
+    (lib_id "SkyParts:C")
+    (at 111.76 58.42 0)
+    (unit 1)
+    (in_bom yes)
+    (on_board yes)
+    (dnp no)
+    (uuid "5857bf6d-1e10-46ec-8465-5ea1e09e617d")
+    (property "Reference" "C6"
+      (at 115.062 53.34 0)
+      (effects
+        (font
+          (size 1.27 1.27))
+        (justify left)))
+    (property "Value" "100n"
+      (at 115.062 64.77 0)
+      (effects
+        (font
+          (size 1.27 1.27))
+        (justify left)))
+    (property "Footprint" "SkyParts:C_0402_1005Metric"
+      (at 111.76 58.42 0)
+      (effects
+        (font
+          (size 1.27 1.27)) hide))
+    (property "Datasheet" "~"
+      (at 111.76 58.42 0)
+      (effects
+        (font
+          (size 1.27 1.27)) hide))
+    (property "MPN" "CL05B104KO5NNNC"
+      (at 111.76 58.42 0)
+      (effects
+        (font
+          (size 1.27 1.27)) hide))
+    (pin "1"
+      (uuid "84755b77-7035-45eb-9413-00f022e670c1"))
+    (pin "2"
+      (uuid "e6450566-a487-47c4-990d-c1c18140f2f1"))
+    (instances
+      (project "retro-skyscreen-1601"
+        (path "/b6e4f126-c4cf-4efe-bdc2-6a4f64a070a2/1acdd38f-4b0f-44cb-8741-cdfdcdedb68e"
+          (reference "C6")
+          (unit 1)))))
+  (wire
+    (pts
+      (xy 111.76 54.61)
+      (xy 111.76 52.07))
+    (stroke
+      (width 0)
+      (type default))
+    (uuid "ca36c066-ffab-4d34-a8bb-17cac840aef3"))
+  (global_label "3V3"
+    (shape bidirectional)
+    (at 111.76 52.07 90)
+    (fields_autoplaced)
+    (effects
+      (font
+        (size 1.27 1.27))
+      (justify left))
+    (uuid "06d9f6b5-821d-4742-b0a1-f305a39231bc")
+    (property "Intersheetrefs" "${INTERSHEET_REFS}"
+      (at 111.76 52.07 0)
+      (effects
+        (font
+          (size 1.27 1.27))
+        (justify left) hide)))
+  (wire
+    (pts
+      (xy 111.76 62.23)
+      (xy 111.76 64.77))
+    (stroke
+      (width 0)
+      (type default))
+    (uuid "5bcb2999-10dc-4764-a172-7245a1b01d7e"))
+  (symbol
+    (lib_id "power:GND")
+    (at 111.76 64.77 0)
+    (unit 1)
+    (in_bom no)
+    (on_board no)
+    (dnp no)
+    (uuid "8bdfedb9-c4b4-4c97-9a42-795fe37c0fbe")
+    (property "Reference" "#PWR_FACE2_04"
+      (at 111.76 70.77 0)
+      (effects
+        (font
+          (size 1.27 1.27)) hide))
+    (property "Value" "GND"
+      (at 111.76 68.57 0)
+      (effects
+        (font
+          (size 1 1)) hide))
+    (property "Footprint" ""
+      (at 111.76 64.77 0)
+      (effects
+        (font
+          (size 1.27 1.27)) hide))
+    (property "Datasheet" ""
+      (at 111.76 64.77 0)
+      (effects
+        (font
+          (size 1.27 1.27)) hide))
+    (pin "1"
+      (uuid "1f76901c-427a-4898-b3ac-8ac955318913"))
+    (instances
+      (project "retro-skyscreen-1601"
+        (path "/b6e4f126-c4cf-4efe-bdc2-6a4f64a070a2/1acdd38f-4b0f-44cb-8741-cdfdcdedb68e"
+          (reference "#PWR_FACE2_04")
+          (unit 1)))))
+  (symbol
+    (lib_id "SkyParts:R")
+    (at 130.81 58.42 0)
+    (unit 1)
+    (in_bom yes)
+    (on_board yes)
+    (dnp no)
+    (uuid "a24341a1-ef6e-4cc2-9740-4d29a289c31e")
+    (property "Reference" "R2"
+      (at 133.096 53.34 0)
+      (effects
+        (font
+          (size 1.27 1.27))
+        (justify left)))
+    (property "Value" "4.99k"
+      (at 133.096 64.77 0)
+      (effects
+        (font
+          (size 1.27 1.27))
+        (justify left)))
+    (property "Footprint" "SkyParts:R_0402_1005Metric"
+      (at 130.81 58.42 0)
+      (effects
+        (font
+          (size 1.27 1.27)) hide))
+    (property "Datasheet" "~"
+      (at 130.81 58.42 0)
+      (effects
+        (font
+          (size 1.27 1.27)) hide))
+    (property "MPN" "RC0402FR-074K99L"
+      (at 130.81 58.42 0)
+      (effects
+        (font
+          (size 1.27 1.27)) hide))
+    (pin "1"
+      (uuid "ec192d35-b795-4e38-8246-bfb99b6794d5"))
+    (pin "2"
+      (uuid "a7ff89a8-290c-459a-9ada-d53adf5c73d7"))
+    (instances
+      (project "retro-skyscreen-1601"
+        (path "/b6e4f126-c4cf-4efe-bdc2-6a4f64a070a2/1acdd38f-4b0f-44cb-8741-cdfdcdedb68e"
+          (reference "R2")
+          (unit 1)))))
+  (wire
+    (pts
+      (xy 130.81 54.61)
+      (xy 130.81 52.07))
+    (stroke
+      (width 0)
+      (type default))
+    (uuid "2b2d0f7c-8b2c-48fe-91df-1b2ce6a69eb6"))
+  (label "IREF2"
+    (at 130.81 52.07 90)
+    (fields_autoplaced)
+    (effects
+      (font
+        (size 1.27 1.27))
+      (justify left bottom))
+    (uuid "632d341c-15ba-43eb-8c94-a9152b24e6fb"))
+  (wire
+    (pts
+      (xy 130.81 62.23)
+      (xy 130.81 64.77))
+    (stroke
+      (width 0)
+      (type default))
+    (uuid "90bc6efe-f271-449c-b1c3-46d4ce07b7dc"))
+  (symbol
+    (lib_id "power:GND")
+    (at 130.81 64.77 0)
+    (unit 1)
+    (in_bom no)
+    (on_board no)
+    (dnp no)
+    (uuid "d40dfc4d-f878-4aed-8009-ab428baa5382")
+    (property "Reference" "#PWR_FACE2_05"
+      (at 130.81 70.77 0)
+      (effects
+        (font
+          (size 1.27 1.27)) hide))
+    (property "Value" "GND"
+      (at 130.81 68.57 0)
+      (effects
+        (font
+          (size 1 1)) hide))
+    (property "Footprint" ""
+      (at 130.81 64.77 0)
+      (effects
+        (font
+          (size 1.27 1.27)) hide))
+    (property "Datasheet" ""
+      (at 130.81 64.77 0)
+      (effects
+        (font
+          (size 1.27 1.27)) hide))
+    (pin "1"
+      (uuid "82a18a25-e75c-4567-a6fe-70badb45112c"))
+    (instances
+      (project "retro-skyscreen-1601"
+        (path "/b6e4f126-c4cf-4efe-bdc2-6a4f64a070a2/1acdd38f-4b0f-44cb-8741-cdfdcdedb68e"
+          (reference "#PWR_FACE2_05")
+          (unit 1)))))
+  (symbol
+    (lib_id "SkyParts:C")
+    (at 151.13 58.42 0)
+    (unit 1)
+    (in_bom yes)
+    (on_board yes)
+    (dnp no)
+    (uuid "583944f5-457a-464b-ad87-cfe832b5e5b0")
+    (property "Reference" "C10"
+      (at 154.432 53.34 0)
+      (effects
+        (font
+          (size 1.27 1.27))
+        (justify left)))
+    (property "Value" "10u"
+      (at 154.432 64.77 0)
+      (effects
+        (font
+          (size 1.27 1.27))
+        (justify left)))
+    (property "Footprint" "SkyParts:C_0603_1608Metric"
+      (at 151.13 58.42 0)
+      (effects
+        (font
+          (size 1.27 1.27)) hide))
+    (property "Datasheet" "~"
+      (at 151.13 58.42 0)
+      (effects
+        (font
+          (size 1.27 1.27)) hide))
+    (property "MPN" "CL10A106KP8NNNC"
+      (at 151.13 58.42 0)
+      (effects
+        (font
+          (size 1.27 1.27)) hide))
+    (pin "1"
+      (uuid "077dd61b-75c1-40a0-9d3d-3c7911b7c0c2"))
+    (pin "2"
+      (uuid "a5cf6e42-ce6c-448b-ba17-a595898cc010"))
+    (instances
+      (project "retro-skyscreen-1601"
+        (path "/b6e4f126-c4cf-4efe-bdc2-6a4f64a070a2/1acdd38f-4b0f-44cb-8741-cdfdcdedb68e"
+          (reference "C10")
+          (unit 1)))))
+  (wire
+    (pts
+      (xy 151.13 54.61)
+      (xy 151.13 52.07))
+    (stroke
+      (width 0)
+      (type default))
+    (uuid "c1a3490e-18ca-494d-af49-dbc01dd361d2"))
+  (global_label "5V"
+    (shape bidirectional)
+    (at 151.13 52.07 90)
+    (fields_autoplaced)
+    (effects
+      (font
+        (size 1.27 1.27))
+      (justify left))
+    (uuid "41115252-ae8d-46e4-9ffe-df4a58ecf99f")
+    (property "Intersheetrefs" "${INTERSHEET_REFS}"
+      (at 151.13 52.07 0)
+      (effects
+        (font
+          (size 1.27 1.27))
+        (justify left) hide)))
+  (wire
+    (pts
+      (xy 151.13 62.23)
+      (xy 151.13 64.77))
+    (stroke
+      (width 0)
+      (type default))
+    (uuid "510995e1-64d9-4aca-9d7e-ce8e48c3678b"))
+  (symbol
+    (lib_id "power:GND")
+    (at 151.13 64.77 0)
+    (unit 1)
+    (in_bom no)
+    (on_board no)
+    (dnp no)
+    (uuid "83f770f4-ff32-4d05-a1dc-a04d7ed7f252")
+    (property "Reference" "#PWR_FACE2_06"
+      (at 151.13 70.77 0)
+      (effects
+        (font
+          (size 1.27 1.27)) hide))
+    (property "Value" "GND"
+      (at 151.13 68.57 0)
+      (effects
+        (font
+          (size 1 1)) hide))
+    (property "Footprint" ""
+      (at 151.13 64.77 0)
+      (effects
+        (font
+          (size 1.27 1.27)) hide))
+    (property "Datasheet" ""
+      (at 151.13 64.77 0)
+      (effects
+        (font
+          (size 1.27 1.27)) hide))
+    (pin "1"
+      (uuid "b9ab0c4d-e05b-43d2-abd1-055fbf49fb6d"))
+    (instances
+      (project "retro-skyscreen-1601"
+        (path "/b6e4f126-c4cf-4efe-bdc2-6a4f64a070a2/1acdd38f-4b0f-44cb-8741-cdfdcdedb68e"
+          (reference "#PWR_FACE2_06")
+          (unit 1)))))
+  (symbol
+    (lib_id "SkyParts:LED")
+    (at 46.99 172.72 0)
+    (unit 1)
+    (in_bom yes)
+    (on_board yes)
+    (dnp no)
+    (uuid "b71c917a-17d1-4e49-96bf-eded368ee978")
+    (property "Reference" "D201"
+      (at 44.958 167.85 0)
+      (effects
+        (font
+          (size 1.27 1.27))
+        (justify left)))
+    (property "Value" "white"
+      (at 44.958 179.606 0)
+      (effects
+        (font
+          (size 1.27 1.27))
+        (justify left)))
+    (property "Footprint" "SkyParts:LED_CSP0603_Everlight"
+      (at 46.99 172.72 0)
+      (effects
+        (font
+          (size 1.27 1.27)) hide))
+    (property "Datasheet" "~"
+      (at 46.99 172.72 0)
+      (effects
+        (font
+          (size 1.27 1.27)) hide))
+    (property "MPN" "CSP0603AN101-WP30300563001-3T"
+      (at 46.99 172.72 0)
+      (effects
+        (font
+          (size 1.27 1.27)) hide))
+    (pin "1"
+      (uuid "2f9e793d-5b6a-491d-a080-6198c04a442a"))
+    (pin "2"
+      (uuid "95554bf6-caf1-455d-b3bc-271476961789"))
+    (instances
+      (project "retro-skyscreen-1601"
+        (path "/b6e4f126-c4cf-4efe-bdc2-6a4f64a070a2/1acdd38f-4b0f-44cb-8741-cdfdcdedb68e"
+          (reference "D201")
+          (unit 1)))))
+  (wire
+    (pts
+      (xy 43.18 172.72)
+      (xy 40.64 172.72))
+    (stroke
+      (width 0)
+      (type default))
+    (uuid "d256ddab-e219-48bb-b027-38dc7e4a39ce"))
+  (label "ES_K00"
+    (at 40.64 172.72 180)
+    (fields_autoplaced)
+    (effects
+      (font
+        (size 1.27 1.27))
+      (justify right bottom))
+    (uuid "569930f0-7c60-4047-af24-4e6e5fcc67ec"))
+  (wire
+    (pts
+      (xy 50.8 172.72)
+      (xy 53.34 172.72))
+    (stroke
+      (width 0)
+      (type default))
+    (uuid "9729a42b-4bda-49a0-a83a-ada9e6defcc8"))
+  (global_label "5V"
+    (shape bidirectional)
+    (at 53.34 172.72 0)
+    (fields_autoplaced)
+    (effects
+      (font
+        (size 1.27 1.27))
+      (justify left))
+    (uuid "c51b4b13-26e1-4993-b773-0c09ed1dba62")
+    (property "Intersheetrefs" "${INTERSHEET_REFS}"
+      (at 53.34 172.72 0)
+      (effects
+        (font
+          (size 1.27 1.27))
+        (justify left) hide)))
+  (symbol
+    (lib_id "SkyParts:LED")
+    (at 87.63 172.72 0)
+    (unit 1)
+    (in_bom yes)
+    (on_board yes)
+    (dnp no)
+    (uuid "4dcbefde-fcb9-4bfa-873a-d48a138dbcb0")
+    (property "Reference" "D202"
+      (at 85.598 167.85 0)
+      (effects
+        (font
+          (size 1.27 1.27))
+        (justify left)))
+    (property "Value" "white"
+      (at 85.598 179.606 0)
+      (effects
+        (font
+          (size 1.27 1.27))
+        (justify left)))
+    (property "Footprint" "SkyParts:LED_CSP0603_Everlight"
+      (at 87.63 172.72 0)
+      (effects
+        (font
+          (size 1.27 1.27)) hide))
+    (property "Datasheet" "~"
+      (at 87.63 172.72 0)
+      (effects
+        (font
+          (size 1.27 1.27)) hide))
+    (property "MPN" "CSP0603AN101-WP30300563001-3T"
+      (at 87.63 172.72 0)
+      (effects
+        (font
+          (size 1.27 1.27)) hide))
+    (pin "1"
+      (uuid "0e4f5da5-5b63-46a5-a624-22c53f911823"))
+    (pin "2"
+      (uuid "d1b9f8e4-b01b-4e73-86f0-6d92fc738438"))
+    (instances
+      (project "retro-skyscreen-1601"
+        (path "/b6e4f126-c4cf-4efe-bdc2-6a4f64a070a2/1acdd38f-4b0f-44cb-8741-cdfdcdedb68e"
+          (reference "D202")
+          (unit 1)))))
+  (wire
+    (pts
+      (xy 83.82 172.72)
+      (xy 81.28 172.72))
+    (stroke
+      (width 0)
+      (type default))
+    (uuid "5970a9f7-2929-4d72-aee3-1b3907f63bab"))
+  (label "ES_K01"
+    (at 81.28 172.72 180)
+    (fields_autoplaced)
+    (effects
+      (font
+        (size 1.27 1.27))
+      (justify right bottom))
+    (uuid "43fad562-5aec-4073-bb6c-b3e9a641b571"))
+  (wire
+    (pts
+      (xy 91.44 172.72)
+      (xy 93.98 172.72))
+    (stroke
+      (width 0)
+      (type default))
+    (uuid "eb2f8d42-cc0d-4630-824f-83907c2356cd"))
+  (global_label "5V"
+    (shape bidirectional)
+    (at 93.98 172.72 0)
+    (fields_autoplaced)
+    (effects
+      (font
+        (size 1.27 1.27))
+      (justify left))
+    (uuid "f2956340-dc0e-4592-8ebd-ed1dbcc41fcd")
+    (property "Intersheetrefs" "${INTERSHEET_REFS}"
+      (at 93.98 172.72 0)
+      (effects
+        (font
+          (size 1.27 1.27))
+        (justify left) hide)))
+  (symbol
+    (lib_id "SkyParts:LED")
+    (at 127 172.72 0)
+    (unit 1)
+    (in_bom yes)
+    (on_board yes)
+    (dnp no)
+    (uuid "5ae44db9-e2ba-4c09-8112-b2fa59aa1f96")
+    (property "Reference" "D203"
+      (at 124.968 167.85 0)
+      (effects
+        (font
+          (size 1.27 1.27))
+        (justify left)))
+    (property "Value" "white"
+      (at 124.968 179.606 0)
+      (effects
+        (font
+          (size 1.27 1.27))
+        (justify left)))
+    (property "Footprint" "SkyParts:LED_CSP0603_Everlight"
+      (at 127 172.72 0)
+      (effects
+        (font
+          (size 1.27 1.27)) hide))
+    (property "Datasheet" "~"
+      (at 127 172.72 0)
+      (effects
+        (font
+          (size 1.27 1.27)) hide))
+    (property "MPN" "CSP0603AN101-WP30300563001-3T"
+      (at 127 172.72 0)
+      (effects
+        (font
+          (size 1.27 1.27)) hide))
+    (pin "1"
+      (uuid "23eb54b1-e0ce-4d02-b26e-48d75de1ef94"))
+    (pin "2"
+      (uuid "10388321-1acd-4bee-8b22-470698b5f8da"))
+    (instances
+      (project "retro-skyscreen-1601"
+        (path "/b6e4f126-c4cf-4efe-bdc2-6a4f64a070a2/1acdd38f-4b0f-44cb-8741-cdfdcdedb68e"
+          (reference "D203")
+          (unit 1)))))
+  (wire
+    (pts
+      (xy 123.19 172.72)
+      (xy 120.65 172.72))
+    (stroke
+      (width 0)
+      (type default))
+    (uuid "210cb681-a53c-4a5e-ae59-f2d54a7e05fe"))
+  (label "ES_K02"
+    (at 120.65 172.72 180)
+    (fields_autoplaced)
+    (effects
+      (font
+        (size 1.27 1.27))
+      (justify right bottom))
+    (uuid "3cef71c9-8ee2-40ea-bc26-235a7edcb90f"))
+  (wire
+    (pts
+      (xy 130.81 172.72)
+      (xy 133.35 172.72))
+    (stroke
+      (width 0)
+      (type default))
+    (uuid "0cec3c21-d9d8-4cf9-b700-3f5d01e48f0b"))
+  (global_label "5V"
+    (shape bidirectional)
+    (at 133.35 172.72 0)
+    (fields_autoplaced)
+    (effects
+      (font
+        (size 1.27 1.27))
+      (justify left))
+    (uuid "f7e0ead0-eac3-4179-8878-3b1e78441998")
+    (property "Intersheetrefs" "${INTERSHEET_REFS}"
+      (at 133.35 172.72 0)
+      (effects
+        (font
+          (size 1.27 1.27))
+        (justify left) hide)))
+  (symbol
+    (lib_id "SkyParts:LED")
+    (at 166.37 172.72 0)
+    (unit 1)
+    (in_bom yes)
+    (on_board yes)
+    (dnp no)
+    (uuid "b9221ee5-f117-4bde-aa09-e0ef789c717d")
+    (property "Reference" "D204"
+      (at 164.338 167.85 0)
+      (effects
+        (font
+          (size 1.27 1.27))
+        (justify left)))
+    (property "Value" "white"
+      (at 164.338 179.606 0)
+      (effects
+        (font
+          (size 1.27 1.27))
+        (justify left)))
+    (property "Footprint" "SkyParts:LED_CSP0603_Everlight"
+      (at 166.37 172.72 0)
+      (effects
+        (font
+          (size 1.27 1.27)) hide))
+    (property "Datasheet" "~"
+      (at 166.37 172.72 0)
+      (effects
+        (font
+          (size 1.27 1.27)) hide))
+    (property "MPN" "CSP0603AN101-WP30300563001-3T"
+      (at 166.37 172.72 0)
+      (effects
+        (font
+          (size 1.27 1.27)) hide))
+    (pin "1"
+      (uuid "666ab74d-364b-46ee-8756-101fc0968512"))
+    (pin "2"
+      (uuid "c5d380be-0e36-44e8-9c18-f71073d7c8e8"))
+    (instances
+      (project "retro-skyscreen-1601"
+        (path "/b6e4f126-c4cf-4efe-bdc2-6a4f64a070a2/1acdd38f-4b0f-44cb-8741-cdfdcdedb68e"
+          (reference "D204")
+          (unit 1)))))
+  (wire
+    (pts
+      (xy 162.56 172.72)
+      (xy 160.02 172.72))
+    (stroke
+      (width 0)
+      (type default))
+    (uuid "da3b9bda-f5c6-4f83-aaef-41853329e348"))
+  (label "ES_K03"
+    (at 160.02 172.72 180)
+    (fields_autoplaced)
+    (effects
+      (font
+        (size 1.27 1.27))
+      (justify right bottom))
+    (uuid "42f4adc6-d423-4432-a0fd-43e90f5b6aab"))
+  (wire
+    (pts
+      (xy 170.18 172.72)
+      (xy 172.72 172.72))
+    (stroke
+      (width 0)
+      (type default))
+    (uuid "b6b709c1-ef41-40a0-a240-278fc99d0750"))
+  (global_label "5V"
+    (shape bidirectional)
+    (at 172.72 172.72 0)
+    (fields_autoplaced)
+    (effects
+      (font
+        (size 1.27 1.27))
+      (justify left))
+    (uuid "ae4325be-595d-4e6d-9ae9-9693a152e2b8")
+    (property "Intersheetrefs" "${INTERSHEET_REFS}"
+      (at 172.72 172.72 0)
+      (effects
+        (font
+          (size 1.27 1.27))
+        (justify left) hide)))
+  (symbol
+    (lib_id "SkyParts:LED")
+    (at 46.99 187.96 0)
+    (unit 1)
+    (in_bom yes)
+    (on_board yes)
+    (dnp no)
+    (uuid "7572b87e-6773-4085-b3b6-d0fbfd2309d1")
+    (property "Reference" "D205"
+      (at 44.958 183.09 0)
+      (effects
+        (font
+          (size 1.27 1.27))
+        (justify left)))
+    (property "Value" "white"
+      (at 44.958 194.846 0)
+      (effects
+        (font
+          (size 1.27 1.27))
+        (justify left)))
+    (property "Footprint" "SkyParts:LED_CSP0603_Everlight"
+      (at 46.99 187.96 0)
+      (effects
+        (font
+          (size 1.27 1.27)) hide))
+    (property "Datasheet" "~"
+      (at 46.99 187.96 0)
+      (effects
+        (font
+          (size 1.27 1.27)) hide))
+    (property "MPN" "CSP0603AN101-WP30300563001-3T"
+      (at 46.99 187.96 0)
+      (effects
+        (font
+          (size 1.27 1.27)) hide))
+    (pin "1"
+      (uuid "af8aadb5-d87b-40ec-a986-2f4ab609827a"))
+    (pin "2"
+      (uuid "a40f0017-4ad4-4322-ac5e-deb0193a97ec"))
+    (instances
+      (project "retro-skyscreen-1601"
+        (path "/b6e4f126-c4cf-4efe-bdc2-6a4f64a070a2/1acdd38f-4b0f-44cb-8741-cdfdcdedb68e"
+          (reference "D205")
+          (unit 1)))))
+  (wire
+    (pts
+      (xy 43.18 187.96)
+      (xy 40.64 187.96))
+    (stroke
+      (width 0)
+      (type default))
+    (uuid "48b89ba5-c7cb-421e-91b1-95bf34e66343"))
+  (label "ES_K04"
+    (at 40.64 187.96 180)
+    (fields_autoplaced)
+    (effects
+      (font
+        (size 1.27 1.27))
+      (justify right bottom))
+    (uuid "a80d3927-c418-448e-a2db-489e10f67a52"))
+  (wire
+    (pts
+      (xy 50.8 187.96)
+      (xy 53.34 187.96))
+    (stroke
+      (width 0)
+      (type default))
+    (uuid "3be99b61-f1d1-4bf3-8594-19cfd966e4a5"))
+  (global_label "5V"
+    (shape bidirectional)
+    (at 53.34 187.96 0)
+    (fields_autoplaced)
+    (effects
+      (font
+        (size 1.27 1.27))
+      (justify left))
+    (uuid "4e77d69f-65c3-44e5-86bd-8a9f80041b4e")
+    (property "Intersheetrefs" "${INTERSHEET_REFS}"
+      (at 53.34 187.96 0)
+      (effects
+        (font
+          (size 1.27 1.27))
+        (justify left) hide)))
+  (symbol
+    (lib_id "SkyParts:LED")
+    (at 87.63 187.96 0)
+    (unit 1)
+    (in_bom yes)
+    (on_board yes)
+    (dnp no)
+    (uuid "78acd529-3f1d-4059-ac06-8f4c1f688722")
+    (property "Reference" "D206"
+      (at 85.598 183.09 0)
+      (effects
+        (font
+          (size 1.27 1.27))
+        (justify left)))
+    (property "Value" "white"
+      (at 85.598 194.846 0)
+      (effects
+        (font
+          (size 1.27 1.27))
+        (justify left)))
+    (property "Footprint" "SkyParts:LED_CSP0603_Everlight"
+      (at 87.63 187.96 0)
+      (effects
+        (font
+          (size 1.27 1.27)) hide))
+    (property "Datasheet" "~"
+      (at 87.63 187.96 0)
+      (effects
+        (font
+          (size 1.27 1.27)) hide))
+    (property "MPN" "CSP0603AN101-WP30300563001-3T"
+      (at 87.63 187.96 0)
+      (effects
+        (font
+          (size 1.27 1.27)) hide))
+    (pin "1"
+      (uuid "7623f027-4c95-4e19-b243-6d2fbbe6c029"))
+    (pin "2"
+      (uuid "ebd99b21-4c6f-4666-bce2-772baa7a5cc0"))
+    (instances
+      (project "retro-skyscreen-1601"
+        (path "/b6e4f126-c4cf-4efe-bdc2-6a4f64a070a2/1acdd38f-4b0f-44cb-8741-cdfdcdedb68e"
+          (reference "D206")
+          (unit 1)))))
+  (wire
+    (pts
+      (xy 83.82 187.96)
+      (xy 81.28 187.96))
+    (stroke
+      (width 0)
+      (type default))
+    (uuid "782a5971-91ea-4eeb-8290-c9aff5ddcd3d"))
+  (label "ES_K10"
+    (at 81.28 187.96 180)
+    (fields_autoplaced)
+    (effects
+      (font
+        (size 1.27 1.27))
+      (justify right bottom))
+    (uuid "ac72c3cd-b3b3-4023-8ca8-efebd14c6774"))
+  (wire
+    (pts
+      (xy 91.44 187.96)
+      (xy 93.98 187.96))
+    (stroke
+      (width 0)
+      (type default))
+    (uuid "70e8c786-6f7a-4dbf-a383-b33f89a3e330"))
+  (global_label "5V"
+    (shape bidirectional)
+    (at 93.98 187.96 0)
+    (fields_autoplaced)
+    (effects
+      (font
+        (size 1.27 1.27))
+      (justify left))
+    (uuid "ace6446a-54f3-4b4b-9a9d-0305f3029355")
+    (property "Intersheetrefs" "${INTERSHEET_REFS}"
+      (at 93.98 187.96 0)
+      (effects
+        (font
+          (size 1.27 1.27))
+        (justify left) hide)))
+  (symbol
+    (lib_id "SkyParts:LED")
+    (at 127 187.96 0)
+    (unit 1)
+    (in_bom yes)
+    (on_board yes)
+    (dnp no)
+    (uuid "7fbe3356-9780-4a0f-b10a-6e6390868864")
+    (property "Reference" "D207"
+      (at 124.968 183.09 0)
+      (effects
+        (font
+          (size 1.27 1.27))
+        (justify left)))
+    (property "Value" "white"
+      (at 124.968 194.846 0)
+      (effects
+        (font
+          (size 1.27 1.27))
+        (justify left)))
+    (property "Footprint" "SkyParts:LED_CSP0603_Everlight"
+      (at 127 187.96 0)
+      (effects
+        (font
+          (size 1.27 1.27)) hide))
+    (property "Datasheet" "~"
+      (at 127 187.96 0)
+      (effects
+        (font
+          (size 1.27 1.27)) hide))
+    (property "MPN" "CSP0603AN101-WP30300563001-3T"
+      (at 127 187.96 0)
+      (effects
+        (font
+          (size 1.27 1.27)) hide))
+    (pin "1"
+      (uuid "d8108ba5-dcca-4298-9c35-bd0d6e1dc4a3"))
+    (pin "2"
+      (uuid "9102ada7-cebf-474f-8347-0cdf174fe8af"))
+    (instances
+      (project "retro-skyscreen-1601"
+        (path "/b6e4f126-c4cf-4efe-bdc2-6a4f64a070a2/1acdd38f-4b0f-44cb-8741-cdfdcdedb68e"
+          (reference "D207")
+          (unit 1)))))
+  (wire
+    (pts
+      (xy 123.19 187.96)
+      (xy 120.65 187.96))
+    (stroke
+      (width 0)
+      (type default))
+    (uuid "08411674-458b-4161-a778-37806be51f35"))
+  (label "ES_K11"
+    (at 120.65 187.96 180)
+    (fields_autoplaced)
+    (effects
+      (font
+        (size 1.27 1.27))
+      (justify right bottom))
+    (uuid "c3710686-2a2a-467d-a7ee-a4613a7a6310"))
+  (wire
+    (pts
+      (xy 130.81 187.96)
+      (xy 133.35 187.96))
+    (stroke
+      (width 0)
+      (type default))
+    (uuid "26a28c29-d055-47e8-b380-538c33345801"))
+  (global_label "5V"
+    (shape bidirectional)
+    (at 133.35 187.96 0)
+    (fields_autoplaced)
+    (effects
+      (font
+        (size 1.27 1.27))
+      (justify left))
+    (uuid "c96a1239-a4f4-46ff-a9fa-06aa86d53d47")
+    (property "Intersheetrefs" "${INTERSHEET_REFS}"
+      (at 133.35 187.96 0)
+      (effects
+        (font
+          (size 1.27 1.27))
+        (justify left) hide)))
+  (symbol
+    (lib_id "SkyParts:LED")
+    (at 166.37 187.96 0)
+    (unit 1)
+    (in_bom yes)
+    (on_board yes)
+    (dnp no)
+    (uuid "51cd0537-0728-40ea-a808-a36d12bcec84")
+    (property "Reference" "D208"
+      (at 164.338 183.09 0)
+      (effects
+        (font
+          (size 1.27 1.27))
+        (justify left)))
+    (property "Value" "white"
+      (at 164.338 194.846 0)
+      (effects
+        (font
+          (size 1.27 1.27))
+        (justify left)))
+    (property "Footprint" "SkyParts:LED_CSP0603_Everlight"
+      (at 166.37 187.96 0)
+      (effects
+        (font
+          (size 1.27 1.27)) hide))
+    (property "Datasheet" "~"
+      (at 166.37 187.96 0)
+      (effects
+        (font
+          (size 1.27 1.27)) hide))
+    (property "MPN" "CSP0603AN101-WP30300563001-3T"
+      (at 166.37 187.96 0)
+      (effects
+        (font
+          (size 1.27 1.27)) hide))
+    (pin "1"
+      (uuid "32c252b2-5b22-4f7a-a625-d1e4865ecd03"))
+    (pin "2"
+      (uuid "48b82a1b-cba9-4eeb-b240-a82a59f7b0e0"))
+    (instances
+      (project "retro-skyscreen-1601"
+        (path "/b6e4f126-c4cf-4efe-bdc2-6a4f64a070a2/1acdd38f-4b0f-44cb-8741-cdfdcdedb68e"
+          (reference "D208")
+          (unit 1)))))
+  (wire
+    (pts
+      (xy 162.56 187.96)
+      (xy 160.02 187.96))
+    (stroke
+      (width 0)
+      (type default))
+    (uuid "00eca612-993f-42d7-9646-457beee8d190"))
+  (label "ES_K12"
+    (at 160.02 187.96 180)
+    (fields_autoplaced)
+    (effects
+      (font
+        (size 1.27 1.27))
+      (justify right bottom))
+    (uuid "38fb3f5d-1086-48cb-bc70-c0ac2cff8ae7"))
+  (wire
+    (pts
+      (xy 170.18 187.96)
+      (xy 172.72 187.96))
+    (stroke
+      (width 0)
+      (type default))
+    (uuid "f90e2518-a3eb-49cd-9614-fc4404fe65e3"))
+  (global_label "5V"
+    (shape bidirectional)
+    (at 172.72 187.96 0)
+    (fields_autoplaced)
+    (effects
+      (font
+        (size 1.27 1.27))
+      (justify left))
+    (uuid "ab9079fb-e0a4-42d7-8a83-3e8423ca8537")
+    (property "Intersheetrefs" "${INTERSHEET_REFS}"
+      (at 172.72 187.96 0)
+      (effects
+        (font
+          (size 1.27 1.27))
+        (justify left) hide)))
+  (symbol
+    (lib_id "SkyParts:LED")
+    (at 46.99 201.93 0)
+    (unit 1)
+    (in_bom yes)
+    (on_board yes)
+    (dnp no)
+    (uuid "93092320-08db-49e9-8735-6da3bd4da287")
+    (property "Reference" "D209"
+      (at 44.958 197.06 0)
+      (effects
+        (font
+          (size 1.27 1.27))
+        (justify left)))
+    (property "Value" "white"
+      (at 44.958 208.816 0)
+      (effects
+        (font
+          (size 1.27 1.27))
+        (justify left)))
+    (property "Footprint" "SkyParts:LED_CSP0603_Everlight"
+      (at 46.99 201.93 0)
+      (effects
+        (font
+          (size 1.27 1.27)) hide))
+    (property "Datasheet" "~"
+      (at 46.99 201.93 0)
+      (effects
+        (font
+          (size 1.27 1.27)) hide))
+    (property "MPN" "CSP0603AN101-WP30300563001-3T"
+      (at 46.99 201.93 0)
+      (effects
+        (font
+          (size 1.27 1.27)) hide))
+    (pin "1"
+      (uuid "8c971f6d-3e05-4270-ae8b-adf59d06c334"))
+    (pin "2"
+      (uuid "6d4aacc0-a428-4110-9479-0260cf929ec3"))
+    (instances
+      (project "retro-skyscreen-1601"
+        (path "/b6e4f126-c4cf-4efe-bdc2-6a4f64a070a2/1acdd38f-4b0f-44cb-8741-cdfdcdedb68e"
+          (reference "D209")
+          (unit 1)))))
+  (wire
+    (pts
+      (xy 43.18 201.93)
+      (xy 40.64 201.93))
+    (stroke
+      (width 0)
+      (type default))
+    (uuid "835523ea-3898-4072-a0c3-546da13bac75"))
+  (label "ES_K13"
+    (at 40.64 201.93 180)
+    (fields_autoplaced)
+    (effects
+      (font
+        (size 1.27 1.27))
+      (justify right bottom))
+    (uuid "6b4ed89b-790b-4dd7-a071-f46b594c3ce4"))
+  (wire
+    (pts
+      (xy 50.8 201.93)
+      (xy 53.34 201.93))
+    (stroke
+      (width 0)
+      (type default))
+    (uuid "bee9b42a-9139-4bce-b1d7-b92342621db6"))
+  (global_label "5V"
+    (shape bidirectional)
+    (at 53.34 201.93 0)
+    (fields_autoplaced)
+    (effects
+      (font
+        (size 1.27 1.27))
+      (justify left))
+    (uuid "4666834d-66d1-4953-9e27-bf259c479260")
+    (property "Intersheetrefs" "${INTERSHEET_REFS}"
+      (at 53.34 201.93 0)
+      (effects
+        (font
+          (size 1.27 1.27))
+        (justify left) hide)))
+  (symbol
+    (lib_id "SkyParts:LED")
+    (at 87.63 201.93 0)
+    (unit 1)
+    (in_bom yes)
+    (on_board yes)
+    (dnp no)
+    (uuid "783011d6-16d5-4178-95c6-cb5185aece04")
+    (property "Reference" "D210"
+      (at 85.598 197.06 0)
+      (effects
+        (font
+          (size 1.27 1.27))
+        (justify left)))
+    (property "Value" "white"
+      (at 85.598 208.816 0)
+      (effects
+        (font
+          (size 1.27 1.27))
+        (justify left)))
+    (property "Footprint" "SkyParts:LED_CSP0603_Everlight"
+      (at 87.63 201.93 0)
+      (effects
+        (font
+          (size 1.27 1.27)) hide))
+    (property "Datasheet" "~"
+      (at 87.63 201.93 0)
+      (effects
+        (font
+          (size 1.27 1.27)) hide))
+    (property "MPN" "CSP0603AN101-WP30300563001-3T"
+      (at 87.63 201.93 0)
+      (effects
+        (font
+          (size 1.27 1.27)) hide))
+    (pin "1"
+      (uuid "a0f0f010-a1c6-45d6-8d18-2c8dc8d08064"))
+    (pin "2"
+      (uuid "beee5554-d010-4ae9-a4cd-ff13a721f405"))
+    (instances
+      (project "retro-skyscreen-1601"
+        (path "/b6e4f126-c4cf-4efe-bdc2-6a4f64a070a2/1acdd38f-4b0f-44cb-8741-cdfdcdedb68e"
+          (reference "D210")
+          (unit 1)))))
+  (wire
+    (pts
+      (xy 83.82 201.93)
+      (xy 81.28 201.93))
+    (stroke
+      (width 0)
+      (type default))
+    (uuid "167206d4-d062-418e-9a74-f4e4bfa29cdd"))
+  (label "ES_K14"
+    (at 81.28 201.93 180)
+    (fields_autoplaced)
+    (effects
+      (font
+        (size 1.27 1.27))
+      (justify right bottom))
+    (uuid "f6ba4197-7115-4d29-acf1-14ec31337d66"))
+  (wire
+    (pts
+      (xy 91.44 201.93)
+      (xy 93.98 201.93))
+    (stroke
+      (width 0)
+      (type default))
+    (uuid "b98b21ae-e10e-41ef-bb7a-9438ed63b10d"))
+  (global_label "5V"
+    (shape bidirectional)
+    (at 93.98 201.93 0)
+    (fields_autoplaced)
+    (effects
+      (font
+        (size 1.27 1.27))
+      (justify left))
+    (uuid "33502d28-26d1-4512-aab6-42b73bbdf004")
+    (property "Intersheetrefs" "${INTERSHEET_REFS}"
+      (at 93.98 201.93 0)
+      (effects
+        (font
+          (size 1.27 1.27))
+        (justify left) hide)))
+  (symbol
+    (lib_id "SkyParts:LED")
+    (at 127 201.93 0)
+    (unit 1)
+    (in_bom yes)
+    (on_board yes)
+    (dnp no)
+    (uuid "2f8510a0-036c-498f-a33c-e873772aab31")
+    (property "Reference" "D211"
+      (at 124.968 197.06 0)
+      (effects
+        (font
+          (size 1.27 1.27))
+        (justify left)))
+    (property "Value" "white"
+      (at 124.968 208.816 0)
+      (effects
+        (font
+          (size 1.27 1.27))
+        (justify left)))
+    (property "Footprint" "SkyParts:LED_CSP0603_Everlight"
+      (at 127 201.93 0)
+      (effects
+        (font
+          (size 1.27 1.27)) hide))
+    (property "Datasheet" "~"
+      (at 127 201.93 0)
+      (effects
+        (font
+          (size 1.27 1.27)) hide))
+    (property "MPN" "CSP0603AN101-WP30300563001-3T"
+      (at 127 201.93 0)
+      (effects
+        (font
+          (size 1.27 1.27)) hide))
+    (pin "1"
+      (uuid "bbe43d8a-70e9-402d-aee2-e5a0dda9c2b1"))
+    (pin "2"
+      (uuid "2bd48536-d8d2-453d-98c8-e8358e7a50ea"))
+    (instances
+      (project "retro-skyscreen-1601"
+        (path "/b6e4f126-c4cf-4efe-bdc2-6a4f64a070a2/1acdd38f-4b0f-44cb-8741-cdfdcdedb68e"
+          (reference "D211")
+          (unit 1)))))
+  (wire
+    (pts
+      (xy 123.19 201.93)
+      (xy 120.65 201.93))
+    (stroke
+      (width 0)
+      (type default))
+    (uuid "f173a4f1-8d2c-4ebe-8829-6003321a07d2"))
+  (label "ES_K20"
+    (at 120.65 201.93 180)
+    (fields_autoplaced)
+    (effects
+      (font
+        (size 1.27 1.27))
+      (justify right bottom))
+    (uuid "045d826e-bd7c-4343-aacf-3d340338713e"))
+  (wire
+    (pts
+      (xy 130.81 201.93)
+      (xy 133.35 201.93))
+    (stroke
+      (width 0)
+      (type default))
+    (uuid "ddccc157-6022-4d22-9bd0-88b9dbf34fe1"))
+  (global_label "5V"
+    (shape bidirectional)
+    (at 133.35 201.93 0)
+    (fields_autoplaced)
+    (effects
+      (font
+        (size 1.27 1.27))
+      (justify left))
+    (uuid "0db74009-f1fd-47a7-8383-bb8a62f299d7")
+    (property "Intersheetrefs" "${INTERSHEET_REFS}"
+      (at 133.35 201.93 0)
+      (effects
+        (font
+          (size 1.27 1.27))
+        (justify left) hide)))
+  (symbol
+    (lib_id "SkyParts:LED")
+    (at 166.37 201.93 0)
+    (unit 1)
+    (in_bom yes)
+    (on_board yes)
+    (dnp no)
+    (uuid "72baa4e5-4d59-4a4b-b30c-ee54b5f11376")
+    (property "Reference" "D212"
+      (at 164.338 197.06 0)
+      (effects
+        (font
+          (size 1.27 1.27))
+        (justify left)))
+    (property "Value" "white"
+      (at 164.338 208.816 0)
+      (effects
+        (font
+          (size 1.27 1.27))
+        (justify left)))
+    (property "Footprint" "SkyParts:LED_CSP0603_Everlight"
+      (at 166.37 201.93 0)
+      (effects
+        (font
+          (size 1.27 1.27)) hide))
+    (property "Datasheet" "~"
+      (at 166.37 201.93 0)
+      (effects
+        (font
+          (size 1.27 1.27)) hide))
+    (property "MPN" "CSP0603AN101-WP30300563001-3T"
+      (at 166.37 201.93 0)
+      (effects
+        (font
+          (size 1.27 1.27)) hide))
+    (pin "1"
+      (uuid "a2606097-3b23-435a-a94a-af447b7abee4"))
+    (pin "2"
+      (uuid "f2b460dd-43b5-4dbd-ae54-45865f4cee59"))
+    (instances
+      (project "retro-skyscreen-1601"
+        (path "/b6e4f126-c4cf-4efe-bdc2-6a4f64a070a2/1acdd38f-4b0f-44cb-8741-cdfdcdedb68e"
+          (reference "D212")
+          (unit 1)))))
+  (wire
+    (pts
+      (xy 162.56 201.93)
+      (xy 160.02 201.93))
+    (stroke
+      (width 0)
+      (type default))
+    (uuid "cea996a9-8715-4ddd-916e-0ef835e10ec6"))
+  (label "ES_K21"
+    (at 160.02 201.93 180)
+    (fields_autoplaced)
+    (effects
+      (font
+        (size 1.27 1.27))
+      (justify right bottom))
+    (uuid "4aa3abab-72b4-44bf-82ae-cde244aff03f"))
+  (wire
+    (pts
+      (xy 170.18 201.93)
+      (xy 172.72 201.93))
+    (stroke
+      (width 0)
+      (type default))
+    (uuid "864d896c-6667-4285-b26c-38658df9cb03"))
+  (global_label "5V"
+    (shape bidirectional)
+    (at 172.72 201.93 0)
+    (fields_autoplaced)
+    (effects
+      (font
+        (size 1.27 1.27))
+      (justify left))
+    (uuid "6815f331-9ef3-4037-a0cf-4c720031210c")
+    (property "Intersheetrefs" "${INTERSHEET_REFS}"
+      (at 172.72 201.93 0)
+      (effects
+        (font
+          (size 1.27 1.27))
+        (justify left) hide)))
+  (symbol
+    (lib_id "SkyParts:LED")
+    (at 46.99 217.17 0)
+    (unit 1)
+    (in_bom yes)
+    (on_board yes)
+    (dnp no)
+    (uuid "16b8957c-5da2-4915-a5ca-eeae77630de4")
+    (property "Reference" "D213"
+      (at 44.958 212.3 0)
+      (effects
+        (font
+          (size 1.27 1.27))
+        (justify left)))
+    (property "Value" "white"
+      (at 44.958 224.056 0)
+      (effects
+        (font
+          (size 1.27 1.27))
+        (justify left)))
+    (property "Footprint" "SkyParts:LED_CSP0603_Everlight"
+      (at 46.99 217.17 0)
+      (effects
+        (font
+          (size 1.27 1.27)) hide))
+    (property "Datasheet" "~"
+      (at 46.99 217.17 0)
+      (effects
+        (font
+          (size 1.27 1.27)) hide))
+    (property "MPN" "CSP0603AN101-WP30300563001-3T"
+      (at 46.99 217.17 0)
+      (effects
+        (font
+          (size 1.27 1.27)) hide))
+    (pin "1"
+      (uuid "acd369f0-4fd9-4381-9380-b80022374e57"))
+    (pin "2"
+      (uuid "92edab62-bdca-4392-b486-180be8605fc6"))
+    (instances
+      (project "retro-skyscreen-1601"
+        (path "/b6e4f126-c4cf-4efe-bdc2-6a4f64a070a2/1acdd38f-4b0f-44cb-8741-cdfdcdedb68e"
+          (reference "D213")
+          (unit 1)))))
+  (wire
+    (pts
+      (xy 43.18 217.17)
+      (xy 40.64 217.17))
+    (stroke
+      (width 0)
+      (type default))
+    (uuid "69ab6e0a-23b4-472d-935d-a1cb15f6f428"))
+  (label "ES_K22"
+    (at 40.64 217.17 180)
+    (fields_autoplaced)
+    (effects
+      (font
+        (size 1.27 1.27))
+      (justify right bottom))
+    (uuid "e48f3a18-b1cd-40ec-a8e2-fe0bae16b8a7"))
+  (wire
+    (pts
+      (xy 50.8 217.17)
+      (xy 53.34 217.17))
+    (stroke
+      (width 0)
+      (type default))
+    (uuid "117a44a9-c372-48f2-bfdf-9ad974a9d6c2"))
+  (global_label "5V"
+    (shape bidirectional)
+    (at 53.34 217.17 0)
+    (fields_autoplaced)
+    (effects
+      (font
+        (size 1.27 1.27))
+      (justify left))
+    (uuid "61921caa-b0be-4570-ba1c-95ba75b87604")
+    (property "Intersheetrefs" "${INTERSHEET_REFS}"
+      (at 53.34 217.17 0)
+      (effects
+        (font
+          (size 1.27 1.27))
+        (justify left) hide)))
+  (symbol
+    (lib_id "SkyParts:LED")
+    (at 87.63 217.17 0)
+    (unit 1)
+    (in_bom yes)
+    (on_board yes)
+    (dnp no)
+    (uuid "ee805975-c5b8-4acf-aff8-5b4cfa8b5bd9")
+    (property "Reference" "D214"
+      (at 85.598 212.3 0)
+      (effects
+        (font
+          (size 1.27 1.27))
+        (justify left)))
+    (property "Value" "white"
+      (at 85.598 224.056 0)
+      (effects
+        (font
+          (size 1.27 1.27))
+        (justify left)))
+    (property "Footprint" "SkyParts:LED_CSP0603_Everlight"
+      (at 87.63 217.17 0)
+      (effects
+        (font
+          (size 1.27 1.27)) hide))
+    (property "Datasheet" "~"
+      (at 87.63 217.17 0)
+      (effects
+        (font
+          (size 1.27 1.27)) hide))
+    (property "MPN" "CSP0603AN101-WP30300563001-3T"
+      (at 87.63 217.17 0)
+      (effects
+        (font
+          (size 1.27 1.27)) hide))
+    (pin "1"
+      (uuid "ee82e22c-da7e-4f5d-af59-ba26c2baacd3"))
+    (pin "2"
+      (uuid "fed7c7d2-214e-46f9-994f-e0dd19c6fdb7"))
+    (instances
+      (project "retro-skyscreen-1601"
+        (path "/b6e4f126-c4cf-4efe-bdc2-6a4f64a070a2/1acdd38f-4b0f-44cb-8741-cdfdcdedb68e"
+          (reference "D214")
+          (unit 1)))))
+  (wire
+    (pts
+      (xy 83.82 217.17)
+      (xy 81.28 217.17))
+    (stroke
+      (width 0)
+      (type default))
+    (uuid "4e06f1d9-d7ef-4751-bec9-62a60aa30187"))
+  (label "ES_K23"
+    (at 81.28 217.17 180)
+    (fields_autoplaced)
+    (effects
+      (font
+        (size 1.27 1.27))
+      (justify right bottom))
+    (uuid "f8ddfd70-2502-47d0-8b03-a38df6199539"))
+  (wire
+    (pts
+      (xy 91.44 217.17)
+      (xy 93.98 217.17))
+    (stroke
+      (width 0)
+      (type default))
+    (uuid "b477382a-873f-4673-a723-879b05406c42"))
+  (global_label "5V"
+    (shape bidirectional)
+    (at 93.98 217.17 0)
+    (fields_autoplaced)
+    (effects
+      (font
+        (size 1.27 1.27))
+      (justify left))
+    (uuid "317d8030-560d-4149-a197-814d241ea583")
+    (property "Intersheetrefs" "${INTERSHEET_REFS}"
+      (at 93.98 217.17 0)
+      (effects
+        (font
+          (size 1.27 1.27))
+        (justify left) hide)))
+  (symbol
+    (lib_id "SkyParts:LED")
+    (at 127 217.17 0)
+    (unit 1)
+    (in_bom yes)
+    (on_board yes)
+    (dnp no)
+    (uuid "d3f7f8bf-7cdc-416c-bb7c-92cfebe39197")
+    (property "Reference" "D215"
+      (at 124.968 212.3 0)
+      (effects
+        (font
+          (size 1.27 1.27))
+        (justify left)))
+    (property "Value" "white"
+      (at 124.968 224.056 0)
+      (effects
+        (font
+          (size 1.27 1.27))
+        (justify left)))
+    (property "Footprint" "SkyParts:LED_CSP0603_Everlight"
+      (at 127 217.17 0)
+      (effects
+        (font
+          (size 1.27 1.27)) hide))
+    (property "Datasheet" "~"
+      (at 127 217.17 0)
+      (effects
+        (font
+          (size 1.27 1.27)) hide))
+    (property "MPN" "CSP0603AN101-WP30300563001-3T"
+      (at 127 217.17 0)
+      (effects
+        (font
+          (size 1.27 1.27)) hide))
+    (pin "1"
+      (uuid "d1efce89-dcf7-4510-877f-2be87391ea90"))
+    (pin "2"
+      (uuid "808cdf72-c3b5-474d-9bb8-8bcff5e29034"))
+    (instances
+      (project "retro-skyscreen-1601"
+        (path "/b6e4f126-c4cf-4efe-bdc2-6a4f64a070a2/1acdd38f-4b0f-44cb-8741-cdfdcdedb68e"
+          (reference "D215")
+          (unit 1)))))
+  (wire
+    (pts
+      (xy 123.19 217.17)
+      (xy 120.65 217.17))
+    (stroke
+      (width 0)
+      (type default))
+    (uuid "5557683e-15e3-49d3-a8fd-c0809cf35b2a"))
+  (label "ES_K24"
+    (at 120.65 217.17 180)
+    (fields_autoplaced)
+    (effects
+      (font
+        (size 1.27 1.27))
+      (justify right bottom))
+    (uuid "e09149ac-e5a4-48fd-9034-f250c7eb1d0f"))
+  (wire
+    (pts
+      (xy 130.81 217.17)
+      (xy 133.35 217.17))
+    (stroke
+      (width 0)
+      (type default))
+    (uuid "bde80bfe-5ffc-4a84-8d84-241206717d53"))
+  (global_label "5V"
+    (shape bidirectional)
+    (at 133.35 217.17 0)
+    (fields_autoplaced)
+    (effects
+      (font
+        (size 1.27 1.27))
+      (justify left))
+    (uuid "4c1658a1-ebb9-4d7f-af21-05297d24e9ea")
+    (property "Intersheetrefs" "${INTERSHEET_REFS}"
+      (at 133.35 217.17 0)
+      (effects
+        (font
+          (size 1.27 1.27))
+        (justify left) hide)))
+  (symbol
+    (lib_id "SkyParts:LED")
+    (at 166.37 217.17 0)
+    (unit 1)
+    (in_bom yes)
+    (on_board yes)
+    (dnp no)
+    (uuid "e5464db1-1ae6-4a3a-8841-8bbde41bb519")
+    (property "Reference" "D216"
+      (at 164.338 212.3 0)
+      (effects
+        (font
+          (size 1.27 1.27))
+        (justify left)))
+    (property "Value" "white"
+      (at 164.338 224.056 0)
+      (effects
+        (font
+          (size 1.27 1.27))
+        (justify left)))
+    (property "Footprint" "SkyParts:LED_CSP0603_Everlight"
+      (at 166.37 217.17 0)
+      (effects
+        (font
+          (size 1.27 1.27)) hide))
+    (property "Datasheet" "~"
+      (at 166.37 217.17 0)
+      (effects
+        (font
+          (size 1.27 1.27)) hide))
+    (property "MPN" "CSP0603AN101-WP30300563001-3T"
+      (at 166.37 217.17 0)
+      (effects
+        (font
+          (size 1.27 1.27)) hide))
+    (pin "1"
+      (uuid "7231db32-a24b-4787-8c38-d28c32de0e5a"))
+    (pin "2"
+      (uuid "bd365658-ce8f-4fe1-91ea-428ddd037261"))
+    (instances
+      (project "retro-skyscreen-1601"
+        (path "/b6e4f126-c4cf-4efe-bdc2-6a4f64a070a2/1acdd38f-4b0f-44cb-8741-cdfdcdedb68e"
+          (reference "D216")
+          (unit 1)))))
+  (wire
+    (pts
+      (xy 162.56 217.17)
+      (xy 160.02 217.17))
+    (stroke
+      (width 0)
+      (type default))
+    (uuid "0431946c-9118-4fa8-868e-dce15aa4c70e"))
+  (label "ES_K30"
+    (at 160.02 217.17 180)
+    (fields_autoplaced)
+    (effects
+      (font
+        (size 1.27 1.27))
+      (justify right bottom))
+    (uuid "77860d60-b9bd-452f-bd8f-cc54c89ee304"))
+  (wire
+    (pts
+      (xy 170.18 217.17)
+      (xy 172.72 217.17))
+    (stroke
+      (width 0)
+      (type default))
+    (uuid "82288a12-59f1-468b-8ac4-ddc3448f1e2c"))
+  (global_label "5V"
+    (shape bidirectional)
+    (at 172.72 217.17 0)
+    (fields_autoplaced)
+    (effects
+      (font
+        (size 1.27 1.27))
+      (justify left))
+    (uuid "7eeb375f-e04c-4444-8617-3ffb44932f20")
+    (property "Intersheetrefs" "${INTERSHEET_REFS}"
+      (at 172.72 217.17 0)
+      (effects
+        (font
+          (size 1.27 1.27))
+        (justify left) hide)))
+  (symbol
+    (lib_id "SkyParts:LED")
+    (at 46.99 231.14 0)
+    (unit 1)
+    (in_bom yes)
+    (on_board yes)
+    (dnp no)
+    (uuid "bb65bdbb-cb86-4e26-87c3-3324a48e69b5")
+    (property "Reference" "D217"
+      (at 44.958 226.27 0)
+      (effects
+        (font
+          (size 1.27 1.27))
+        (justify left)))
+    (property "Value" "white"
+      (at 44.958 238.026 0)
+      (effects
+        (font
+          (size 1.27 1.27))
+        (justify left)))
+    (property "Footprint" "SkyParts:LED_CSP0603_Everlight"
+      (at 46.99 231.14 0)
+      (effects
+        (font
+          (size 1.27 1.27)) hide))
+    (property "Datasheet" "~"
+      (at 46.99 231.14 0)
+      (effects
+        (font
+          (size 1.27 1.27)) hide))
+    (property "MPN" "CSP0603AN101-WP30300563001-3T"
+      (at 46.99 231.14 0)
+      (effects
+        (font
+          (size 1.27 1.27)) hide))
+    (pin "1"
+      (uuid "c43540ad-963f-4436-8c1f-37985022dd43"))
+    (pin "2"
+      (uuid "73fd3581-5876-4d1e-8c1a-5f91c03096fc"))
+    (instances
+      (project "retro-skyscreen-1601"
+        (path "/b6e4f126-c4cf-4efe-bdc2-6a4f64a070a2/1acdd38f-4b0f-44cb-8741-cdfdcdedb68e"
+          (reference "D217")
+          (unit 1)))))
+  (wire
+    (pts
+      (xy 43.18 231.14)
+      (xy 40.64 231.14))
+    (stroke
+      (width 0)
+      (type default))
+    (uuid "2dafb8a4-a71f-42a6-8b69-d98f535f910e"))
+  (label "ES_K31"
+    (at 40.64 231.14 180)
+    (fields_autoplaced)
+    (effects
+      (font
+        (size 1.27 1.27))
+      (justify right bottom))
+    (uuid "42082ed2-142d-409b-982d-c6cb2659c8fc"))
+  (wire
+    (pts
+      (xy 50.8 231.14)
+      (xy 53.34 231.14))
+    (stroke
+      (width 0)
+      (type default))
+    (uuid "adc0e4e7-4229-48cb-bc43-e053cd1a617f"))
+  (global_label "5V"
+    (shape bidirectional)
+    (at 53.34 231.14 0)
+    (fields_autoplaced)
+    (effects
+      (font
+        (size 1.27 1.27))
+      (justify left))
+    (uuid "31c3d252-8254-43fc-a006-0eb259bbc07e")
+    (property "Intersheetrefs" "${INTERSHEET_REFS}"
+      (at 53.34 231.14 0)
+      (effects
+        (font
+          (size 1.27 1.27))
+        (justify left) hide)))
+  (symbol
+    (lib_id "SkyParts:LED")
+    (at 87.63 231.14 0)
+    (unit 1)
+    (in_bom yes)
+    (on_board yes)
+    (dnp no)
+    (uuid "f0c3eb8d-1e61-4c56-a40a-98fda70fba5b")
+    (property "Reference" "D218"
+      (at 85.598 226.27 0)
+      (effects
+        (font
+          (size 1.27 1.27))
+        (justify left)))
+    (property "Value" "white"
+      (at 85.598 238.026 0)
+      (effects
+        (font
+          (size 1.27 1.27))
+        (justify left)))
+    (property "Footprint" "SkyParts:LED_CSP0603_Everlight"
+      (at 87.63 231.14 0)
+      (effects
+        (font
+          (size 1.27 1.27)) hide))
+    (property "Datasheet" "~"
+      (at 87.63 231.14 0)
+      (effects
+        (font
+          (size 1.27 1.27)) hide))
+    (property "MPN" "CSP0603AN101-WP30300563001-3T"
+      (at 87.63 231.14 0)
+      (effects
+        (font
+          (size 1.27 1.27)) hide))
+    (pin "1"
+      (uuid "74d8c625-daac-4427-83e1-69e2e6982729"))
+    (pin "2"
+      (uuid "d88960e0-9b93-43bb-8976-29d499ec9d03"))
+    (instances
+      (project "retro-skyscreen-1601"
+        (path "/b6e4f126-c4cf-4efe-bdc2-6a4f64a070a2/1acdd38f-4b0f-44cb-8741-cdfdcdedb68e"
+          (reference "D218")
+          (unit 1)))))
+  (wire
+    (pts
+      (xy 83.82 231.14)
+      (xy 81.28 231.14))
+    (stroke
+      (width 0)
+      (type default))
+    (uuid "8f4538f9-4307-4715-9c43-aa4cb35cef94"))
+  (label "ES_K32"
+    (at 81.28 231.14 180)
+    (fields_autoplaced)
+    (effects
+      (font
+        (size 1.27 1.27))
+      (justify right bottom))
+    (uuid "377a9085-3b85-413e-ac76-c7fbcf328da6"))
+  (wire
+    (pts
+      (xy 91.44 231.14)
+      (xy 93.98 231.14))
+    (stroke
+      (width 0)
+      (type default))
+    (uuid "ad160a36-237d-4895-9fec-61d98d1d4c74"))
+  (global_label "5V"
+    (shape bidirectional)
+    (at 93.98 231.14 0)
+    (fields_autoplaced)
+    (effects
+      (font
+        (size 1.27 1.27))
+      (justify left))
+    (uuid "6f26bc86-4a1f-4c73-ae44-b3d876f29a66")
+    (property "Intersheetrefs" "${INTERSHEET_REFS}"
+      (at 93.98 231.14 0)
+      (effects
+        (font
+          (size 1.27 1.27))
+        (justify left) hide)))
+  (symbol
+    (lib_id "SkyParts:LED")
+    (at 127 231.14 0)
+    (unit 1)
+    (in_bom yes)
+    (on_board yes)
+    (dnp no)
+    (uuid "936b3b84-0da0-48b0-a34d-ea91cc7e39df")
+    (property "Reference" "D219"
+      (at 124.968 226.27 0)
+      (effects
+        (font
+          (size 1.27 1.27))
+        (justify left)))
+    (property "Value" "white"
+      (at 124.968 238.026 0)
+      (effects
+        (font
+          (size 1.27 1.27))
+        (justify left)))
+    (property "Footprint" "SkyParts:LED_CSP0603_Everlight"
+      (at 127 231.14 0)
+      (effects
+        (font
+          (size 1.27 1.27)) hide))
+    (property "Datasheet" "~"
+      (at 127 231.14 0)
+      (effects
+        (font
+          (size 1.27 1.27)) hide))
+    (property "MPN" "CSP0603AN101-WP30300563001-3T"
+      (at 127 231.14 0)
+      (effects
+        (font
+          (size 1.27 1.27)) hide))
+    (pin "1"
+      (uuid "a48e513f-1882-4895-bdb2-154b713d6c91"))
+    (pin "2"
+      (uuid "74ffed18-eaaf-49cf-9f11-70965e81d3a7"))
+    (instances
+      (project "retro-skyscreen-1601"
+        (path "/b6e4f126-c4cf-4efe-bdc2-6a4f64a070a2/1acdd38f-4b0f-44cb-8741-cdfdcdedb68e"
+          (reference "D219")
+          (unit 1)))))
+  (wire
+    (pts
+      (xy 123.19 231.14)
+      (xy 120.65 231.14))
+    (stroke
+      (width 0)
+      (type default))
+    (uuid "d2596742-073e-471c-93cd-17043b5ec893"))
+  (label "ES_K33"
+    (at 120.65 231.14 180)
+    (fields_autoplaced)
+    (effects
+      (font
+        (size 1.27 1.27))
+      (justify right bottom))
+    (uuid "ced2d662-9b66-4997-a0c0-3a384e26fe59"))
+  (wire
+    (pts
+      (xy 130.81 231.14)
+      (xy 133.35 231.14))
+    (stroke
+      (width 0)
+      (type default))
+    (uuid "aefdffc6-497c-4e17-aad6-945cd47bbb73"))
+  (global_label "5V"
+    (shape bidirectional)
+    (at 133.35 231.14 0)
+    (fields_autoplaced)
+    (effects
+      (font
+        (size 1.27 1.27))
+      (justify left))
+    (uuid "7017bd52-0449-4f8a-8622-3416dc538fcc")
+    (property "Intersheetrefs" "${INTERSHEET_REFS}"
+      (at 133.35 231.14 0)
+      (effects
+        (font
+          (size 1.27 1.27))
+        (justify left) hide)))
+  (symbol
+    (lib_id "SkyParts:LED")
+    (at 166.37 231.14 0)
+    (unit 1)
+    (in_bom yes)
+    (on_board yes)
+    (dnp no)
+    (uuid "1fd68da6-4edf-4566-b9b4-70c669a883b3")
+    (property "Reference" "D220"
+      (at 164.338 226.27 0)
+      (effects
+        (font
+          (size 1.27 1.27))
+        (justify left)))
+    (property "Value" "white"
+      (at 164.338 238.026 0)
+      (effects
+        (font
+          (size 1.27 1.27))
+        (justify left)))
+    (property "Footprint" "SkyParts:LED_CSP0603_Everlight"
+      (at 166.37 231.14 0)
+      (effects
+        (font
+          (size 1.27 1.27)) hide))
+    (property "Datasheet" "~"
+      (at 166.37 231.14 0)
+      (effects
+        (font
+          (size 1.27 1.27)) hide))
+    (property "MPN" "CSP0603AN101-WP30300563001-3T"
+      (at 166.37 231.14 0)
+      (effects
+        (font
+          (size 1.27 1.27)) hide))
+    (pin "1"
+      (uuid "9218d20d-c7f7-4a0d-bd2e-852d005dac88"))
+    (pin "2"
+      (uuid "d894424a-87ab-4850-b384-00d54ea4614d"))
+    (instances
+      (project "retro-skyscreen-1601"
+        (path "/b6e4f126-c4cf-4efe-bdc2-6a4f64a070a2/1acdd38f-4b0f-44cb-8741-cdfdcdedb68e"
+          (reference "D220")
+          (unit 1)))))
+  (wire
+    (pts
+      (xy 162.56 231.14)
+      (xy 160.02 231.14))
+    (stroke
+      (width 0)
+      (type default))
+    (uuid "8d757eea-99b0-415d-bb9a-9914e42fc9ce"))
+  (label "ES_K34"
+    (at 160.02 231.14 180)
+    (fields_autoplaced)
+    (effects
+      (font
+        (size 1.27 1.27))
+      (justify right bottom))
+    (uuid "46019364-af09-4cfd-a237-51fcbfc6c957"))
+  (wire
+    (pts
+      (xy 170.18 231.14)
+      (xy 172.72 231.14))
+    (stroke
+      (width 0)
+      (type default))
+    (uuid "eb1e2955-60b7-4709-a7b8-13a1bd74bc33"))
+  (global_label "5V"
+    (shape bidirectional)
+    (at 172.72 231.14 0)
+    (fields_autoplaced)
+    (effects
+      (font
+        (size 1.27 1.27))
+      (justify left))
+    (uuid "3b72b702-d8e9-402c-82a1-b637e6d276db")
+    (property "Intersheetrefs" "${INTERSHEET_REFS}"
+      (at 172.72 231.14 0)
+      (effects
+        (font
+          (size 1.27 1.27))
+        (justify left) hide)))
+  (symbol
+    (lib_id "SkyParts:LED")
+    (at 46.99 245.11 0)
+    (unit 1)
+    (in_bom yes)
+    (on_board yes)
+    (dnp no)
+    (uuid "1ae61bca-ee25-4f2c-8bc0-0ab75d514329")
+    (property "Reference" "D221"
+      (at 44.958 240.24 0)
+      (effects
+        (font
+          (size 1.27 1.27))
+        (justify left)))
+    (property "Value" "white"
+      (at 44.958 251.996 0)
+      (effects
+        (font
+          (size 1.27 1.27))
+        (justify left)))
+    (property "Footprint" "SkyParts:LED_CSP0603_Everlight"
+      (at 46.99 245.11 0)
+      (effects
+        (font
+          (size 1.27 1.27)) hide))
+    (property "Datasheet" "~"
+      (at 46.99 245.11 0)
+      (effects
+        (font
+          (size 1.27 1.27)) hide))
+    (property "MPN" "CSP0603AN101-WP30300563001-3T"
+      (at 46.99 245.11 0)
+      (effects
+        (font
+          (size 1.27 1.27)) hide))
+    (pin "1"
+      (uuid "b4169c96-5a77-44df-ae5d-1944f743c598"))
+    (pin "2"
+      (uuid "4b51940c-6ad9-4d99-8ad6-ac27eb649eff"))
+    (instances
+      (project "retro-skyscreen-1601"
+        (path "/b6e4f126-c4cf-4efe-bdc2-6a4f64a070a2/1acdd38f-4b0f-44cb-8741-cdfdcdedb68e"
+          (reference "D221")
+          (unit 1)))))
+  (wire
+    (pts
+      (xy 43.18 245.11)
+      (xy 40.64 245.11))
+    (stroke
+      (width 0)
+      (type default))
+    (uuid "a28d7626-7416-4dc7-a07b-44a4d72806c4"))
+  (label "ES_K40"
+    (at 40.64 245.11 180)
+    (fields_autoplaced)
+    (effects
+      (font
+        (size 1.27 1.27))
+      (justify right bottom))
+    (uuid "793faf4a-72cd-4e31-a5f8-ccbcc5ae0026"))
+  (wire
+    (pts
+      (xy 50.8 245.11)
+      (xy 53.34 245.11))
+    (stroke
+      (width 0)
+      (type default))
+    (uuid "42ecbbe7-1a70-41c6-87e7-c166dd3f8a67"))
+  (global_label "5V"
+    (shape bidirectional)
+    (at 53.34 245.11 0)
+    (fields_autoplaced)
+    (effects
+      (font
+        (size 1.27 1.27))
+      (justify left))
+    (uuid "02a07035-7e98-4f3f-8595-6abb2a6eef5c")
+    (property "Intersheetrefs" "${INTERSHEET_REFS}"
+      (at 53.34 245.11 0)
+      (effects
+        (font
+          (size 1.27 1.27))
+        (justify left) hide)))
+  (symbol
+    (lib_id "SkyParts:LED")
+    (at 87.63 245.11 0)
+    (unit 1)
+    (in_bom yes)
+    (on_board yes)
+    (dnp no)
+    (uuid "98fed28a-c65e-4416-b5b1-232215770eeb")
+    (property "Reference" "D222"
+      (at 85.598 240.24 0)
+      (effects
+        (font
+          (size 1.27 1.27))
+        (justify left)))
+    (property "Value" "white"
+      (at 85.598 251.996 0)
+      (effects
+        (font
+          (size 1.27 1.27))
+        (justify left)))
+    (property "Footprint" "SkyParts:LED_CSP0603_Everlight"
+      (at 87.63 245.11 0)
+      (effects
+        (font
+          (size 1.27 1.27)) hide))
+    (property "Datasheet" "~"
+      (at 87.63 245.11 0)
+      (effects
+        (font
+          (size 1.27 1.27)) hide))
+    (property "MPN" "CSP0603AN101-WP30300563001-3T"
+      (at 87.63 245.11 0)
+      (effects
+        (font
+          (size 1.27 1.27)) hide))
+    (pin "1"
+      (uuid "0cb074c6-8fe8-4492-91b8-61059fa3ad5e"))
+    (pin "2"
+      (uuid "f0f35f4a-143d-4661-b51f-0324b31fb865"))
+    (instances
+      (project "retro-skyscreen-1601"
+        (path "/b6e4f126-c4cf-4efe-bdc2-6a4f64a070a2/1acdd38f-4b0f-44cb-8741-cdfdcdedb68e"
+          (reference "D222")
+          (unit 1)))))
+  (wire
+    (pts
+      (xy 83.82 245.11)
+      (xy 81.28 245.11))
+    (stroke
+      (width 0)
+      (type default))
+    (uuid "9aa3bf54-8fbc-4450-85cb-8d19d07d9650"))
+  (label "ES_K41"
+    (at 81.28 245.11 180)
+    (fields_autoplaced)
+    (effects
+      (font
+        (size 1.27 1.27))
+      (justify right bottom))
+    (uuid "5cfb741a-a59b-4b44-8bfa-df623f865335"))
+  (wire
+    (pts
+      (xy 91.44 245.11)
+      (xy 93.98 245.11))
+    (stroke
+      (width 0)
+      (type default))
+    (uuid "a04a6654-4e08-444e-8427-58fa5863f64f"))
+  (global_label "5V"
+    (shape bidirectional)
+    (at 93.98 245.11 0)
+    (fields_autoplaced)
+    (effects
+      (font
+        (size 1.27 1.27))
+      (justify left))
+    (uuid "69a619de-acbb-4608-8856-81577f0a8939")
+    (property "Intersheetrefs" "${INTERSHEET_REFS}"
+      (at 93.98 245.11 0)
+      (effects
+        (font
+          (size 1.27 1.27))
+        (justify left) hide)))
+  (symbol
+    (lib_id "SkyParts:LED")
+    (at 127 245.11 0)
+    (unit 1)
+    (in_bom yes)
+    (on_board yes)
+    (dnp no)
+    (uuid "df85ae58-7206-48aa-aa0c-476d8017d9b0")
+    (property "Reference" "D223"
+      (at 124.968 240.24 0)
+      (effects
+        (font
+          (size 1.27 1.27))
+        (justify left)))
+    (property "Value" "white"
+      (at 124.968 251.996 0)
+      (effects
+        (font
+          (size 1.27 1.27))
+        (justify left)))
+    (property "Footprint" "SkyParts:LED_CSP0603_Everlight"
+      (at 127 245.11 0)
+      (effects
+        (font
+          (size 1.27 1.27)) hide))
+    (property "Datasheet" "~"
+      (at 127 245.11 0)
+      (effects
+        (font
+          (size 1.27 1.27)) hide))
+    (property "MPN" "CSP0603AN101-WP30300563001-3T"
+      (at 127 245.11 0)
+      (effects
+        (font
+          (size 1.27 1.27)) hide))
+    (pin "1"
+      (uuid "ec02abd9-3964-4f81-89e5-8d89ccfe403a"))
+    (pin "2"
+      (uuid "62c456a8-adf1-47d9-a108-baf1644522ce"))
+    (instances
+      (project "retro-skyscreen-1601"
+        (path "/b6e4f126-c4cf-4efe-bdc2-6a4f64a070a2/1acdd38f-4b0f-44cb-8741-cdfdcdedb68e"
+          (reference "D223")
+          (unit 1)))))
+  (wire
+    (pts
+      (xy 123.19 245.11)
+      (xy 120.65 245.11))
+    (stroke
+      (width 0)
+      (type default))
+    (uuid "9eac82e2-6f30-4c39-95f3-a4ffa7d6dc08"))
+  (label "ES_K42"
+    (at 120.65 245.11 180)
+    (fields_autoplaced)
+    (effects
+      (font
+        (size 1.27 1.27))
+      (justify right bottom))
+    (uuid "13dcfb65-c58f-4399-bc3c-5d5d1ed2597f"))
+  (wire
+    (pts
+      (xy 130.81 245.11)
+      (xy 133.35 245.11))
+    (stroke
+      (width 0)
+      (type default))
+    (uuid "67d278f4-2445-4186-a702-c843598a5f15"))
+  (global_label "5V"
+    (shape bidirectional)
+    (at 133.35 245.11 0)
+    (fields_autoplaced)
+    (effects
+      (font
+        (size 1.27 1.27))
+      (justify left))
+    (uuid "64a6f0f5-76e9-4e15-ab0c-289ef1677039")
+    (property "Intersheetrefs" "${INTERSHEET_REFS}"
+      (at 133.35 245.11 0)
+      (effects
+        (font
+          (size 1.27 1.27))
+        (justify left) hide)))
+  (symbol
+    (lib_id "SkyParts:LED")
+    (at 166.37 245.11 0)
+    (unit 1)
+    (in_bom yes)
+    (on_board yes)
+    (dnp no)
+    (uuid "8d3bd3ca-bf8a-4cf6-a583-86da4bf5360f")
+    (property "Reference" "D224"
+      (at 164.338 240.24 0)
+      (effects
+        (font
+          (size 1.27 1.27))
+        (justify left)))
+    (property "Value" "white"
+      (at 164.338 251.996 0)
+      (effects
+        (font
+          (size 1.27 1.27))
+        (justify left)))
+    (property "Footprint" "SkyParts:LED_CSP0603_Everlight"
+      (at 166.37 245.11 0)
+      (effects
+        (font
+          (size 1.27 1.27)) hide))
+    (property "Datasheet" "~"
+      (at 166.37 245.11 0)
+      (effects
+        (font
+          (size 1.27 1.27)) hide))
+    (property "MPN" "CSP0603AN101-WP30300563001-3T"
+      (at 166.37 245.11 0)
+      (effects
+        (font
+          (size 1.27 1.27)) hide))
+    (pin "1"
+      (uuid "f966d45d-d04c-4899-82f6-54eb07ca88bc"))
+    (pin "2"
+      (uuid "38aa9128-30c0-4991-b09d-e911731ce6e7"))
+    (instances
+      (project "retro-skyscreen-1601"
+        (path "/b6e4f126-c4cf-4efe-bdc2-6a4f64a070a2/1acdd38f-4b0f-44cb-8741-cdfdcdedb68e"
+          (reference "D224")
+          (unit 1)))))
+  (wire
+    (pts
+      (xy 162.56 245.11)
+      (xy 160.02 245.11))
+    (stroke
+      (width 0)
+      (type default))
+    (uuid "1d3e427a-fec6-443f-b2ab-6d969164f341"))
+  (label "ES_K43"
+    (at 160.02 245.11 180)
+    (fields_autoplaced)
+    (effects
+      (font
+        (size 1.27 1.27))
+      (justify right bottom))
+    (uuid "1fa2de60-aeaf-480e-b517-1f9887adc33e"))
+  (wire
+    (pts
+      (xy 170.18 245.11)
+      (xy 172.72 245.11))
+    (stroke
+      (width 0)
+      (type default))
+    (uuid "1aaddf94-b37c-4b4b-941d-39db74c9bb4c"))
+  (global_label "5V"
+    (shape bidirectional)
+    (at 172.72 245.11 0)
+    (fields_autoplaced)
+    (effects
+      (font
+        (size 1.27 1.27))
+      (justify left))
+    (uuid "ada63586-d250-49c2-ae87-98328d14c62e")
+    (property "Intersheetrefs" "${INTERSHEET_REFS}"
+      (at 172.72 245.11 0)
+      (effects
+        (font
+          (size 1.27 1.27))
+        (justify left) hide)))
+  (symbol
+    (lib_id "SkyParts:LED")
+    (at 46.99 260.35 0)
+    (unit 1)
+    (in_bom yes)
+    (on_board yes)
+    (dnp no)
+    (uuid "78d97bde-b7fc-4e9e-9781-82a79ac0818f")
+    (property "Reference" "D225"
+      (at 44.958 255.48 0)
+      (effects
+        (font
+          (size 1.27 1.27))
+        (justify left)))
+    (property "Value" "white"
+      (at 44.958 267.236 0)
+      (effects
+        (font
+          (size 1.27 1.27))
+        (justify left)))
+    (property "Footprint" "SkyParts:LED_CSP0603_Everlight"
+      (at 46.99 260.35 0)
+      (effects
+        (font
+          (size 1.27 1.27)) hide))
+    (property "Datasheet" "~"
+      (at 46.99 260.35 0)
+      (effects
+        (font
+          (size 1.27 1.27)) hide))
+    (property "MPN" "CSP0603AN101-WP30300563001-3T"
+      (at 46.99 260.35 0)
+      (effects
+        (font
+          (size 1.27 1.27)) hide))
+    (pin "1"
+      (uuid "4648a127-d483-45b9-ae3d-5a4042d3e9b9"))
+    (pin "2"
+      (uuid "845c97d8-0b55-4ef5-adb3-3946a9d4bf7c"))
+    (instances
+      (project "retro-skyscreen-1601"
+        (path "/b6e4f126-c4cf-4efe-bdc2-6a4f64a070a2/1acdd38f-4b0f-44cb-8741-cdfdcdedb68e"
+          (reference "D225")
+          (unit 1)))))
+  (wire
+    (pts
+      (xy 43.18 260.35)
+      (xy 40.64 260.35))
+    (stroke
+      (width 0)
+      (type default))
+    (uuid "abcd88d8-5055-46c7-9385-813aa92380b0"))
+  (label "ES_K44"
+    (at 40.64 260.35 180)
+    (fields_autoplaced)
+    (effects
+      (font
+        (size 1.27 1.27))
+      (justify right bottom))
+    (uuid "bcf69da7-fe55-4344-b5e1-40beb386799a"))
+  (wire
+    (pts
+      (xy 50.8 260.35)
+      (xy 53.34 260.35))
+    (stroke
+      (width 0)
+      (type default))
+    (uuid "f860137d-86dc-4006-9f38-1adf98f48fd5"))
+  (global_label "5V"
+    (shape bidirectional)
+    (at 53.34 260.35 0)
+    (fields_autoplaced)
+    (effects
+      (font
+        (size 1.27 1.27))
+      (justify left))
+    (uuid "a127e560-59ce-4f54-8d2b-1b6b2c8ec689")
+    (property "Intersheetrefs" "${INTERSHEET_REFS}"
+      (at 53.34 260.35 0)
+      (effects
+        (font
+          (size 1.27 1.27))
+        (justify left) hide)))
+  (text "LAMP BOARD: face 2"
+    (at 22.86 22.86 0)
+    (effects
+      (font
+        (size 2.2 2.2) bold)
+      (justify left bottom))
+    (uuid "859a2433-88f3-4713-a2db-375844a31395")))

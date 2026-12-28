@@ -1,0 +1,21 @@
+// plays all four games alone and as a family, many times; also: what happens when nobody touches, how fast a light may change, and every picture is the right way round
+import {createRequire} from 'module'; import fs from 'fs'; import path from 'path'; import {fileURLToPath} from 'url'; const here=path.dirname(fileURLToPath(import.meta.url)),rq=createRequire(import.meta.url); const src=path.join(here,'../../web/src'); const Core=rq(src+'/core.js'),Bot=rq(src+'/bots.js');
+const G=['snake','dodge','ping-pong','put out']; let bad=0, fastest=1e9, vec=[];
+for(let g=0;g<4;g++) for(const fam of [0,2,4]){ const res=[],time=[]; let toggles=0;
+ for(let s=1;s<=60;s++){ const c=new Core(g,s*7919), near=s&3; const b=new Bot(c,fam,near); let t=0,lastLv=new Float64Array(25),hist=Array.from({length:25},()=>[]),up=new Array(25).fill(0),t0=0;
+  while(c.state!==Core.END&&t<900){ c.tick(b.step()); t+=Core.DT; if(c.state===Core.PLAY&&!t0)t0=t; for(let k=0;k<25;k++){ const v=c.out[k]; if(v>.8&&up[k]!==1){ if(up[k]===-1){hist[k].push(t);} up[k]=1;} if(v<.2)up[k]=-1; } }
+  for(const h of hist) for(let a=0;a+2<h.length;a++) fastest=Math.min(fastest,h[a+2]-h[a]);
+  if(c.state!==Core.END){bad++;console.log('never ends',G[g],fam,s);} res.push(c.score); time.push(t-t0); if(fam&&!c.family) bad++; }
+ const win=res.filter((r,i)=>r===25||(g===3&&r===0)).length; console.log(`${G[g].padEnd(9)} ${fam?fam+' people':'alone   '} finished by the rule player ${win}/60 | squares lit at the end, middle ${res.sort((a,b)=>a-b)[30]} | seconds, middle ${time.sort((a,b)=>a-b)[30].toFixed(0)}`); if(win<50) bad++; }
+console.log('quickest three ups and downs of one light (dark, bright, dark, bright ...): '+(fastest).toFixed(2)+' s for two rounds'); if(fastest<.67) bad++;
+// nobody plays
+for(let g=0;g<4;g++){ const c=new Core(g,5); let t=0; for(;t<3;t+=.02)c.tick(0); for(;t<3.5;t+=.02)c.tick(4); let left=0; for(;t<90;t+=.02){c.tick(0); if(c.state===Core.SKY&&!left)left=t;} console.log(G[g],'left alone: ends with',c.score,'squares, back to the night sky after',left.toFixed(1),'s'); if(c.state!==Core.SKY) bad++; }
+// hands stay on while it is put on the stand: must not start
+{ const c=new Core(0,1); for(let t=0;t<5;t+=.02)c.tick(15); if(c.state!==Core.SKY)bad++; for(let t=0;t<.5;t+=.02)c.tick(0); for(let t=0;t<.7;t+=.02)c.tick(4); if(c.state!==Core.PLAY||c.family||c.near!==2)bad++; console.log('hands on while it is set down: waits for them to go, then starts:',c.state===Core.PLAY); }
+// directions: player at side n touches right -> the head moves to the right for that player, which on the ceiling is towards side n+1; far -> on the ceiling towards the player
+{ const S=[[0,1],[-1,0],[0,-1],[1,0]]; let ok=true; for(let n=0;n<4;n++) for(const [rel,to] of [[1,1],[3,3],[2,0],[0,2]]){ const c=new Core(0,99+n); const run=(m,s)=>{for(let t=0;t<s;t+=.02)c.tick(m);}; run(0,2);run(1<<n,.3);run(0,.5); c.food=null; const m=1<<((n+rel)&3); run(m,.1);run(0,.55); let k=c.out.indexOf(Math.max(...c.out)),u=(k/5|0)-2,v=k%5-2; const w=S[(n+to)&3]; if(u!==w[0]||v!==w[1]){ok=false;console.log('alone',n,rel,u,v,w);} }
+ for(let s=0;s<4;s++){ const c=new Core(0,7+s); const run=(m,q)=>{for(let t=0;t<q;t+=.02)c.tick(m);}; run(0,2);run(15,.3);run(0,.5); c.food=null; run(1<<s,.1);run(0,.55); let k=c.out.indexOf(Math.max(...c.out)),u=(k/5|0)-2,v=k%5-2; const w=S[s]; if(u!==w[0]||v!==w[1]){ok=false;console.log('family',s,u,v,w);} }
+ console.log('directions right, alone from 4 sides and as a family:',ok); if(!ok)bad++; }
+// answers for the firmware: same touches, same pictures
+const out=process.argv[2]; if(out){ for(let g=0;g<4;g++) for(const fam of [0,4]){ const c=new Core(g,1234+g),b=new Bot(c,fam,1); const tape=[],snap=[]; let last=-1; for(let n=1;n<=1500;n++){ const m=b.step(); if(m!==last){tape.push([n,m]);last=m;} c.tick(m); if(n%150===0) snap.push({tick:n,state:c.state,score:c.score,light:[...c.out].map(x=>+x.toFixed(3))}); } vec.push({game:g,name:G[g],people:fam||1,seed:1234+g,touches:tape,pictures:snap}); } fs.writeFileSync(out,JSON.stringify({tick_ms:20,note:'touches: [tick, mask] from that tick on; light: out[u*5+v] on the ceiling',runs:vec})); console.log('test vectors',vec.length); }
+console.log(bad?'WRONG '+bad:'games all right'); process.exit(bad?1:0);

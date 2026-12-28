@@ -1,0 +1,18 @@
+<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover"><title>RETRO SKYSCREEN 1601</title><meta name="description" content="A globe of circuit boards. Touch it, and every star on the ceiling becomes the same little game. A calculated picture: nothing has been built yet.">
+<style>
+:root{--ink:#efe7d6;--dim:#aca48f;--gold:#dfb260;--night:#05070f;--key:#141722;--edge:#3a3b46}
+*{box-sizing:border-box;margin:0;-webkit-tap-highlight-color:transparent}html,body{height:100%;background:var(--night);color:var(--ink);font:15px/1.45 system-ui,"Hiragino Sans","Noto Sans JP",sans-serif;overflow:hidden;overscroll-behavior:none}
+canvas{position:fixed;inset:0;width:100%;height:100%;touch-action:none;outline-offset:-3px}
+header{position:fixed;left:18px;right:18px;top:max(14px,env(safe-area-inset-top));display:flex;justify-content:space-between;gap:16px;align-items:flex-start;pointer-events:none}header::before{content:'';position:fixed;left:0;right:0;top:0;height:104px;background:linear-gradient(#05070fe6 45%,#05070f00);z-index:-1}
+h1 svg{display:block;width:min(62vw,385px);height:auto;fill:var(--gold)}#sub{margin-top:7px;font-size:13px;color:var(--dim)}
+footer{position:fixed;left:0;right:0;bottom:0;padding:0 12px max(10px,env(safe-area-inset-bottom));display:grid;gap:7px;justify-items:center;pointer-events:none}
+#say{max-width:44em;text-align:center;font-weight:600;font-size:16px;text-wrap:balance;text-shadow:0 0 12px #05070f,0 1px 5px #05070f;min-height:1.45em}#note{font-size:12px;color:var(--dim);text-align:center;text-wrap:balance}
+.row{display:flex;gap:6px;justify-content:center;width:100%;max-width:640px}button{pointer-events:auto;font:inherit;font-size:14px;line-height:1.2;color:var(--ink);background:var(--key);border:1px solid var(--edge);border-radius:6px;min-height:44px;padding:5px 10px;flex:1 1 0;min-width:0;cursor:pointer}
+#lands button small{display:block;font-size:12px;color:var(--dim);margin-top:1px}button[aria-pressed=true]{border-color:var(--gold);background:#2a2314}button:hover{border-color:#77715f}button:focus-visible,canvas:focus-visible{outline:2px solid var(--gold);outline-offset:2px}button[hidden]{display:none}
+#lang{flex:none;min-width:76px;background:#141722cc}.side{position:fixed;left:0;top:0;font-size:12px;font-weight:600;color:#d9cba6;pointer-events:none;text-shadow:0 0 6px #05070f,0 0 3px #05070f;transition:opacity .4s}.side.on{color:#fff}
+@media(max-width:560px){button{font-size:13px;padding:4px 4px}#lands button small{font-size:11px}#sub{font-size:12px}#say{font-size:15px}footer{gap:6px;padding-left:8px;padding-right:8px}.row{gap:5px}}
+</style></head><body><canvas id="v" tabindex="0" aria-label="The ceiling with its stars above, the globe in its stand below"></canvas>
+<header><div><h1>@@TITLE@@</h1><p id="sub"></p></div><button id="lang"></button></header>
+<div class="side"></div><div class="side"></div><div class="side"></div><div class="side"></div>
+<footer><p id="say" role="status" aria-live="polite"></p><div class="row" id="lands"><button></button><button></button><button></button><button></button></div><div class="row"><button id="watch"></button><button id="family"></button><button id="both"></button><button id="inside"></button><button id="apart"></button></div><p id="note"></p></footer>
+<script>@@APP@@</script></body></html>

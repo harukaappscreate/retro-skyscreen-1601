@@ -1,0 +1,28 @@
+ERC report (2026-12-28T19:42:03, Encoding UTF8)
+Report includes: Errors, Warnings, Exclusions
+
+***** Sheet /
+
+***** Sheet /Power/
+
+***** Sheet /Brain/
+
+***** Sheet /Face Japan/
+
+***** Sheet /Face Spain/
+
+***** Sheet /Face Brazil/
+
+***** Sheet /Face New Zealand/
+
+***** Sheet /Skin/
+
+***** Sheet /Stand/
+
+ ** ERC messages: 0  Errors 0  Warnings 0
+
+ ** Ignored checks:
+    - Global label only appears once in the schematic
+    - Four connection points are joined together
+    - SPICE model issue
+    - Assigned footprint doesn't match footprint filters

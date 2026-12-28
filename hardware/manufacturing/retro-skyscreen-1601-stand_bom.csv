@@ -1,0 +1,6 @@
+Refs,Qty,What,Package,Manufacturer,MPN,Side,Stock and price as read,Shop and day
+J3,1,USB-C socket,USB_C_Receptacle_GCT_USB4105-xx-A_16P_TopMnt_Horizontal,GCT,USB4105-GF-A,top,"331,096; 0.80 USD","Mouser, saved page of 2026-12-26"
+R24 R25,2,5.1k 1% 0402,R_0402_1005Metric,Yageo,RC0402FR-075K1L,top,not looked up (a common part),
+U9,1,takes sparks from the USB plug,SOT-23-6,STMicroelectronics,USBLC6-2SC6,top,"53,579; 0.61 USD","DigiKey, saved page of 2026-12-25"
+F1,1,"fuse that comes back, 0.75 A, 1812",Fuse_1812_4532Metric,Bourns,MF-MSMF075-2,top,"77,737; 0.32 USD","DigiKey, 2026-12-28 (Mouser: 11,589)"
+C21,1,10 uF 25 V X5R 0603,C_0603_1608Metric,Samsung,CL10A106KP8NNNC,top,"149,320","LCSC C19702, saved page of 2026-12-27"

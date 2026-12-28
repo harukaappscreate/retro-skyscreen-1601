@@ -1,0 +1,58 @@
+(footprint "Tongue_P"
+  (version 20221018)
+  (generator pcbnew)
+  (layer "F.Cu")
+  (descr "The contacts of the tongue at the +X end, in the drawing of the whole skin")
+  (attr exclude_from_pos_files exclude_from_bom allow_soldermask_bridges)
+  (fp_text reference "REF**"
+    (at 0 -1.2)
+    (layer "F.Fab")
+    (effects
+      (font
+        (size 1 1)
+        (thickness 0.15)))
+    (tstamp 794c9023-04d0-4f24-8e9d-2e444969f87b))
+  (fp_text value "Tongue_P"
+    (at 0 1.2)
+    (layer "F.Fab")
+    (effects
+      (font
+        (size 1 1)
+        (thickness 0.15)))
+    (tstamp 3aa02cc2-e9da-4667-a55c-0e468b644615))
+  (pad "1" smd rect
+    (at 0.283 1.298 352.5)
+    (size 1.5 0.3)
+    (layers "F.Cu" "F.Mask")
+    (solder_mask_margin 0.11)
+    (tstamp cc6949de-0226-4559-8566-e900713af5fc))
+  (pad "2" smd rect
+    (at 0.3483 0.8023 352.5)
+    (size 1.5 0.3)
+    (layers "F.Cu" "F.Mask")
+    (solder_mask_margin 0.11)
+    (tstamp bb8f382b-6088-45fc-a44c-d96fec83fe10))
+  (pad "3" smd rect
+    (at 0.4135 0.3066 352.5)
+    (size 1.5 0.3)
+    (layers "F.Cu" "F.Mask")
+    (solder_mask_margin 0.11)
+    (tstamp 6a47b9fd-85a7-4714-8d1d-991dca8798bb))
+  (pad "4" smd rect
+    (at 0.4788 -0.1891 352.5)
+    (size 1.5 0.3)
+    (layers "F.Cu" "F.Mask")
+    (solder_mask_margin 0.11)
+    (tstamp 776a5cc9-f92b-48b5-8080-44df17e2d631))
+  (pad "5" smd rect
+    (at 0.544 -0.6848 352.5)
+    (size 1.5 0.3)
+    (layers "F.Cu" "F.Mask")
+    (solder_mask_margin 0.11)
+    (tstamp 13c1b22a-354c-4094-b7f3-edede659e1b4))
+  (pad "6" smd rect
+    (at 0.6093 -1.1806 352.5)
+    (size 1.5 0.3)
+    (layers "F.Cu" "F.Mask")
+    (solder_mask_margin 0.11)
+    (tstamp 133c9425-a40e-4aba-bfd0-374c4c37df8b)))

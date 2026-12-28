@@ -1,0 +1,617 @@
+(kicad_sch
+  (version 20230121)
+  (generator eeschema)
+  (uuid "b6e4f126-c4cf-4efe-bdc2-6a4f64a070a2")
+  (paper "A3")
+  (title_block
+    (title "RETRO SKYSCREEN 1601")
+    (date "2026-12-28")
+    (rev "0.1")
+    (company "haruka_apps")
+    (comment 1 "Retro Board Jam 2026 entry - not built, not tested")
+    (comment 2 "License: MIT (c) 2026 haruka_apps"))
+  (lib_symbols)
+  (sheet
+    (at 130 60)
+    (size 72 46)
+    (fields_autoplaced)
+    (stroke
+      (width 0.3)
+      (type solid))
+    (fill
+      (color 226 244 226 1))
+    (uuid "4d601040-cb1c-4759-9868-67f4d402025a")
+    (property "Sheetname" "Power"
+      (at 130 59.3 0)
+      (effects
+        (font
+          (size 2 2))
+        (justify left bottom)))
+    (property "Sheetfile" "retro-skyscreen-1601-power.kicad_sch"
+      (at 130 106.6 0)
+      (effects
+        (font
+          (size 1.27 1.27))
+        (justify left top)))
+    (instances
+      (project "retro-skyscreen-1601"
+        (path "/b6e4f126-c4cf-4efe-bdc2-6a4f64a070a2"
+          (page "2")))))
+  (sheet
+    (at 230 60)
+    (size 72 58)
+    (fields_autoplaced)
+    (stroke
+      (width 0.3)
+      (type solid))
+    (fill
+      (color 255 244 214 1))
+    (uuid "2968adfb-d5b8-4e1d-8460-327eba1b3f96")
+    (property "Sheetname" "Brain"
+      (at 230 59.3 0)
+      (effects
+        (font
+          (size 2 2))
+        (justify left bottom)))
+    (property "Sheetfile" "retro-skyscreen-1601-brain.kicad_sch"
+      (at 230 118.6 0)
+      (effects
+        (font
+          (size 1.27 1.27))
+        (justify left top)))
+    (instances
+      (project "retro-skyscreen-1601"
+        (path "/b6e4f126-c4cf-4efe-bdc2-6a4f64a070a2"
+          (page "3")))))
+  (sheet
+    (at 30 150)
+    (size 84 34)
+    (fields_autoplaced)
+    (stroke
+      (width 0.3)
+      (type solid))
+    (fill
+      (color 222 236 255 1))
+    (uuid "67e42675-44bc-4cb0-af2c-f789f6167e59")
+    (property "Sheetname" "Face Japan"
+      (at 30 149.3 0)
+      (effects
+        (font
+          (size 2 2))
+        (justify left bottom)))
+    (property "Sheetfile" "retro-skyscreen-1601-face1.kicad_sch"
+      (at 30 184.6 0)
+      (effects
+        (font
+          (size 1.27 1.27))
+        (justify left top)))
+    (instances
+      (project "retro-skyscreen-1601"
+        (path "/b6e4f126-c4cf-4efe-bdc2-6a4f64a070a2"
+          (page "4")))))
+  (sheet
+    (at 124 150)
+    (size 84 34)
+    (fields_autoplaced)
+    (stroke
+      (width 0.3)
+      (type solid))
+    (fill
+      (color 222 236 255 1))
+    (uuid "1acdd38f-4b0f-44cb-8741-cdfdcdedb68e")
+    (property "Sheetname" "Face Spain"
+      (at 124 149.3 0)
+      (effects
+        (font
+          (size 2 2))
+        (justify left bottom)))
+    (property "Sheetfile" "retro-skyscreen-1601-face2.kicad_sch"
+      (at 124 184.6 0)
+      (effects
+        (font
+          (size 1.27 1.27))
+        (justify left top)))
+    (instances
+      (project "retro-skyscreen-1601"
+        (path "/b6e4f126-c4cf-4efe-bdc2-6a4f64a070a2"
+          (page "5")))))
+  (sheet
+    (at 218 150)
+    (size 84 34)
+    (fields_autoplaced)
+    (stroke
+      (width 0.3)
+      (type solid))
+    (fill
+      (color 222 236 255 1))
+    (uuid "4089a928-85d3-4306-84d8-1bb2cca8cac1")
+    (property "Sheetname" "Face Brazil"
+      (at 218 149.3 0)
+      (effects
+        (font
+          (size 2 2))
+        (justify left bottom)))
+    (property "Sheetfile" "retro-skyscreen-1601-face3.kicad_sch"
+      (at 218 184.6 0)
+      (effects
+        (font
+          (size 1.27 1.27))
+        (justify left top)))
+    (instances
+      (project "retro-skyscreen-1601"
+        (path "/b6e4f126-c4cf-4efe-bdc2-6a4f64a070a2"
+          (page "6")))))
+  (sheet
+    (at 312 150)
+    (size 84 34)
+    (fields_autoplaced)
+    (stroke
+      (width 0.3)
+      (type solid))
+    (fill
+      (color 222 236 255 1))
+    (uuid "2c94af8b-efb7-47ea-8b5b-33aa9eb812ef")
+    (property "Sheetname" "Face New Zealand"
+      (at 312 149.3 0)
+      (effects
+        (font
+          (size 2 2))
+        (justify left bottom)))
+    (property "Sheetfile" "retro-skyscreen-1601-face4.kicad_sch"
+      (at 312 184.6 0)
+      (effects
+        (font
+          (size 1.27 1.27))
+        (justify left top)))
+    (instances
+      (project "retro-skyscreen-1601"
+        (path "/b6e4f126-c4cf-4efe-bdc2-6a4f64a070a2"
+          (page "7")))))
+  (sheet
+    (at 330 60)
+    (size 64 46)
+    (fields_autoplaced)
+    (stroke
+      (width 0.3)
+      (type solid))
+    (fill
+      (color 255 230 226 1))
+    (uuid "d7da8520-4bc0-42dc-b195-769577dcd072")
+    (property "Sheetname" "Skin"
+      (at 330 59.3 0)
+      (effects
+        (font
+          (size 2 2))
+        (justify left bottom)))
+    (property "Sheetfile" "retro-skyscreen-1601-globe.kicad_sch"
+      (at 330 106.6 0)
+      (effects
+        (font
+          (size 1.27 1.27))
+        (justify left top)))
+    (instances
+      (project "retro-skyscreen-1601"
+        (path "/b6e4f126-c4cf-4efe-bdc2-6a4f64a070a2"
+          (page "8")))))
+  (sheet
+    (at 30 60)
+    (size 72 46)
+    (fields_autoplaced)
+    (stroke
+      (width 0.3)
+      (type solid))
+    (fill
+      (color 240 232 250 1))
+    (uuid "b4bf4f94-b862-4df8-bede-7e2d3b5354a9")
+    (property "Sheetname" "Stand"
+      (at 30 59.3 0)
+      (effects
+        (font
+          (size 2 2))
+        (justify left bottom)))
+    (property "Sheetfile" "retro-skyscreen-1601-arm.kicad_sch"
+      (at 30 106.6 0)
+      (effects
+        (font
+          (size 1.27 1.27))
+        (justify left top)))
+    (instances
+      (project "retro-skyscreen-1601"
+        (path "/b6e4f126-c4cf-4efe-bdc2-6a4f64a070a2"
+          (page "9")))))
+  (text "USB-C, fuse, four spring pins"
+    (at 33 67.5 0)
+    (effects
+      (font
+        (size 1.6 1.6))
+      (justify left bottom))
+    (uuid "310aa294-9996-4186-823e-9dad5faef13a"))
+  (text "The rest of the stand is plain board"
+    (at 33 72.7 0)
+    (effects
+      (font
+        (size 1.6 1.6))
+      (justify left bottom))
+    (uuid "6c06301f-571b-4ff2-8b54-60e588235bc8"))
+  (text "Gold fingers on all faces, both ends"
+    (at 133 67.5 0)
+    (effects
+      (font
+        (size 1.6 1.6))
+      (justify left bottom))
+    (uuid "c3a6904a-51e0-45b2-884f-e23e28d61d2e"))
+  (text "The face that gets 5 V lies below:"
+    (at 133 72.7 0)
+    (effects
+      (font
+        (size 1.6 1.6))
+      (justify left bottom))
+    (uuid "a19e5466-f861-4a39-8d75-339852bc76cd"))
+  (text "so the chip knows the country on top"
+    (at 133 77.9 0)
+    (effects
+      (font
+        (size 1.6 1.6))
+      (justify left bottom))
+    (uuid "69078612-1aa2-4f9e-b9ac-f4044f42ad1a"))
+  (text "STM32F042K6U6: games, touch, USB"
+    (at 233 67.5 0)
+    (effects
+      (font
+        (size 1.6 1.6))
+      (justify left bottom))
+    (uuid "06986bb8-0574-4833-95dd-6a5dc527c437"))
+  (text "Two sockets for the tongues of the skin"
+    (at 233 72.7 0)
+    (effects
+      (font
+        (size 1.6 1.6))
+      (justify left bottom))
+    (uuid "0665d883-f262-4a62-9e0a-bbc07da87dbc"))
+  (text "Surge protection, pads for a programmer"
+    (at 233 77.9 0)
+    (effects
+      (font
+        (size 1.6 1.6))
+      (justify left bottom))
+    (uuid "7efe0069-61f7-4d8b-be5b-1d2d7c27d591"))
+  (text "8 touch areas, both layers"
+    (at 333 67.5 0)
+    (effects
+      (font
+        (size 1.6 1.6))
+      (justify left bottom))
+    (uuid "665ccd04-3c7e-4593-abcb-466279dfdd85"))
+  (text "1,601 plated star holes"
+    (at 333 72.7 0)
+    (effects
+      (font
+        (size 1.6 1.6))
+      (justify left bottom))
+    (uuid "7aed293a-caae-40aa-9e05-24f087b0e59d"))
+  (text "25 LEDs, 5 x 5, 0.8 mm apart"
+    (at 33 157.5 0)
+    (effects
+      (font
+        (size 1.6 1.6))
+      (justify left bottom))
+    (uuid "282d6a5f-7157-4ee3-b3ef-ac089a96e7dc"))
+  (text "LP5036, address 0x30"
+    (at 33 162.7 0)
+    (effects
+      (font
+        (size 1.6 1.6))
+      (justify left bottom))
+    (uuid "a9e5be58-e32b-42f9-9185-6ed0deec99e7"))
+  (text "shines up when Japan is on top"
+    (at 33 167.9 0)
+    (effects
+      (font
+        (size 1.6 1.6))
+      (justify left bottom))
+    (uuid "bb1e8b3c-1392-4f6d-978f-a4c111b485a3"))
+  (text "25 LEDs, 5 x 5, 0.8 mm apart"
+    (at 127 157.5 0)
+    (effects
+      (font
+        (size 1.6 1.6))
+      (justify left bottom))
+    (uuid "e24e9fd8-dbcc-4e89-b3f3-570161fc00f4"))
+  (text "LP5036, address 0x31"
+    (at 127 162.7 0)
+    (effects
+      (font
+        (size 1.6 1.6))
+      (justify left bottom))
+    (uuid "32ac91a1-dba9-43af-8a09-8ae7ffd574db"))
+  (text "shines up when Spain is on top"
+    (at 127 167.9 0)
+    (effects
+      (font
+        (size 1.6 1.6))
+      (justify left bottom))
+    (uuid "288e9787-0392-403e-8130-e646a449b28a"))
+  (text "25 LEDs, 5 x 5, 0.8 mm apart"
+    (at 221 157.5 0)
+    (effects
+      (font
+        (size 1.6 1.6))
+      (justify left bottom))
+    (uuid "65f793cd-ffce-4202-9c3b-e75d336d918b"))
+  (text "LP5036, address 0x32"
+    (at 221 162.7 0)
+    (effects
+      (font
+        (size 1.6 1.6))
+      (justify left bottom))
+    (uuid "4e687972-e101-4b8b-81e9-acebab20bf82"))
+  (text "shines up when Brazil is on top"
+    (at 221 167.9 0)
+    (effects
+      (font
+        (size 1.6 1.6))
+      (justify left bottom))
+    (uuid "40f1feb3-9dc3-4815-a83c-dfe0b9f0cde7"))
+  (text "25 LEDs, 5 x 5, 0.8 mm apart"
+    (at 315 157.5 0)
+    (effects
+      (font
+        (size 1.6 1.6))
+      (justify left bottom))
+    (uuid "490fb9c9-4e29-4395-887e-bd499658f78e"))
+  (text "LP5036, address 0x33"
+    (at 315 162.7 0)
+    (effects
+      (font
+        (size 1.6 1.6))
+      (justify left bottom))
+    (uuid "cd8c6250-1e55-4494-93b1-b1b0ad78df59"))
+  (text "shines up when New Zealand is on top"
+    (at 315 167.9 0)
+    (effects
+      (font
+        (size 1.6 1.6))
+      (justify left bottom))
+    (uuid "cfaa0aca-cdec-4218-a817-f5df4a07b692"))
+  (polyline
+    (pts
+      (xy 102 80)
+      (xy 130 80))
+    (stroke
+      (width 0.4)
+      (type default))
+    (uuid "bc861d47-706f-498b-8716-3d8b01252b44"))
+  (polyline
+    (pts
+      (xy 127.7489 81.0874)
+      (xy 130 80)
+      (xy 127.7489 78.9126))
+    (stroke
+      (width 0.4)
+      (type default))
+    (uuid "1330dce6-9acc-406b-96d1-a96e1cfd3a02"))
+  (polyline
+    (pts
+      (xy 104.2511 78.9126)
+      (xy 102 80)
+      (xy 104.2511 81.0874))
+    (stroke
+      (width 0.4)
+      (type default))
+    (uuid "b2769aac-d8bc-4705-a5ae-93fd4105ae82"))
+  (text "spring pins"
+    (at 104 78 0)
+    (effects
+      (font
+        (size 1.4 1.4))
+      (justify left bottom))
+    (uuid "5aa2f714-dab5-498e-8040-b9e970bf1a2d"))
+  (text "on gold"
+    (at 107 85 0)
+    (effects
+      (font
+        (size 1.4 1.4))
+      (justify left bottom))
+    (uuid "57b2d7e6-f315-428a-9dac-c7b6296dff26"))
+  (polyline
+    (pts
+      (xy 202 80)
+      (xy 230 80))
+    (stroke
+      (width 0.4)
+      (type default))
+    (uuid "295ac9df-742c-477f-a327-46037f262571"))
+  (polyline
+    (pts
+      (xy 227.7489 81.0874)
+      (xy 230 80)
+      (xy 227.7489 78.9126))
+    (stroke
+      (width 0.4)
+      (type default))
+    (uuid "02202e69-90d9-4c5c-a764-b1cd20f670b2"))
+  (polyline
+    (pts
+      (xy 204.2511 78.9126)
+      (xy 202 80)
+      (xy 204.2511 81.0874))
+    (stroke
+      (width 0.4)
+      (type default))
+    (uuid "6a29e706-10ba-4882-8c3a-63df28b551bc"))
+  (text "5 V, USB"
+    (at 206 78 0)
+    (effects
+      (font
+        (size 1.4 1.4))
+      (justify left bottom))
+    (uuid "1886e75b-98df-4467-85a9-da67ffd14b47"))
+  (polyline
+    (pts
+      (xy 302 80)
+      (xy 330 80))
+    (stroke
+      (width 0.4)
+      (type default))
+    (uuid "d700be88-2f28-4e1c-aa79-f2d482f8b0d2"))
+  (polyline
+    (pts
+      (xy 327.7489 81.0874)
+      (xy 330 80)
+      (xy 327.7489 78.9126))
+    (stroke
+      (width 0.4)
+      (type default))
+    (uuid "2eea1c1f-d649-449d-950c-7f487f3e00bf"))
+  (polyline
+    (pts
+      (xy 304.2511 78.9126)
+      (xy 302 80)
+      (xy 304.2511 81.0874))
+    (stroke
+      (width 0.4)
+      (type default))
+    (uuid "d1350453-a50a-49bb-9629-5fa4b9dc4194"))
+  (text "tongues"
+    (at 307 78 0)
+    (effects
+      (font
+        (size 1.4 1.4))
+      (justify left bottom))
+    (uuid "7d38bae8-7fed-40ed-99e3-3bb6f71191e7"))
+  (polyline
+    (pts
+      (xy 266 118)
+      (xy 266 134))
+    (stroke
+      (width 0.4)
+      (type default))
+    (uuid "86427c11-df9d-454e-9ec0-494444addf6f"))
+  (polyline
+    (pts
+      (xy 72 134)
+      (xy 354 134))
+    (stroke
+      (width 0.4)
+      (type default))
+    (uuid "cdcf13a3-00ae-4eb5-b6ca-82b368b92b0b"))
+  (polyline
+    (pts
+      (xy 72 134)
+      (xy 72 150))
+    (stroke
+      (width 0.4)
+      (type default))
+    (uuid "065fd1ed-5176-46a3-836f-2aebb76fd4ad"))
+  (polyline
+    (pts
+      (xy 70.9126 147.7489)
+      (xy 72 150)
+      (xy 73.0874 147.7489))
+    (stroke
+      (width 0.4)
+      (type default))
+    (uuid "b7df2a29-8940-48ea-a27e-0954ee55c0cc"))
+  (polyline
+    (pts
+      (xy 166 134)
+      (xy 166 150))
+    (stroke
+      (width 0.4)
+      (type default))
+    (uuid "a7f3b7db-bcca-4787-b2cd-0ce071b2655a"))
+  (polyline
+    (pts
+      (xy 164.9126 147.7489)
+      (xy 166 150)
+      (xy 167.0874 147.7489))
+    (stroke
+      (width 0.4)
+      (type default))
+    (uuid "f5d69a39-cfa4-4ddd-af53-5eb56c8b4782"))
+  (polyline
+    (pts
+      (xy 260 134)
+      (xy 260 150))
+    (stroke
+      (width 0.4)
+      (type default))
+    (uuid "b0e78269-8bad-4ef3-a61c-8f5a901c06cd"))
+  (polyline
+    (pts
+      (xy 258.9126 147.7489)
+      (xy 260 150)
+      (xy 261.0874 147.7489))
+    (stroke
+      (width 0.4)
+      (type default))
+    (uuid "4b7ae2c0-7ac4-41ec-b269-5e9833cee903"))
+  (polyline
+    (pts
+      (xy 354 134)
+      (xy 354 150))
+    (stroke
+      (width 0.4)
+      (type default))
+    (uuid "9b722b4c-c190-4a02-873d-6fc7ee0f1883"))
+  (polyline
+    (pts
+      (xy 352.9126 147.7489)
+      (xy 354 150)
+      (xy 355.0874 147.7489))
+    (stroke
+      (width 0.4)
+      (type default))
+    (uuid "9ff29b4e-c8d8-42fc-81d6-c0f2308c2ecb"))
+  (text "I2C, LED_EN, 5 V, 3.3 V"
+    (at 176 132 0)
+    (effects
+      (font
+        (size 1.5 1.5))
+      (justify left bottom))
+    (uuid "e81a3deb-0c7d-4648-b5e5-5bb47b5d3011"))
+  (text "RETRO SKYSCREEN 1601"
+    (at 35 30 0)
+    (effects
+      (font
+        (size 4 4) bold)
+      (justify left bottom))
+    (uuid "f5b4d1ab-9615-4817-87fa-d2985ce17cca"))
+  (text "A globe of circuit boards. Touch it, and every star on the ceiling becomes the same small game.  (rev 0.1, 2026-12-28)"
+    (at 35 37 0)
+    (effects
+      (font
+        (size 2 2))
+      (justify left bottom))
+    (uuid "1a20a205-8da9-4351-8cba-32cf4d602971"))
+  (text "Not built, not tested. No warranty."
+    (at 35 216 0)
+    (effects
+      (font
+        (size 1.6 1.6))
+      (justify left bottom))
+    (uuid "15d7965a-fe45-46b7-b560-c7e4d5108593"))
+  (text "Three boards: retro-skyscreen-1601 (lamp, flexible, round a steel bar), -skin (flexible, on the ball), -stand (1.6 mm, nine pieces)."
+    (at 35 221.5 0)
+    (effects
+      (font
+        (size 1.6 1.6))
+      (justify left bottom))
+    (uuid "52b767c9-866a-4b21-bc88-bd32b3dd2bcc"))
+  (text "Nets that end in _SKIN are on the skin, nets that end in _ST on the stand. They meet in the sockets J1, J2 and at the spring pins J4."
+    (at 35 227 0)
+    (effects
+      (font
+        (size 1.6 1.6))
+      (justify left bottom))
+    (uuid "f9bcc586-be7b-4421-a6bf-53340274bc21"))
+  (text "A pinhole turns the picture round: LED (i,j) shows the cell (4-i, 4-j) of the ceiling."
+    (at 35 232.5 0)
+    (effects
+      (font
+        (size 1.6 1.6))
+      (justify left bottom))
+    (uuid "0379e371-e0bc-4c8f-8080-745a57d96aac"))
+  (sheet_instances
+    (path "/"
+      (page "1"))))

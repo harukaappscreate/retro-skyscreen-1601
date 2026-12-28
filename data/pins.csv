@@ -1,0 +1,34 @@
+pin,name,net,what
+1,VDD,3V3,
+2,PF0,LED_EN,wakes the four LED drivers
+3,PF1,(open),
+4,NRST,NRST,"reset, to a pad"
+5,VDDA,3V3,
+6,PA0,T_M3,TSC_G1_IO1
+7,PA1,T_M0,TSC_G1_IO2
+8,PA2,T_M1,TSC_G1_IO3
+9,PA3,CS1,"TSC_G1_IO4, sampling capacitor"
+10,PA4,T_M2,TSC_G2_IO1
+11,PA5,T_P2,TSC_G2_IO2
+12,PA6,T_P1,TSC_G2_IO3
+13,PA7,CS2,"TSC_G2_IO4, sampling capacitor"
+14,PB0,T_P0,TSC_G3_IO2
+15,PB1,T_P3,TSC_G3_IO3
+16,PB2,CS3,"TSC_G3_IO4, sampling capacitor"
+17,VDDIO2,3V3,supply of PA8 to PA15
+18,PA8,(open),
+19,PA9,ON_BR,1: Japan on top
+20,PA10,ON_NZ,1: Spain on top
+21,PA11,USB_DM,USB
+22,PA12,USB_DP,USB
+23,PA13,SWDIO,to a pad
+24,PA14,SWCLK,to a pad
+25,PA15,ON_ES,1: New Zealand on top
+26,PB3,ON_JP,"1 when the Japan side is down on the pins, so Brazil is on top"
+27,PB4,(open),
+28,PB5,(open),
+29,PB6,SCL,"I2C1, 400 kHz"
+30,PB7,SDA,I2C1
+31,PF11-BOOT0,BOOT0,"10 k to GND, to a pad"
+32,PB8,(open),
+EP,GND,GND,

@@ -1,0 +1,84 @@
+(footprint "Pads_TP"
+  (version 20221018)
+  (generator pcbnew)
+  (layer "F.Cu")
+  (descr "Six pads for a programmer: SWDIO SWCLK NRST / BOOT0 3V3 GND")
+  (attr exclude_from_pos_files exclude_from_bom)
+  (fp_text reference "REF**"
+    (at 0 -1.2)
+    (layer "F.Fab")
+    (effects
+      (font
+        (size 1 1)
+        (thickness 0.15)))
+    (tstamp a2d96927-8439-4ed1-97b8-ec3f580a3a9e))
+  (fp_text value "Pads_TP"
+    (at 0 1.2)
+    (layer "F.Fab")
+    (effects
+      (font
+        (size 1 1)
+        (thickness 0.15)))
+    (tstamp 46862660-5c7a-4582-83f8-9cf978a20ea1))
+  (pad "1" smd circle
+    (at -2 -1)
+    (size 1.4 1.4)
+    (layers "F.Cu" "F.Mask")
+    (tstamp 27048fab-a3d6-42c9-863e-b76972f01122))
+  (pad "2" smd circle
+    (at 0 -1)
+    (size 1.4 1.4)
+    (layers "F.Cu" "F.Mask")
+    (tstamp f368099f-5928-4bb1-9944-d7d4082e4a39))
+  (pad "3" smd circle
+    (at 2 -1)
+    (size 1.4 1.4)
+    (layers "F.Cu" "F.Mask")
+    (tstamp 412624ba-5488-4c09-8d7c-1ab4f53927bc))
+  (pad "4" smd circle
+    (at -2 1)
+    (size 1.4 1.4)
+    (layers "F.Cu" "F.Mask")
+    (tstamp 84c7b874-b285-4885-9992-fa8cb8920bbf))
+  (pad "5" smd circle
+    (at 0 1)
+    (size 1.4 1.4)
+    (layers "F.Cu" "F.Mask")
+    (tstamp 269c697a-e782-4781-85ce-766645c9c937))
+  (pad "6" smd circle
+    (at 2 1)
+    (size 1.4 1.4)
+    (layers "F.Cu" "F.Mask")
+    (tstamp a8623613-f93c-4c23-8b35-d2c431e97812))
+  (fp_line
+    (start -2.9 -1.9)
+    (end 2.9 -1.9)
+    (stroke
+      (width 0.05)
+      (type solid))
+    (layer "F.CrtYd")
+    (tstamp 1ac56f68-fc73-4f9f-81c3-6b1c1de42570))
+  (fp_line
+    (start 2.9 -1.9)
+    (end 2.9 1.9)
+    (stroke
+      (width 0.05)
+      (type solid))
+    (layer "F.CrtYd")
+    (tstamp 0b3d948e-ee6e-4e87-90c5-78714ed36ea3))
+  (fp_line
+    (start 2.9 1.9)
+    (end -2.9 1.9)
+    (stroke
+      (width 0.05)
+      (type solid))
+    (layer "F.CrtYd")
+    (tstamp 72101ce5-c160-4a51-ad14-cbed817f1cb0))
+  (fp_line
+    (start -2.9 1.9)
+    (end -2.9 -1.9)
+    (stroke
+      (width 0.05)
+      (type solid))
+    (layer "F.CrtYd")
+    (tstamp 90a5abeb-8da8-4dee-912d-e842e8ddfaa4)))

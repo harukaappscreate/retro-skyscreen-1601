@@ -1,0 +1,106 @@
+(footprint "LED_CSP0603_Everlight"
+  (version 20221018)
+  (generator pcbnew)
+  (layer "F.Cu")
+  (descr "White LED 0.6 x 0.3 x 0.15 mm. Left = anode (2), right = cathode (1), seen from above. Data sheet CSP0603AN101-WP30300563001-3T Rev.6, page 6")
+  (attr smd)
+  (fp_text reference "REF**"
+    (at 0 -1.2)
+    (layer "F.Fab")
+    (effects
+      (font
+        (size 1 1)
+        (thickness 0.15)))
+    (tstamp cd1ddc33-ff83-4ba6-8f50-30ac407b660e))
+  (fp_text value "LED_CSP0603_Everlight"
+    (at 0 1.2)
+    (layer "F.Fab")
+    (effects
+      (font
+        (size 1 1)
+        (thickness 0.15)))
+    (tstamp 7f0192aa-4060-4700-8325-15ab169d761c))
+  (fp_line
+    (start -0.3 -0.15)
+    (end 0.3 -0.15)
+    (stroke
+      (width 0.03)
+      (type solid))
+    (layer "F.Fab")
+    (tstamp 99975f31-49e0-40cb-8632-7e1d27dcccb6))
+  (fp_line
+    (start 0.3 -0.15)
+    (end 0.3 0.15)
+    (stroke
+      (width 0.03)
+      (type solid))
+    (layer "F.Fab")
+    (tstamp ed97db18-f92f-433b-a7b1-91ca16b25df9))
+  (fp_line
+    (start 0.3 0.15)
+    (end -0.3 0.15)
+    (stroke
+      (width 0.03)
+      (type solid))
+    (layer "F.Fab")
+    (tstamp 5048e137-6c3e-4e2c-a649-d1a0bac9254e))
+  (fp_line
+    (start -0.3 0.15)
+    (end -0.3 -0.15)
+    (stroke
+      (width 0.03)
+      (type solid))
+    (layer "F.Fab")
+    (tstamp c62f019e-c345-4dc2-b43f-ff51f8022211))
+  (fp_line
+    (start 0.18 -0.15)
+    (end 0.18 0.15)
+    (stroke
+      (width 0.03)
+      (type solid))
+    (layer "F.Fab")
+    (tstamp cf5e1148-d42b-421c-85fc-db31da26f197))
+  (fp_line
+    (start -0.34 -0.17)
+    (end 0.34 -0.17)
+    (stroke
+      (width 0.01)
+      (type solid))
+    (layer "F.CrtYd")
+    (tstamp 81797ff5-7264-4c1f-9b40-f1ca8f5551ff))
+  (fp_line
+    (start 0.34 -0.17)
+    (end 0.34 0.17)
+    (stroke
+      (width 0.01)
+      (type solid))
+    (layer "F.CrtYd")
+    (tstamp e60294be-7f62-4f84-a15e-902952fd5c72))
+  (fp_line
+    (start 0.34 0.17)
+    (end -0.34 0.17)
+    (stroke
+      (width 0.01)
+      (type solid))
+    (layer "F.CrtYd")
+    (tstamp 90a7a011-5cda-4658-9a9a-7fa85e27c4c4))
+  (fp_line
+    (start -0.34 0.17)
+    (end -0.34 -0.17)
+    (stroke
+      (width 0.01)
+      (type solid))
+    (layer "F.CrtYd")
+    (tstamp 2993999e-addb-4d1d-8ee8-6b46a20ec1cf))
+  (pad "2" smd rect
+    (at -0.16 0)
+    (size 0.14 0.16)
+    (layers "F.Cu" "F.Paste" "F.Mask")
+    (solder_mask_margin 0.025)
+    (tstamp e185a538-b99f-49a2-8060-e49f61c620d1))
+  (pad "1" smd rect
+    (at 0.16 0)
+    (size 0.14 0.16)
+    (layers "F.Cu" "F.Paste" "F.Mask")
+    (solder_mask_margin 0.025)
+    (tstamp 626be640-f5c4-461a-ae98-322a0f9d3d94)))

@@ -1,0 +1,624 @@
+board,part,pin,pin_name,net
+lamp,U1,6,OUT5,JP_K41
+lamp,D122,K,cathode,JP_K41
+lamp,D122,A,anode,5V
+lamp,U1,7,OUT6,JP_K40
+lamp,D121,K,cathode,JP_K40
+lamp,D121,A,anode,5V
+lamp,U1,8,OUT7,JP_K30
+lamp,D116,K,cathode,JP_K30
+lamp,D116,A,anode,5V
+lamp,U1,9,OUT8,JP_K31
+lamp,D117,K,cathode,JP_K31
+lamp,D117,A,anode,5V
+lamp,U1,10,OUT9,JP_K44
+lamp,D125,K,cathode,JP_K44
+lamp,D125,A,anode,5V
+lamp,U1,11,OUT10,JP_K20
+lamp,D111,K,cathode,JP_K20
+lamp,D111,A,anode,5V
+lamp,U1,12,OUT11,JP_K21
+lamp,D112,K,cathode,JP_K21
+lamp,D112,A,anode,5V
+lamp,U1,13,OUT12,JP_K42
+lamp,D123,K,cathode,JP_K42
+lamp,D123,A,anode,5V
+lamp,U1,14,OUT13,JP_K10
+lamp,D106,K,cathode,JP_K10
+lamp,D106,A,anode,5V
+lamp,U1,15,OUT14,JP_K33
+lamp,D119,K,cathode,JP_K33
+lamp,D119,A,anode,5V
+lamp,U1,16,OUT15,JP_K32
+lamp,D118,K,cathode,JP_K32
+lamp,D118,A,anode,5V
+lamp,U1,17,OUT16,JP_K00
+lamp,D101,K,cathode,JP_K00
+lamp,D101,A,anode,5V
+lamp,U1,18,OUT17,JP_K11
+lamp,D107,K,cathode,JP_K11
+lamp,D107,A,anode,5V
+lamp,U1,19,OUT18,JP_K22
+lamp,D113,K,cathode,JP_K22
+lamp,D113,A,anode,5V
+lamp,U1,20,OUT19,JP_K01
+lamp,D102,K,cathode,JP_K01
+lamp,D102,A,anode,5V
+lamp,U1,21,OUT20,JP_K43
+lamp,D124,K,cathode,JP_K43
+lamp,D124,A,anode,5V
+lamp,U1,22,OUT21,JP_K23
+lamp,D114,K,cathode,JP_K23
+lamp,D114,A,anode,5V
+lamp,U1,23,OUT22,JP_K02
+lamp,D103,K,cathode,JP_K02
+lamp,D103,A,anode,5V
+lamp,U1,24,OUT23,JP_K12
+lamp,D108,K,cathode,JP_K12
+lamp,D108,A,anode,5V
+lamp,U1,25,OUT24,JP_K13
+lamp,D109,K,cathode,JP_K13
+lamp,D109,A,anode,5V
+lamp,U1,26,OUT25,JP_K03
+lamp,D104,K,cathode,JP_K03
+lamp,D104,A,anode,5V
+lamp,U1,27,OUT26,JP_K34
+lamp,D120,K,cathode,JP_K34
+lamp,D120,A,anode,5V
+lamp,U1,28,OUT27,JP_K04
+lamp,D105,K,cathode,JP_K04
+lamp,D105,A,anode,5V
+lamp,U1,29,OUT28,JP_K14
+lamp,D110,K,cathode,JP_K14
+lamp,D110,A,anode,5V
+lamp,U1,30,OUT29,JP_K24
+lamp,D115,K,cathode,JP_K24
+lamp,D115,A,anode,5V
+lamp,U1,1,OUT0,(open)
+lamp,U1,2,OUT1,(open)
+lamp,U1,3,OUT2,(open)
+lamp,U1,4,OUT3,(open)
+lamp,U1,5,OUT4,(open)
+lamp,U1,31,OUT30,(open)
+lamp,U1,32,OUT31,(open)
+lamp,U1,33,OUT32,(open)
+lamp,U1,34,OUT33,(open)
+lamp,U1,35,OUT34,(open)
+lamp,U1,36,OUT35,(open)
+lamp,U1,37,GND,GND
+lamp,U1,38,ADDR0,GND
+lamp,U1,39,ADDR1,GND
+lamp,U1,40,VCC,3V3
+lamp,U1,41,SDA,SDA
+lamp,U1,42,SCL,SCL
+lamp,U1,43,EN,LED_EN
+lamp,U1,44,IREF,IREF1
+lamp,U1,45,VCAP,VCAP1
+lamp,U1,46,GND,GND
+lamp,U1,EP,GND,GND
+lamp,C1,1,,VCAP1
+lamp,C1,2,,GND
+lamp,C5,1,,3V3
+lamp,C5,2,,GND
+lamp,R1,1,,IREF1
+lamp,R1,2,,GND
+lamp,C9,1,,5V
+lamp,C9,2,,GND
+lamp,R5,1,,V_JP
+lamp,R5,2,,ON_JP
+lamp,R9,1,,ON_JP
+lamp,R9,2,,GND
+lamp,D1,A,anode,V_JP
+lamp,D1,K,cathode,5V
+lamp,FINGER_JP+X,V,gold finger,V_JP
+lamp,FINGER_JP+X,D-,gold finger,USB_DM
+lamp,FINGER_JP+X,D+,gold finger,USB_DP
+lamp,FINGER_JP+X,GND,gold finger,GND
+lamp,FINGER_JP-X,V,gold finger,V_JP
+lamp,FINGER_JP-X,D-,gold finger,USB_DM
+lamp,FINGER_JP-X,D+,gold finger,USB_DP
+lamp,FINGER_JP-X,GND,gold finger,GND
+lamp,U2,6,OUT5,ES_K41
+lamp,D222,K,cathode,ES_K41
+lamp,D222,A,anode,5V
+lamp,U2,7,OUT6,ES_K40
+lamp,D221,K,cathode,ES_K40
+lamp,D221,A,anode,5V
+lamp,U2,8,OUT7,ES_K30
+lamp,D216,K,cathode,ES_K30
+lamp,D216,A,anode,5V
+lamp,U2,9,OUT8,ES_K31
+lamp,D217,K,cathode,ES_K31
+lamp,D217,A,anode,5V
+lamp,U2,10,OUT9,ES_K44
+lamp,D225,K,cathode,ES_K44
+lamp,D225,A,anode,5V
+lamp,U2,11,OUT10,ES_K20
+lamp,D211,K,cathode,ES_K20
+lamp,D211,A,anode,5V
+lamp,U2,12,OUT11,ES_K21
+lamp,D212,K,cathode,ES_K21
+lamp,D212,A,anode,5V
+lamp,U2,13,OUT12,ES_K42
+lamp,D223,K,cathode,ES_K42
+lamp,D223,A,anode,5V
+lamp,U2,14,OUT13,ES_K10
+lamp,D206,K,cathode,ES_K10
+lamp,D206,A,anode,5V
+lamp,U2,15,OUT14,ES_K33
+lamp,D219,K,cathode,ES_K33
+lamp,D219,A,anode,5V
+lamp,U2,16,OUT15,ES_K32
+lamp,D218,K,cathode,ES_K32
+lamp,D218,A,anode,5V
+lamp,U2,17,OUT16,ES_K00
+lamp,D201,K,cathode,ES_K00
+lamp,D201,A,anode,5V
+lamp,U2,18,OUT17,ES_K11
+lamp,D207,K,cathode,ES_K11
+lamp,D207,A,anode,5V
+lamp,U2,19,OUT18,ES_K22
+lamp,D213,K,cathode,ES_K22
+lamp,D213,A,anode,5V
+lamp,U2,20,OUT19,ES_K01
+lamp,D202,K,cathode,ES_K01
+lamp,D202,A,anode,5V
+lamp,U2,21,OUT20,ES_K43
+lamp,D224,K,cathode,ES_K43
+lamp,D224,A,anode,5V
+lamp,U2,22,OUT21,ES_K23
+lamp,D214,K,cathode,ES_K23
+lamp,D214,A,anode,5V
+lamp,U2,23,OUT22,ES_K02
+lamp,D203,K,cathode,ES_K02
+lamp,D203,A,anode,5V
+lamp,U2,24,OUT23,ES_K12
+lamp,D208,K,cathode,ES_K12
+lamp,D208,A,anode,5V
+lamp,U2,25,OUT24,ES_K13
+lamp,D209,K,cathode,ES_K13
+lamp,D209,A,anode,5V
+lamp,U2,26,OUT25,ES_K03
+lamp,D204,K,cathode,ES_K03
+lamp,D204,A,anode,5V
+lamp,U2,27,OUT26,ES_K34
+lamp,D220,K,cathode,ES_K34
+lamp,D220,A,anode,5V
+lamp,U2,28,OUT27,ES_K04
+lamp,D205,K,cathode,ES_K04
+lamp,D205,A,anode,5V
+lamp,U2,29,OUT28,ES_K14
+lamp,D210,K,cathode,ES_K14
+lamp,D210,A,anode,5V
+lamp,U2,30,OUT29,ES_K24
+lamp,D215,K,cathode,ES_K24
+lamp,D215,A,anode,5V
+lamp,U2,1,OUT0,(open)
+lamp,U2,2,OUT1,(open)
+lamp,U2,3,OUT2,(open)
+lamp,U2,4,OUT3,(open)
+lamp,U2,5,OUT4,(open)
+lamp,U2,31,OUT30,(open)
+lamp,U2,32,OUT31,(open)
+lamp,U2,33,OUT32,(open)
+lamp,U2,34,OUT33,(open)
+lamp,U2,35,OUT34,(open)
+lamp,U2,36,OUT35,(open)
+lamp,U2,37,GND,GND
+lamp,U2,38,ADDR0,3V3
+lamp,U2,39,ADDR1,GND
+lamp,U2,40,VCC,3V3
+lamp,U2,41,SDA,SDA
+lamp,U2,42,SCL,SCL
+lamp,U2,43,EN,LED_EN
+lamp,U2,44,IREF,IREF2
+lamp,U2,45,VCAP,VCAP2
+lamp,U2,46,GND,GND
+lamp,U2,EP,GND,GND
+lamp,C2,1,,VCAP2
+lamp,C2,2,,GND
+lamp,C6,1,,3V3
+lamp,C6,2,,GND
+lamp,R2,1,,IREF2
+lamp,R2,2,,GND
+lamp,C10,1,,5V
+lamp,C10,2,,GND
+lamp,R6,1,,V_ES
+lamp,R6,2,,ON_ES
+lamp,R10,1,,ON_ES
+lamp,R10,2,,GND
+lamp,D2,A,anode,V_ES
+lamp,D2,K,cathode,5V
+lamp,FINGER_ES+X,V,gold finger,V_ES
+lamp,FINGER_ES+X,D-,gold finger,USB_DM
+lamp,FINGER_ES+X,D+,gold finger,USB_DP
+lamp,FINGER_ES+X,GND,gold finger,GND
+lamp,FINGER_ES-X,V,gold finger,V_ES
+lamp,FINGER_ES-X,D-,gold finger,USB_DM
+lamp,FINGER_ES-X,D+,gold finger,USB_DP
+lamp,FINGER_ES-X,GND,gold finger,GND
+lamp,U3,6,OUT5,BR_K41
+lamp,D322,K,cathode,BR_K41
+lamp,D322,A,anode,5V
+lamp,U3,7,OUT6,BR_K40
+lamp,D321,K,cathode,BR_K40
+lamp,D321,A,anode,5V
+lamp,U3,8,OUT7,BR_K30
+lamp,D316,K,cathode,BR_K30
+lamp,D316,A,anode,5V
+lamp,U3,9,OUT8,BR_K31
+lamp,D317,K,cathode,BR_K31
+lamp,D317,A,anode,5V
+lamp,U3,10,OUT9,BR_K44
+lamp,D325,K,cathode,BR_K44
+lamp,D325,A,anode,5V
+lamp,U3,11,OUT10,BR_K20
+lamp,D311,K,cathode,BR_K20
+lamp,D311,A,anode,5V
+lamp,U3,12,OUT11,BR_K21
+lamp,D312,K,cathode,BR_K21
+lamp,D312,A,anode,5V
+lamp,U3,13,OUT12,BR_K42
+lamp,D323,K,cathode,BR_K42
+lamp,D323,A,anode,5V
+lamp,U3,14,OUT13,BR_K10
+lamp,D306,K,cathode,BR_K10
+lamp,D306,A,anode,5V
+lamp,U3,15,OUT14,BR_K33
+lamp,D319,K,cathode,BR_K33
+lamp,D319,A,anode,5V
+lamp,U3,16,OUT15,BR_K32
+lamp,D318,K,cathode,BR_K32
+lamp,D318,A,anode,5V
+lamp,U3,17,OUT16,BR_K00
+lamp,D301,K,cathode,BR_K00
+lamp,D301,A,anode,5V
+lamp,U3,18,OUT17,BR_K11
+lamp,D307,K,cathode,BR_K11
+lamp,D307,A,anode,5V
+lamp,U3,19,OUT18,BR_K22
+lamp,D313,K,cathode,BR_K22
+lamp,D313,A,anode,5V
+lamp,U3,20,OUT19,BR_K01
+lamp,D302,K,cathode,BR_K01
+lamp,D302,A,anode,5V
+lamp,U3,21,OUT20,BR_K43
+lamp,D324,K,cathode,BR_K43
+lamp,D324,A,anode,5V
+lamp,U3,22,OUT21,BR_K23
+lamp,D314,K,cathode,BR_K23
+lamp,D314,A,anode,5V
+lamp,U3,23,OUT22,BR_K02
+lamp,D303,K,cathode,BR_K02
+lamp,D303,A,anode,5V
+lamp,U3,24,OUT23,BR_K12
+lamp,D308,K,cathode,BR_K12
+lamp,D308,A,anode,5V
+lamp,U3,25,OUT24,BR_K13
+lamp,D309,K,cathode,BR_K13
+lamp,D309,A,anode,5V
+lamp,U3,26,OUT25,BR_K03
+lamp,D304,K,cathode,BR_K03
+lamp,D304,A,anode,5V
+lamp,U3,27,OUT26,BR_K34
+lamp,D320,K,cathode,BR_K34
+lamp,D320,A,anode,5V
+lamp,U3,28,OUT27,BR_K04
+lamp,D305,K,cathode,BR_K04
+lamp,D305,A,anode,5V
+lamp,U3,29,OUT28,BR_K14
+lamp,D310,K,cathode,BR_K14
+lamp,D310,A,anode,5V
+lamp,U3,30,OUT29,BR_K24
+lamp,D315,K,cathode,BR_K24
+lamp,D315,A,anode,5V
+lamp,U3,1,OUT0,(open)
+lamp,U3,2,OUT1,(open)
+lamp,U3,3,OUT2,(open)
+lamp,U3,4,OUT3,(open)
+lamp,U3,5,OUT4,(open)
+lamp,U3,31,OUT30,(open)
+lamp,U3,32,OUT31,(open)
+lamp,U3,33,OUT32,(open)
+lamp,U3,34,OUT33,(open)
+lamp,U3,35,OUT34,(open)
+lamp,U3,36,OUT35,(open)
+lamp,U3,37,GND,GND
+lamp,U3,38,ADDR0,GND
+lamp,U3,39,ADDR1,3V3
+lamp,U3,40,VCC,3V3
+lamp,U3,41,SDA,SDA
+lamp,U3,42,SCL,SCL
+lamp,U3,43,EN,LED_EN
+lamp,U3,44,IREF,IREF3
+lamp,U3,45,VCAP,VCAP3
+lamp,U3,46,GND,GND
+lamp,U3,EP,GND,GND
+lamp,C3,1,,VCAP3
+lamp,C3,2,,GND
+lamp,C7,1,,3V3
+lamp,C7,2,,GND
+lamp,R3,1,,IREF3
+lamp,R3,2,,GND
+lamp,C11,1,,5V
+lamp,C11,2,,GND
+lamp,R7,1,,V_BR
+lamp,R7,2,,ON_BR
+lamp,R11,1,,ON_BR
+lamp,R11,2,,GND
+lamp,D3,A,anode,V_BR
+lamp,D3,K,cathode,5V
+lamp,FINGER_BR+X,V,gold finger,V_BR
+lamp,FINGER_BR+X,D-,gold finger,USB_DM
+lamp,FINGER_BR+X,D+,gold finger,USB_DP
+lamp,FINGER_BR+X,GND,gold finger,GND
+lamp,FINGER_BR-X,V,gold finger,V_BR
+lamp,FINGER_BR-X,D-,gold finger,USB_DM
+lamp,FINGER_BR-X,D+,gold finger,USB_DP
+lamp,FINGER_BR-X,GND,gold finger,GND
+lamp,U4,6,OUT5,NZ_K41
+lamp,D422,K,cathode,NZ_K41
+lamp,D422,A,anode,5V
+lamp,U4,7,OUT6,NZ_K40
+lamp,D421,K,cathode,NZ_K40
+lamp,D421,A,anode,5V
+lamp,U4,8,OUT7,NZ_K30
+lamp,D416,K,cathode,NZ_K30
+lamp,D416,A,anode,5V
+lamp,U4,9,OUT8,NZ_K31
+lamp,D417,K,cathode,NZ_K31
+lamp,D417,A,anode,5V
+lamp,U4,10,OUT9,NZ_K44
+lamp,D425,K,cathode,NZ_K44
+lamp,D425,A,anode,5V
+lamp,U4,11,OUT10,NZ_K20
+lamp,D411,K,cathode,NZ_K20
+lamp,D411,A,anode,5V
+lamp,U4,12,OUT11,NZ_K21
+lamp,D412,K,cathode,NZ_K21
+lamp,D412,A,anode,5V
+lamp,U4,13,OUT12,NZ_K42
+lamp,D423,K,cathode,NZ_K42
+lamp,D423,A,anode,5V
+lamp,U4,14,OUT13,NZ_K10
+lamp,D406,K,cathode,NZ_K10
+lamp,D406,A,anode,5V
+lamp,U4,15,OUT14,NZ_K33
+lamp,D419,K,cathode,NZ_K33
+lamp,D419,A,anode,5V
+lamp,U4,16,OUT15,NZ_K32
+lamp,D418,K,cathode,NZ_K32
+lamp,D418,A,anode,5V
+lamp,U4,17,OUT16,NZ_K00
+lamp,D401,K,cathode,NZ_K00
+lamp,D401,A,anode,5V
+lamp,U4,18,OUT17,NZ_K11
+lamp,D407,K,cathode,NZ_K11
+lamp,D407,A,anode,5V
+lamp,U4,19,OUT18,NZ_K22
+lamp,D413,K,cathode,NZ_K22
+lamp,D413,A,anode,5V
+lamp,U4,20,OUT19,NZ_K01
+lamp,D402,K,cathode,NZ_K01
+lamp,D402,A,anode,5V
+lamp,U4,21,OUT20,NZ_K43
+lamp,D424,K,cathode,NZ_K43
+lamp,D424,A,anode,5V
+lamp,U4,22,OUT21,NZ_K23
+lamp,D414,K,cathode,NZ_K23
+lamp,D414,A,anode,5V
+lamp,U4,23,OUT22,NZ_K02
+lamp,D403,K,cathode,NZ_K02
+lamp,D403,A,anode,5V
+lamp,U4,24,OUT23,NZ_K12
+lamp,D408,K,cathode,NZ_K12
+lamp,D408,A,anode,5V
+lamp,U4,25,OUT24,NZ_K13
+lamp,D409,K,cathode,NZ_K13
+lamp,D409,A,anode,5V
+lamp,U4,26,OUT25,NZ_K03
+lamp,D404,K,cathode,NZ_K03
+lamp,D404,A,anode,5V
+lamp,U4,27,OUT26,NZ_K34
+lamp,D420,K,cathode,NZ_K34
+lamp,D420,A,anode,5V
+lamp,U4,28,OUT27,NZ_K04
+lamp,D405,K,cathode,NZ_K04
+lamp,D405,A,anode,5V
+lamp,U4,29,OUT28,NZ_K14
+lamp,D410,K,cathode,NZ_K14
+lamp,D410,A,anode,5V
+lamp,U4,30,OUT29,NZ_K24
+lamp,D415,K,cathode,NZ_K24
+lamp,D415,A,anode,5V
+lamp,U4,1,OUT0,(open)
+lamp,U4,2,OUT1,(open)
+lamp,U4,3,OUT2,(open)
+lamp,U4,4,OUT3,(open)
+lamp,U4,5,OUT4,(open)
+lamp,U4,31,OUT30,(open)
+lamp,U4,32,OUT31,(open)
+lamp,U4,33,OUT32,(open)
+lamp,U4,34,OUT33,(open)
+lamp,U4,35,OUT34,(open)
+lamp,U4,36,OUT35,(open)
+lamp,U4,37,GND,GND
+lamp,U4,38,ADDR0,3V3
+lamp,U4,39,ADDR1,3V3
+lamp,U4,40,VCC,3V3
+lamp,U4,41,SDA,SDA
+lamp,U4,42,SCL,SCL
+lamp,U4,43,EN,LED_EN
+lamp,U4,44,IREF,IREF4
+lamp,U4,45,VCAP,VCAP4
+lamp,U4,46,GND,GND
+lamp,U4,EP,GND,GND
+lamp,C4,1,,VCAP4
+lamp,C4,2,,GND
+lamp,C8,1,,3V3
+lamp,C8,2,,GND
+lamp,R4,1,,IREF4
+lamp,R4,2,,GND
+lamp,C12,1,,5V
+lamp,C12,2,,GND
+lamp,R8,1,,V_NZ
+lamp,R8,2,,ON_NZ
+lamp,R12,1,,ON_NZ
+lamp,R12,2,,GND
+lamp,D4,A,anode,V_NZ
+lamp,D4,K,cathode,5V
+lamp,FINGER_NZ+X,V,gold finger,V_NZ
+lamp,FINGER_NZ+X,D-,gold finger,USB_DM
+lamp,FINGER_NZ+X,D+,gold finger,USB_DP
+lamp,FINGER_NZ+X,GND,gold finger,GND
+lamp,FINGER_NZ-X,V,gold finger,V_NZ
+lamp,FINGER_NZ-X,D-,gold finger,USB_DM
+lamp,FINGER_NZ-X,D+,gold finger,USB_DP
+lamp,FINGER_NZ-X,GND,gold finger,GND
+lamp,U5,1,VDD,3V3
+lamp,U5,2,PF0,LED_EN
+lamp,U5,3,PF1,(open)
+lamp,U5,4,NRST,NRST
+lamp,U5,5,VDDA,3V3
+lamp,U5,6,PA0,T_M3
+lamp,U5,7,PA1,T_M0
+lamp,U5,8,PA2,T_M1
+lamp,U5,9,PA3,CS1
+lamp,U5,10,PA4,T_M2
+lamp,U5,11,PA5,T_P2
+lamp,U5,12,PA6,T_P1
+lamp,U5,13,PA7,CS2
+lamp,U5,14,PB0,T_P0
+lamp,U5,15,PB1,T_P3
+lamp,U5,16,PB2,CS3
+lamp,U5,17,VDDIO2,3V3
+lamp,U5,18,PA8,(open)
+lamp,U5,19,PA9,ON_BR
+lamp,U5,20,PA10,ON_NZ
+lamp,U5,21,PA11,USB_DM
+lamp,U5,22,PA12,USB_DP
+lamp,U5,23,PA13,SWDIO
+lamp,U5,24,PA14,SWCLK
+lamp,U5,25,PA15,ON_ES
+lamp,U5,26,PB3,ON_JP
+lamp,U5,27,PB4,(open)
+lamp,U5,28,PB5,(open)
+lamp,U5,29,PB6,SCL
+lamp,U5,30,PB7,SDA
+lamp,U5,31,PF11-BOOT0,BOOT0
+lamp,U5,32,PB8,(open)
+lamp,U5,EP,GND,GND
+lamp,C13,1,,3V3
+lamp,C13,2,,GND
+lamp,C14,1,,3V3
+lamp,C14,2,,GND
+lamp,C15,1,,3V3
+lamp,C15,2,,GND
+lamp,C16,1,,CS1
+lamp,C16,2,,GND
+lamp,C17,1,,CS2
+lamp,C17,2,,GND
+lamp,C18,1,,CS3
+lamp,C18,2,,GND
+lamp,C19,1,,5V
+lamp,C19,2,,GND
+lamp,C20,1,,3V3
+lamp,C20,2,,GND
+lamp,R13,1,,SDA
+lamp,R13,2,,3V3
+lamp,R14,1,,SCL
+lamp,R14,2,,3V3
+lamp,R15,1,,BOOT0
+lamp,R15,2,,GND
+lamp,R16,1,,E_P0
+lamp,R16,2,,T_P0
+lamp,R17,1,,E_P1
+lamp,R17,2,,T_P1
+lamp,R18,1,,E_P2
+lamp,R18,2,,T_P2
+lamp,R19,1,,E_P3
+lamp,R19,2,,T_P3
+lamp,R20,1,,E_M0
+lamp,R20,2,,T_M0
+lamp,R21,1,,E_M1
+lamp,R21,2,,T_M1
+lamp,R22,1,,E_M2
+lamp,R22,2,,T_M2
+lamp,R23,1,,E_M3
+lamp,R23,2,,T_M3
+lamp,J1,1,,GND
+lamp,J1,6,,GND
+lamp,J1,2,,E_P3
+lamp,J1,3,,E_P0
+lamp,J1,4,,E_P1
+lamp,J1,5,,E_P2
+lamp,U7,1,D1,E_P3
+lamp,U7,10,through,E_P3
+lamp,U7,2,D2,E_P0
+lamp,U7,9,through,E_P0
+lamp,U7,4,D3,E_P1
+lamp,U7,7,through,E_P1
+lamp,U7,5,D4,E_P2
+lamp,U7,6,through,E_P2
+lamp,U7,3,GND,GND
+lamp,U7,8,GND,GND
+skin,TOUCH_P0,,copper of both layers and all plated star holes in it,E_P0
+skin,TOUCH_P1,,copper of both layers and all plated star holes in it,E_P1
+skin,TOUCH_P2,,copper of both layers and all plated star holes in it,E_P2
+skin,TOUCH_P3,,copper of both layers and all plated star holes in it,E_P3
+lamp,J2,1,,GND
+lamp,J2,6,,GND
+lamp,J2,2,,E_M2
+lamp,J2,3,,E_M1
+lamp,J2,4,,E_M0
+lamp,J2,5,,E_M3
+lamp,U8,1,D1,E_M2
+lamp,U8,10,through,E_M2
+lamp,U8,2,D2,E_M1
+lamp,U8,9,through,E_M1
+lamp,U8,4,D3,E_M0
+lamp,U8,7,through,E_M0
+lamp,U8,5,D4,E_M3
+lamp,U8,6,through,E_M3
+lamp,U8,3,GND,GND
+lamp,U8,8,GND,GND
+skin,TOUCH_M0,,copper of both layers and all plated star holes in it,E_M0
+skin,TOUCH_M1,,copper of both layers and all plated star holes in it,E_M1
+skin,TOUCH_M2,,copper of both layers and all plated star holes in it,E_M2
+skin,TOUCH_M3,,copper of both layers and all plated star holes in it,E_M3
+lamp,U6,1,VIN,5V
+lamp,U6,2,GND,GND
+lamp,U6,3,EN,5V
+lamp,U6,4,NC,(open)
+lamp,U6,5,VOUT,3V3
+lamp,TP1,1,pad,SWDIO
+lamp,TP1,2,pad,SWCLK
+lamp,TP1,3,pad,NRST
+lamp,TP1,4,pad,BOOT0
+lamp,TP1,5,pad,3V3
+lamp,TP1,6,pad,GND
+power arm,J3,A4 A9 B4 B9,VBUS,USB_5V
+power arm,J3,A1 A12 B1 B12 S,GND,GND
+power arm,J3,A5,CC1,CC1
+power arm,J3,B5,CC2,CC2
+power arm,J3,A6 B6,D+,USB_DP
+power arm,J3,A7 B7,D-,USB_DM
+power arm,J3,A8 B8,SBU,(open)
+power arm,R24,1,,CC1
+power arm,R24,2,,GND
+power arm,R25,1,,CC2
+power arm,R25,2,,GND
+power arm,F1,1,,USB_5V
+power arm,F1,2,,V_OUT
+power arm,C21,1,,V_OUT
+power arm,C21,2,,GND
+power arm,U9,1,I/O1,USB_DP
+power arm,U9,6,I/O1,USB_DP
+power arm,U9,3,I/O2,USB_DM
+power arm,U9,4,I/O2,USB_DM
+power arm,U9,2,GND,GND
+power arm,U9,5,VBUS,USB_5V
+power arm,J4,1,spring pin,GND
+power arm,J4,2,spring pin,USB_DP
+power arm,J4,3,spring pin,USB_DM
+power arm,J4,4,spring pin,V_OUT

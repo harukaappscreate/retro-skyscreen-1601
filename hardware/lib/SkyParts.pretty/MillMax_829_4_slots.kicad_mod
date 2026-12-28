@@ -1,0 +1,110 @@
+(footprint "MillMax_829_4_slots"
+  (version 20221018)
+  (generator pcbnew)
+  (layer "F.Cu")
+  (descr "Mill-Max 829-22-004-20-001101, 4 spring pins lying flat, 2.54 mm. Slots: slide it until the tips stand 0.7 mm over the bottom of the notch, then solder")
+  (attr exclude_from_pos_files exclude_from_bom)
+  (fp_text reference "REF**"
+    (at 0 -1.2)
+    (layer "F.Fab")
+    (effects
+      (font
+        (size 1 1)
+        (thickness 0.15)))
+    (tstamp 0397b0a4-da2d-47ee-8125-73a5995ba986))
+  (fp_text value "MillMax_829_4_slots"
+    (at 0 1.2)
+    (layer "F.Fab")
+    (effects
+      (font
+        (size 1 1)
+        (thickness 0.15)))
+    (tstamp 7d43b978-d59f-4ed3-abe3-bb5a06f9ba99))
+  (pad "1" thru_hole oval
+    (at 3.81 0)
+    (size 1.7 4.3)
+    (drill oval 0.9 3.5)
+    (layers "*.Cu" "*.Mask")
+    (tstamp b537c6db-a95a-4792-924c-534976cc8024))
+  (pad "2" thru_hole oval
+    (at 1.27 0)
+    (size 1.7 4.3)
+    (drill oval 0.9 3.5)
+    (layers "*.Cu" "*.Mask")
+    (tstamp 2d9ae11c-cc26-4eab-933f-93203d1fd045))
+  (pad "3" thru_hole oval
+    (at -1.27 0)
+    (size 1.7 4.3)
+    (drill oval 0.9 3.5)
+    (layers "*.Cu" "*.Mask")
+    (tstamp 3c84e266-4730-48cd-a6a8-3f56506017ae))
+  (pad "4" thru_hole oval
+    (at -3.81 0)
+    (size 1.7 4.3)
+    (drill oval 0.9 3.5)
+    (layers "*.Cu" "*.Mask")
+    (tstamp 3a7b17f4-4458-44a7-902f-608be8a37c25))
+  (fp_line
+    (start -5.2 -8)
+    (end 5.2 -8)
+    (stroke
+      (width 0.1)
+      (type solid))
+    (layer "F.Fab")
+    (tstamp 848713a4-13f3-4071-bc69-f0c072aa0f79))
+  (fp_line
+    (start 5.2 -8)
+    (end 5.2 2.4)
+    (stroke
+      (width 0.1)
+      (type solid))
+    (layer "F.Fab")
+    (tstamp a2465b00-b16f-4ac3-b5fe-10972035984e))
+  (fp_line
+    (start 5.2 2.4)
+    (end -5.2 2.4)
+    (stroke
+      (width 0.1)
+      (type solid))
+    (layer "F.Fab")
+    (tstamp ecd35593-bf8d-454b-a2c3-3ef1aefac73c))
+  (fp_line
+    (start -5.2 2.4)
+    (end -5.2 -8)
+    (stroke
+      (width 0.1)
+      (type solid))
+    (layer "F.Fab")
+    (tstamp dec498d2-6185-4daa-b720-7df70127f880))
+  (fp_line
+    (start -5.4 -2.6)
+    (end 5.4 -2.6)
+    (stroke
+      (width 0.05)
+      (type solid))
+    (layer "F.CrtYd")
+    (tstamp 519b3db1-9f90-4a66-84be-38caf26f5da8))
+  (fp_line
+    (start 5.4 -2.6)
+    (end 5.4 2.6)
+    (stroke
+      (width 0.05)
+      (type solid))
+    (layer "F.CrtYd")
+    (tstamp 4a15017b-4309-4272-ab52-32f24e9cfe68))
+  (fp_line
+    (start 5.4 2.6)
+    (end -5.4 2.6)
+    (stroke
+      (width 0.05)
+      (type solid))
+    (layer "F.CrtYd")
+    (tstamp 63705b0b-f047-4583-b725-ce2786b807a9))
+  (fp_line
+    (start -5.4 2.6)
+    (end -5.4 -2.6)
+    (stroke
+      (width 0.05)
+      (type solid))
+    (layer "F.CrtYd")
+    (tstamp 91e681b2-34d9-4693-a318-586fb6b5af37)))
